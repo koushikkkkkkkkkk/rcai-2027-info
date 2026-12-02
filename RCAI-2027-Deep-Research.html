@@ -1,0 +1,1796 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RCAI 2027 · Deep Research Dossier</title><style>
+:root{--ink:#172b3a;--teal:#076f76;--line:#dce5e8;--muted:#5c6b76}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;color:var(--ink);background:#eef3f4;font-family:system-ui,-apple-system,"DejaVu Sans",sans-serif;font-size:15px;line-height:1.7}a{color:#076f76;text-underline-offset:3px;overflow-wrap:anywhere}aside{position:fixed;inset:0 auto 0 0;width:290px;background:#102d3a;color:#dce9ec;overflow-y:auto;padding:28px 22px}aside a{color:#dce9ec;text-decoration:none;font-size:12px;display:block;line-height:1.5;padding:6px 0}aside ul{padding-left:0;list-style:none}aside .brand{font-size:25px;letter-spacing:-1px;font-weight:750;color:#fff}aside small{color:#a4c2c9}main{margin-left:290px;padding:40px 5vw 70px;max-width:1420px}.paper{background:white;border:1px solid var(--line);border-radius:12px;padding:40px 45px;box-shadow:0 5px 35px #163c4710}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--teal)}.tools{display:flex;gap:12px;align-items:center;margin:12px 0 25px;color:var(--muted);font-size:13px}button{border:1px solid #adc5ca;border-radius:6px;padding:8px 13px;color:#173d47;background:white;cursor:pointer}h1{font-size:38px;line-height:1.18;letter-spacing:-1.3px;margin-top:16px}h2{font-size:26px;line-height:1.25;padding-top:30px;margin-top:30px;border-top:2px solid var(--line);letter-spacing:-.4px}h3{font-size:19px;line-height:1.35;margin-top:28px}p,li{overflow-wrap:anywhere}li{padding-bottom:3px}blockquote{border-left:4px solid var(--teal);background:#eef7f6;margin:24px 0;padding:15px 23px}blockquote p{margin:0}table{border-collapse:collapse;width:100%;font-size:12.5px;line-height:1.55;margin:22px 0;table-layout:auto}th,td{border:1px solid var(--line);text-align:left;vertical-align:top;padding:10px 12px;overflow-wrap:anywhere}th{background:#173d47;color:white;font-weight:650}tr:nth-child(even){background:#f4f8f8}hr{border:0;border-top:1px solid var(--line);margin:30px 0}.mobile-toc{display:none}#progress{position:fixed;top:0;left:290px;height:3px;background:#1da7a2;z-index:10;width:0}
+@media(max-width:1000px){aside{display:none}main{margin:0;padding:15px}.paper{padding:24px 18px}h1{font-size:31px}table{font-size:11px}td,th{padding:7px}.mobile-toc{display:block}#progress{left:0}}
+@media print{body{background:white;font-size:10pt}aside,.tools,#progress,.mobile-toc{display:none}main{margin:0;padding:0;max-width:none}.paper{border:0;border-radius:0;box-shadow:none;padding:0}h1{font-size:26pt}h2{font-size:17pt;break-after:avoid}h3{font-size:12pt;break-after:avoid}table{font-size:8pt}th{background:#e9f2f3;color:#173d47}a{color:#076f76;text-decoration:none}}
+</style></head><body><div id="progress"></div><aside><div class="brand">RCAI / 2027</div><small>INDEPENDENT RESEARCH DOSSIER<br>Snapshot · 02 December 2026</small><div class="toc">
+<ul>
+<li><a href="#how-to-read-this-report">How to read this report</a></li>
+<li><a href="#1-executive-fact-sheet">1. Executive fact sheet</a></li>
+<li><a href="#2-urgent-actions-and-complete-date-sequence">2. Urgent actions and complete date sequence</a></li>
+<li><a href="#3-the-discrepancy-register-read-before-paying">3. The discrepancy register — read before paying</a></li>
+<li><a href="#4-eligibility-and-qualifications">4. Eligibility and qualifications</a></li>
+<li><a href="#5-application-and-registration-walkthrough">5. Application and registration walkthrough</a></li>
+<li><a href="#6-fees-inclusions-refund-risk-and-realistic-budgeting">6. Fees, inclusions, refund risk and realistic budgeting</a></li>
+<li><a href="#7-complete-published-competition-and-technology-rules">7. Complete published competition and technology rules</a></li>
+<li><a href="#8-selection-judging-and-prizes">8. Selection, judging and prizes</a></li>
+<li><a href="#9-people-hackathon-leadership-and-verified-qualifications">9. People: hackathon leadership and verified qualifications</a></li>
+<li><a href="#10-all-18-published-panelkeynote-speakers">10. All 18 published panel/keynote speakers</a></li>
+<li><a href="#11-full-organizing-and-steering-committees">11. Full organizing and steering committees</a></li>
+<li><a href="#12-organizer-credibility-institutions-and-surrounding-ecosystem">12. Organizer credibility, institutions and surrounding ecosystem</a></li>
+<li><a href="#13-sponsors-confirmed-branding-versus-speculation">13. Sponsors — confirmed branding versus speculation</a></li>
+<li><a href="#14-past-editions-what-happened-what-did-not-become-verified">14. Past editions: what happened, what did not become verified</a></li>
+<li><a href="#15-location-travel-and-accommodation">15. Location, travel and accommodation</a></li>
+<li><a href="#16-both-official-programmes-compared">16. Both official programmes, compared</a></li>
+<li><a href="#17-papers-and-project-funding-related-but-different-competitions">17. Papers and project funding: related, but different competitions</a></li>
+<li><a href="#18-ip-publicity-responsibility-and-privacy">18. IP, publicity, responsibility and privacy</a></li>
+<li><a href="#19-understanding-the-two-themes">19. Understanding the two themes</a></li>
+<li><a href="#20-ten-project-directions-with-feasible-demonstrations">20. Ten project directions with feasible demonstrations</a></li>
+<li><a href="#21-data-sources-and-component-research">21. Data sources and component research</a></li>
+<li><a href="#22-models-named-by-the-hackathon-practical-meaning">22. Models named by the hackathon: practical meaning</a></li>
+<li><a href="#23-how-to-make-a-strong-submission-and-live-evaluation">23. How to make a strong submission and live evaluation</a></li>
+<li><a href="#24-what-to-ask-the-organizers-prioritized-checklist">24. What to ask the organizers — prioritized checklist</a></li>
+<li><a href="#25-contact-directory-and-channels">25. Contact directory and channels</a></li>
+<li><a href="#26-page-by-page-audit-and-source-map">26. Page-by-page audit and source map</a></li>
+<li><a href="#27-research-conclusions-and-recommended-next-move">27. Research conclusions and recommended next move</a></li>
+</ul>
+</div>
+</aside><main><div class="tools"><button onclick="window.print()">Print / Save PDF</button><span>27 sections · searchable with Ctrl/Cmd + F · source links open online</span></div><article class="paper"><div class="eyebrow">NIT CALICUT · RULES / PEOPLE / HISTORY / STRATEGY</div><details class="mobile-toc"><summary>Contents</summary><div class="toc">
+<ul>
+<li><a href="#how-to-read-this-report">How to read this report</a></li>
+<li><a href="#1-executive-fact-sheet">1. Executive fact sheet</a></li>
+<li><a href="#2-urgent-actions-and-complete-date-sequence">2. Urgent actions and complete date sequence</a></li>
+<li><a href="#3-the-discrepancy-register-read-before-paying">3. The discrepancy register — read before paying</a></li>
+<li><a href="#4-eligibility-and-qualifications">4. Eligibility and qualifications</a></li>
+<li><a href="#5-application-and-registration-walkthrough">5. Application and registration walkthrough</a></li>
+<li><a href="#6-fees-inclusions-refund-risk-and-realistic-budgeting">6. Fees, inclusions, refund risk and realistic budgeting</a></li>
+<li><a href="#7-complete-published-competition-and-technology-rules">7. Complete published competition and technology rules</a></li>
+<li><a href="#8-selection-judging-and-prizes">8. Selection, judging and prizes</a></li>
+<li><a href="#9-people-hackathon-leadership-and-verified-qualifications">9. People: hackathon leadership and verified qualifications</a></li>
+<li><a href="#10-all-18-published-panelkeynote-speakers">10. All 18 published panel/keynote speakers</a></li>
+<li><a href="#11-full-organizing-and-steering-committees">11. Full organizing and steering committees</a></li>
+<li><a href="#12-organizer-credibility-institutions-and-surrounding-ecosystem">12. Organizer credibility, institutions and surrounding ecosystem</a></li>
+<li><a href="#13-sponsors-confirmed-branding-versus-speculation">13. Sponsors — confirmed branding versus speculation</a></li>
+<li><a href="#14-past-editions-what-happened-what-did-not-become-verified">14. Past editions: what happened, what did not become verified</a></li>
+<li><a href="#15-location-travel-and-accommodation">15. Location, travel and accommodation</a></li>
+<li><a href="#16-both-official-programmes-compared">16. Both official programmes, compared</a></li>
+<li><a href="#17-papers-and-project-funding-related-but-different-competitions">17. Papers and project funding: related, but different competitions</a></li>
+<li><a href="#18-ip-publicity-responsibility-and-privacy">18. IP, publicity, responsibility and privacy</a></li>
+<li><a href="#19-understanding-the-two-themes">19. Understanding the two themes</a></li>
+<li><a href="#20-ten-project-directions-with-feasible-demonstrations">20. Ten project directions with feasible demonstrations</a></li>
+<li><a href="#21-data-sources-and-component-research">21. Data sources and component research</a></li>
+<li><a href="#22-models-named-by-the-hackathon-practical-meaning">22. Models named by the hackathon: practical meaning</a></li>
+<li><a href="#23-how-to-make-a-strong-submission-and-live-evaluation">23. How to make a strong submission and live evaluation</a></li>
+<li><a href="#24-what-to-ask-the-organizers-prioritized-checklist">24. What to ask the organizers — prioritized checklist</a></li>
+<li><a href="#25-contact-directory-and-channels">25. Contact directory and channels</a></li>
+<li><a href="#26-page-by-page-audit-and-source-map">26. Page-by-page audit and source map</a></li>
+<li><a href="#27-research-conclusions-and-recommended-next-move">27. Research conclusions and recommended next move</a></li>
+</ul>
+</div>
+</details><h1 id="rcai-2027-ai-hackathon-deep-research-dossier">RCAI 2027 AI Hackathon — deep-research dossier</h1>
+<p><strong>Research snapshot: 2 December 2026 (IST)</strong><br/>
+<strong>Event:</strong> 24-Hour AI Hackathon, Research Colloquium on Artificial Intelligence (RCAI 2027), NIT Calicut.<br/>
+<strong>Primary page:</strong> https://rcai2027.nitc.ac.in/hackathon.php</p>
+<blockquote>
+<p><strong>Bottom line:</strong> This is an in-person, deployment-focused student AI competition with two advertised themes, approximately 30 shortlisted teams, 10 showcase finalists, and ₹1,75,000 in four advertised prizes. The working plan is a workshop on 7 January, a 24-hour build from 7–8 January, and a showcase on 9–10 January 2027. Submit the idea by <strong>10 December 2026, 23:59 IST</strong> rather than relying on later dates elsewhere. Several official pages disagree. No named hackathon jury or weighted judging rubric was found in the public material reviewed.</p>
+</blockquote>
+<h2 id="how-to-read-this-report">How to read this report</h2>
+<ul>
+<li><strong>Published:</strong> expressly stated by an official event or organizer source; this is not a promise that plans cannot change.</li>
+<li><strong>Conflict:</strong> official sources disagree, or a broad statement does not resolve a specific case.</li>
+<li><strong>Not published / not found:</strong> absent from the public material reviewed, not proof that the organizers have not decided it privately.</li>
+<li><strong>Recommendation / interpretation:</strong> my preparation advice, not an organizer rule.</li>
+<li>Source links are attached to the relevant sections. A complete event-page map and research limitations appear at the end.</li>
+</ul>
+<p>This investigation covered the hackathon page; every distinct public event navigation/footer page discovered, including its general registration form; all three linked event PDFs; four image-only project-proposal flyers; the proposal and paper templates; the organizer's 2027 and 2024 pages, funding history, FAQ and supporting pages; 15 CoE-AI navigation pages; four linked student-club sites; public speaker/organizer background material; sponsor websites; and targeted searches for jury details and past editions. The linked LinkedIn profiles were attempted but direct automated access was blocked. Public indexed material was used selectively instead.</p>
+<p>This is a bounded audit of the <strong>event-relevant public web</strong>, not a claim to have read every page on the entire NITC, LinkedIn, Microsoft CMT or other linked domains. Login-only application fields, private jury decisions, inaccessible social content, and untranscribed video cannot honestly be called researched in full. No account was created, application submitted, payment made or organizer contacted.</p>
+<hr/>
+<h2 id="1-executive-fact-sheet">1. Executive fact sheet</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What is it?</td>
+<td>A 24-hour student AI hackathon associated with RCAI 2027.</td>
+</tr>
+<tr>
+<td>Organizer ecosystem</td>
+<td>COEIR (FAIR), CoE-AI at NIT Calicut, supported by NITCAA.</td>
+</tr>
+<tr>
+<td>Main colloquium</td>
+<td>9–10 January 2027, NIT Calicut campus, Kozhikode, Kerala.</td>
+</tr>
+<tr>
+<td>Build</td>
+<td>7 January 17:00 to 8 January 17:00 in the detailed programmes.</td>
+</tr>
+<tr>
+<td>Preparation workshop</td>
+<td>7 January 13:00–17:00.</td>
+</tr>
+<tr>
+<td>Finals/showcase</td>
+<td>9–10 January on the dedicated hackathon page; an older general flyer says 10 January.</td>
+</tr>
+<tr>
+<td>Themes</td>
+<td>India's energy challenges through AI; enterprise/architecture digital-privacy-aware AI.</td>
+</tr>
+<tr>
+<td>Team</td>
+<td>3–4 students, first member designated captain; one optional advisor.</td>
+</tr>
+<tr>
+<td>Age/status</td>
+<td>Every student member at least 18 and currently enrolled in an engineering college/institute; invitation is to engineering-college teams in India.</td>
+</tr>
+<tr>
+<td>Idea deadline</td>
+<td>10 December 2026, 23:59 IST on the dedicated hackathon page.</td>
+</tr>
+<tr>
+<td>Shortlist</td>
+<td>17 December 2026; approximately 30 teams.</td>
+</tr>
+<tr>
+<td>Final registration</td>
+<td>25 December on the hackathon timeline; conflicting 15 December date on general registration page.</td>
+</tr>
+<tr>
+<td>Initial review</td>
+<td>At least three reviewers per idea; feedback promised to all participating teams.</td>
+</tr>
+<tr>
+<td>Finalists</td>
+<td>Top 10 get a demo floor/stall on 9–10 January.</td>
+</tr>
+<tr>
+<td>Prizes</td>
+<td>₹75,000; ₹50,000; ₹25,000; popular prize ₹25,000. Total ₹1,75,000.</td>
+</tr>
+<tr>
+<td>Published team fee</td>
+<td>NITC ₹1,500; external ₹3,000; general registration page states fees include 18% GST.</td>
+</tr>
+<tr>
+<td>Capacity categories</td>
+<td>Maximum 10 NITC teams, 20 external teams on general registration page.</td>
+</tr>
+<tr>
+<td>Models</td>
+<td>Open-weight/local/on-premise/edge encouraged. Hosted APIs allowed for prototyping; final demo should use an open-weight model <strong>or show a credible migration path</strong>.</td>
+</tr>
+<tr>
+<td>IP</td>
+<td>Team retains created IP, subject to institutional policies and third-party rights/licences.</td>
+</tr>
+<tr>
+<td>Jury</td>
+<td>Named hackathon judges not found publicly. Organizers and speakers must not be relabelled judges.</td>
+</tr>
+<tr>
+<td>Important contact</td>
+<td>rcai2027@nitc.ac.in; +91 80788 40854.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon</a>, <a href="https://rcai2027.nitc.ac.in/assets/file/hackflyer2027.pdf" rel="noopener noreferrer" target="_blank">dedicated flyer</a>, <a href="https://rcai2027.nitc.ac.in/creg.php" rel="noopener noreferrer" target="_blank">fees</a>, <a href="https://rcai2027.nitc.ac.in/techpgm.php" rel="noopener noreferrer" target="_blank">NITC programme</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR programme</a>, <a href="https://rcai2027.nitc.ac.in/contact.php" rel="noopener noreferrer" target="_blank">contact</a>.</p>
+<h2 id="2-urgent-actions-and-complete-date-sequence">2. Urgent actions and complete date sequence</h2>
+<p>As of this snapshot, the advertised opening has passed and the idea deadline is eight calendar days away. The public team-account creation screen was reachable; that does <strong>not</strong> verify successful end-to-end submission or payment.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Published date/time</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Team registration / idea submission opens</td>
+<td>30 November 2026, 23:59 IST</td>
+<td>Captain creates team account.</td>
+</tr>
+<tr>
+<td>Initial team registration / idea submission closes</td>
+<td>10 December 2026, 23:59 IST</td>
+<td>Submit all application details before this.</td>
+</tr>
+<tr>
+<td>Shortlisting and feedback</td>
+<td>17 December 2026</td>
+<td>Watch captain's email and dashboard.</td>
+</tr>
+<tr>
+<td>Final registration closes</td>
+<td>25 December 2026, 23:59 IST</td>
+<td>Confirm payment process and deadline; see conflicts below.</td>
+</tr>
+<tr>
+<td>Introduction / learning workshop</td>
+<td>Thursday 7 January 2027, 13:00–17:00</td>
+<td>Plan to be on campus well before 13:00.</td>
+</tr>
+<tr>
+<td>Build begins</td>
+<td>Thursday 7 January, 17:00</td>
+<td>Start of detailed programme's 24-hour window.</td>
+</tr>
+<tr>
+<td>Build ends</td>
+<td>Friday 8 January, 17:00</td>
+<td>Exact code freeze / upload / evaluation mechanics unpublished.</td>
+</tr>
+<tr>
+<td>Finalist exhibition</td>
+<td>Saturday–Sunday 9–10 January</td>
+<td>Top 10 demo stalls; schedule details vary by source.</td>
+</tr>
+<tr>
+<td>Top-three presentations</td>
+<td>Sunday 10 January, 14:00–15:00</td>
+<td>Listed on COEIR programme, absent from NITC programme.</td>
+</tr>
+<tr>
+<td>Awards</td>
+<td>Sunday 10 January, 16:30–17:00</td>
+<td>Both detailed programmes agree on this awards slot.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommendation:</strong> Treat this as a potential <strong>four-day commitment</strong>, not a one-night trip. A finalist may need to be available from Thursday afternoon through Sunday evening, with travel either side. The top-three presentation slot also means you should not book an early Sunday departure.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon timeline</a>, <a href="https://rcai2027.nitc.ac.in/techpgm.php" rel="noopener noreferrer" target="_blank">technical programme</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR event</a>.</p>
+<h2 id="3-the-discrepancy-register-read-before-paying">3. The discrepancy register — read before paying</h2>
+<p>There is no visible revision history that establishes which entire site is newer. Prefer the most specific hackathon announcement for preparation, but obtain written confirmation where money, eligibility or travel is concerned.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Version A</th>
+<th>Version B</th>
+<th>Safest interpretation/action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hackathon registration deadline</td>
+<td>Hackathon: idea due 10 Dec, shortlist 17 Dec, final registration 25 Dec</td>
+<td>General fees page: hackathon registration due 15 Dec</td>
+<td>Submit idea by 10 Dec. Ask when shortlisted teams must pay; 15 Dec is before the published shortlist.</td>
+</tr>
+<tr>
+<td>Meaning of 'registration closes'</td>
+<td>Hackathon timeline distinguishes 10 Dec idea and 25 Dec final registration</td>
+<td>Same page footer says registration closes 10 Dec</td>
+<td>Likely two stages, but this is interpretation rather than a verified workflow.</td>
+</tr>
+<tr>
+<td>Prize pool</td>
+<td>Dedicated page/flyer: ₹1.75 lakh including popular prize</td>
+<td>General flyer: prizes up to ₹1.5 lakh</td>
+<td>Ranked top three sum to ₹1.5 lakh; adding popular prize explains the arithmetic, but verify the award terms.</td>
+</tr>
+<tr>
+<td>Demo dates</td>
+<td>Hackathon page/dedicated flyer: 9–10 Jan</td>
+<td>General flyer: 10 Jan</td>
+<td>Plan for both days if shortlisted to top 10.</td>
+</tr>
+<tr>
+<td>Build dates</td>
+<td>Hackathon page, brochure, both detailed programmes: 7–8 Jan</td>
+<td>CoE-AI upcoming-events card: 8–9 Jan</td>
+<td>Stronger, specific evidence supports 7–8 Jan; get confirmation before nonrefundable travel.</td>
+</tr>
+<tr>
+<td>Saturday opening</td>
+<td>NITC: reception 08:30–09:30; inauguration 09:30–10:30</td>
+<td>COEIR: reception 08:00–09:00; inauguration 09:00–10:00</td>
+<td>Arrive early; consult final programme.</td>
+</tr>
+<tr>
+<td>Saturday plenary</td>
+<td>NITC: Pragmatic AI for Engineering, 10:30–11:15</td>
+<td>COEIR: AI Policy Framework and Look Ahead, 10:00–10:45</td>
+<td>Speaker/session assignments are not settled consistently.</td>
+</tr>
+<tr>
+<td>Sunday programme</td>
+<td>NITC: five masterclasses 10:30–13:00; pitches 14:00–15:00</td>
+<td>COEIR: Physical and Infrastructure AI panel 09:30–11:00; pitches 11:30–13:00; top-three hackathon talks 14:00–15:00</td>
+<td>Do not assume masterclasses or final presentations will follow one version.</td>
+</tr>
+<tr>
+<td>Panels</td>
+<td>Brochure/NITC: three</td>
+<td>COEIR: four</td>
+<td>Updated/final arrangement needs confirmation.</td>
+</tr>
+<tr>
+<td>Energy versus privacy theme</td>
+<td>Dedicated hackathon page lists both</td>
+<td>COEIR programme mentions only energy</td>
+<td>Both advertised themes are credible; explicitly state your theme and ask if privacy entries are accepted across all stages.</td>
+</tr>
+<tr>
+<td>Refunds</td>
+<td>Fees page: no cancellation/refund after paying</td>
+<td>Policies: conditional refund consideration; erroneous/duplicate-payment handling; statutory-rights caveat</td>
+<td>Assume voluntary cancellation is nonrefundable unless written clarification says otherwise. This is not legal advice.</td>
+</tr>
+<tr>
+<td>Alumni attendance</td>
+<td>NITC promotional pages: 40–50</td>
+<td>COEIR sponsorship text: 100</td>
+<td>These are planning/marketing estimates, not verified attendance.</td>
+</tr>
+<tr>
+<td>Project-funding scale</td>
+<td>Proposal call says up to ₹1 Cr; programme discusses ₹25L/₹50L/₹1Cr pitches</td>
+<td>Sponsorship page targets 8–12 grants of ₹75,000–₹6 lakh; brochure numerical table shows ₹2.5L/₹5L/₹10L</td>
+<td>Separate funding programmes/aspirations may be conflated. None is a hackathon cash-prize entitlement.</td>
+</tr>
+<tr>
+<td>Project deadline</td>
+<td>Proposal page/template/image flyers: 26 Nov</td>
+<td>General flyer includes an apparent change to 30 Nov</td>
+<td>Both have passed as of this snapshot; ask if considering that separate call.</td>
+</tr>
+<tr>
+<td>Speaker affiliation</td>
+<td>Sukumaran Mathoor: IC Pro Solutions, Bengaluru on NITC speaker page</td>
+<td>IXS Academy LLP, Kochi on COEIR</td>
+<td>Use the name and topic; verify current affiliation before formal outreach.</td>
+</tr>
+<tr>
+<td>Older archive URL</td>
+<td>Search index had a 2025-labelled page at /rc2024/</td>
+<td>Live /rc2024/ returned 404; /research-colloquium-2024/ works</td>
+<td>Do not count the old search title as proof of an event in 2025.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon</a>, <a href="https://rcai2027.nitc.ac.in/creg.php" rel="noopener noreferrer" target="_blank">registration</a>, <a href="https://rcai2027.nitc.ac.in/policies.php" rel="noopener noreferrer" target="_blank">policies</a>, <a href="https://rcai2027.nitc.ac.in/assets/file/flyer2027.pdf" rel="noopener noreferrer" target="_blank">general flyer</a>, <a href="https://rcai2027.nitc.ac.in/assets/file/brochure2027.pdf" rel="noopener noreferrer" target="_blank">brochure</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR</a>, <a href="https://coeai.nitc.ac.in/upevents.php" rel="noopener noreferrer" target="_blank">CoE-AI event cards</a>, <a href="https://rcai2027.nitc.ac.in/cproject.php" rel="noopener noreferrer" target="_blank">funding call</a>, <a href="https://rcai2027.nitc.ac.in/sponsors.php" rel="noopener noreferrer" target="_blank">sponsors</a>, <a href="https://rcai2027.nitc.ac.in/panel.php" rel="noopener noreferrer" target="_blank">speakers</a>.</p>
+<h2 id="4-eligibility-and-qualifications">4. Eligibility and qualifications</h2>
+<h3 id="explicit-requirements">Explicit requirements</h3>
+<ol>
+<li>A team comprises <strong>three or four students</strong>.</li>
+<li>Every student is <strong>at least 18 years old</strong>.</li>
+<li>Every student is currently enrolled in an <strong>engineering college/institute</strong>.</li>
+<li>The invitation is to students from IITs, NITs and other engineering colleges <strong>in India</strong>.</li>
+<li>The first member is the <strong>captain</strong>, the single contact and person submitting for the team.</li>
+<li>Each participant can belong to <strong>one team only</strong>.</li>
+<li>One <strong>optional advisor</strong> can be included.</li>
+<li>Members must be available for scheduled <strong>in-person sessions</strong>.</li>
+<li>Interdisciplinary mixes—software, AI, engineering domain, data, hardware, business and design—are encouraged.</li>
+</ol>
+<h3 id="what-is-not-specified-publicly">What is <em>not</em> specified publicly</h3>
+<ul>
+<li>No published CGPA cutoff, entrance-test score, prior win, publication requirement or coding certificate.</li>
+<li>No published year-of-study restriction.</li>
+<li>No explicit published division between undergraduate, master's and doctoral eligibility.</li>
+<li>No explicit approval of mixed-college teams. 'No college limits' on the flyer does not settle whether a single team may mix colleges.</li>
+<li>No explicit resolution for MCA, BCA, BSc, MSc, MBA, diploma or architecture students. Being enrolled <em>at</em> an engineering institute and studying an engineering degree are not identical conditions; do not guess the intended boundary.</li>
+<li>No published nationality rule beyond the invitation to institutions in India.</li>
+<li>No stated advisor qualification, advisor fee, advisor attendance requirement, or extent of permitted assistance during the build.</li>
+<li>No published team-substitution, captain-change, withdrawal or multiple-idea policy.</li>
+<li>No published procedure to classify a mixed NITC/external team for quota and fees.</li>
+</ul>
+<p><strong>Important:</strong> The flyer says 'NO BRANCH LIMITS. NO COLLEGE LIMITS.' Read that with, not instead of, the dedicated eligibility paragraph. It supports broad participation across engineering branches and institutions, not an unrestricted public competition for school students or working professionals.</p>
+<p><strong>Recommendation:</strong> If your team is nonstandard, email all members' degrees, institutions and ages together and ask for a yes/no eligibility confirmation before paying.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Rules and eligibility</a>, <a href="https://rcai2027.nitc.ac.in/assets/file/hackflyer2027.pdf" rel="noopener noreferrer" target="_blank">flyer</a>.</p>
+<h2 id="5-application-and-registration-walkthrough">5. Application and registration walkthrough</h2>
+<h3 id="publicly-visible-team-account-screen">Publicly visible team-account screen</h3>
+<p>The dedicated <a href="https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php" rel="noopener noreferrer" target="_blank">hackathon signup</a> asks for:</p>
+<ul>
+<li>Entry category: <strong>NITC</strong> or <strong>Other</strong>.</li>
+<li>Institute name.</li>
+<li>Team name, maximum <strong>30 characters</strong>.</li>
+<li>Captain's email, used as the team login ID and primary contact.</li>
+<li>Password, minimum <strong>8 characters</strong>.</li>
+<li>Confirm password.</li>
+</ul>
+<p>The <a href="https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-login.php" rel="noopener noreferrer" target="_blank">team login</a> uses the captain's registered email/password to manage the team and application.</p>
+<p><strong>Boundary:</strong> The application dashboard is behind login. Its complete field list, upload formats, word-count implementation, edit/lock rules, consent wording, email-verification behaviour and final submission receipt were not verified. Creating a team account is not established as equivalent to submitting an idea.</p>
+<h3 id="explicit-idea-writing-limits">Explicit idea-writing limits</h3>
+<p>The dedicated hackathon rules name three separate fields:</p>
+<ol>
+<li>Idea description — <strong>250 words maximum</strong>.</li>
+<li>Business value — <strong>250 words maximum</strong>.</li>
+<li>Deployment/demo plan — <strong>250 words maximum</strong>.</li>
+</ol>
+<p>Reviewers will stop reading beyond the limit. This is not a single 750-word free-form essay. Prior work and AI coding assistants must be declared in the form.</p>
+<h3 id="a-strong-structure-for-those-three-fields-recommendation">A strong structure for those three fields — recommendation</h3>
+<p><strong>Idea description:</strong> user and painful problem; theme; relevant data; proposed ML/AI method; what is new; measurable test; uncertainty/safety boundary.</p>
+<p><strong>Business value:</strong> who operates and pays; current workflow/baseline; time, energy, cost or risk affected; how benefit is calculated; adoption constraint; realistic path beyond the event.</p>
+<p><strong>Deployment/demo:</strong> exact input-to-output demonstration; open-weight/local architecture and hardware; pre-existing versus event-built components; fallback; evaluation; what works offline; the single core capability you will finish in 24 hours.</p>
+<p>Aim for around 200–230 words per field, leaving margin for different counters. Do not pad it with generic AI enthusiasm.</p>
+<h3 id="general-conference-registration-is-a-different-public-form">General conference registration is a different public form</h3>
+<p>The <a href="https://rcai2027.nitc.ac.in/registration.php" rel="noopener noreferrer" target="_blank">general registration form</a> requests name, gender, email, phone, nationality, institution, category, paper details where applicable, fee, transaction date/reference, receipt and ID proof. Receipt/ID uploads advertise PDF/PNG/JPG up to <strong>10 MB</strong>. It includes policy acceptance and a 'Register and Pay' button.</p>
+<p>Do not assume this general delegate form substitutes for the dedicated hackathon account/application. The fee instructions also describe paying and then uploading a receipt, so confirm the actual sequence for shortlisted hackathon teams. No functioning payment transaction was tested.</p>
+<h2 id="6-fees-inclusions-refund-risk-and-realistic-budgeting">6. Fees, inclusions, refund risk and realistic budgeting</h2>
+<h3 id="published-hackathon-team-fees">Published hackathon team fees</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th style="text-align: right;">Published fee</th>
+<th style="text-align: right;">Published maximum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NITC hackathon team</td>
+<td style="text-align: right;">₹1,500</td>
+<td style="text-align: right;">10 teams</td>
+</tr>
+<tr>
+<td>External hackathon team</td>
+<td style="text-align: right;">₹3,000</td>
+<td style="text-align: right;">20 teams</td>
+</tr>
+</tbody>
+</table>
+<p>The general page states all registration fees include <strong>18% GST</strong>. The labels are team fees, not individual fees. On that reading, an external four-person team would split ₹750 each and a three-person team ₹1,000 each; these are simple arithmetic shares, not separately advertised prices.</p>
+<p><strong>Unresolved:</strong> Does that fee cover the whole team for the main colloquium, the workshop, meals during the build, all showcase days, advisor access, a stall, and individual certificates? The public pages do not tie all those benefits explicitly to hackathon team registration.</p>
+<h3 id="general-colloquium-fees-for-completeness">General colloquium fees, for completeness</h3>
+<p>Amounts below are early / late / spot, in rupees; page says GST included.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th style="text-align: right;">Early</th>
+<th style="text-align: right;">Late</th>
+<th style="text-align: right;">Spot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NITC alumni author</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">3,500</td>
+<td style="text-align: right;">4,000</td>
+</tr>
+<tr>
+<td>NITC alumni delegate</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">3,500</td>
+</tr>
+<tr>
+<td>NITC faculty author</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">3,500</td>
+</tr>
+<tr>
+<td>NITC faculty delegate</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: right;">3,000</td>
+</tr>
+<tr>
+<td>NITC student author</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">2,500</td>
+</tr>
+<tr>
+<td>NITC student delegate</td>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">2,000</td>
+</tr>
+<tr>
+<td>Industry author</td>
+<td style="text-align: right;">3,500</td>
+<td style="text-align: right;">4,000</td>
+<td style="text-align: right;">4,500</td>
+</tr>
+<tr>
+<td>Industry delegate</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">3,500</td>
+<td style="text-align: right;">4,000</td>
+</tr>
+<tr>
+<td>Non-NITC faculty author</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">3,500</td>
+<td style="text-align: right;">4,000</td>
+</tr>
+<tr>
+<td>Non-NITC faculty delegate</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: right;">3,000</td>
+<td style="text-align: right;">3,500</td>
+</tr>
+<tr>
+<td>Non-NITC student author</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">2,500</td>
+<td style="text-align: right;">3,000</td>
+</tr>
+<tr>
+<td>Non-NITC student delegate</td>
+<td style="text-align: right;">1,500</td>
+<td style="text-align: right;">2,000</td>
+<td style="text-align: right;">2,500</td>
+</tr>
+</tbody>
+</table>
+<p>Early bird closes <strong>15 December</strong>, late registration <strong>31 December</strong>, spot <strong>9 January</strong>. General registration says one registration includes technical sessions, keynotes, posters/panels, refreshments and lunch on colloquium days, dinner/cultural programme, and a kit/materials. Do not automatically apply this individual-registration package to every member of a hackathon team.</p>
+<h3 id="refunds-and-payment-precautions">Refunds and payment precautions</h3>
+<ul>
+<li>Fees page explicitly says <strong>no cancellation or refund once paid</strong>.</li>
+<li>Policies page discusses consideration under announced conditions; duplicate/error payments may be refunded after verification; cancellation/postponement arrangements would be communicated; legal refund rights are not excluded.</li>
+<li>Pay <strong>only through the official mechanism</strong>, retain the receipt/reference and verify the correct category.</li>
+<li>Do not interpret a sponsor's bank details or a social-media message as the official participant payment method.</li>
+</ul>
+<h3 id="budget-checklist-recommendation-not-published-pricing">Budget checklist — recommendation, not published pricing</h3>
+<p>Budget separately for the team fee, return travel, local transport, accommodation for the actual required nights, food not explicitly included, compute/API costs, hardware, printing/demo materials and contingency. No verified hackathon-specific travel reimbursement, free hostel allocation or January 7–8 catering package was found.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/creg.php" rel="noopener noreferrer" target="_blank">Fees/instructions</a>, <a href="https://rcai2027.nitc.ac.in/policies.php" rel="noopener noreferrer" target="_blank">policies</a>, <a href="https://rcai2027.nitc.ac.in/registration.php" rel="noopener noreferrer" target="_blank">general form</a>.</p>
+<h2 id="7-complete-published-competition-and-technology-rules">7. Complete published competition and technology rules</h2>
+<h3 id="competition-conduct">Competition conduct</h3>
+<ul>
+<li>Team size 3–4 students; captain is the first member and single contact.</li>
+<li>One team per participant.</li>
+<li>Optional advisor.</li>
+<li>Interdisciplinary teams encouraged.</li>
+<li>Three named submission fields capped at 250 words each.</li>
+<li>Ideas must be grounded in <strong>real data, physics, verified enterprise systems, or human-in-the-loop processes</strong>.</li>
+<li>A general chatbot wrapper is explicitly described as unlikely to score well.</li>
+<li>Declare pre-existing <strong>code, data, models, papers and AI coding assistants</strong>.</li>
+<li>Undeclared prior work <strong>may lead to disqualification</strong>.</li>
+<li>Captain submits on behalf of the team, with all members agreeing to originality/responsibility terms.</li>
+<li>Shortlisted teams attend the NITC 24-hour build <strong>on the respective ideas proposed</strong>.</li>
+</ul>
+<h3 id="ai-deploymentgovernance">AI deployment/governance</h3>
+<ul>
+<li>Open-weight models that can run locally, on premises or at the edge are encouraged.</li>
+<li>The page gives <strong>Sarvam, gpt-oss, Gemma and Mistral Small</strong> as examples, not a closed approved-model list.</li>
+<li>Hosted APIs may be used for prototyping.</li>
+<li>The final demo should use an open-weight model <strong>or demonstrate a credible migration path to one</strong>.</li>
+<li>Verify the licence and usage restrictions of every model and component.</li>
+<li>Show how the solution is <strong>sovereign, explainable, secure, observable and responsible</strong>.</li>
+<li>Include fallback and human escalation when the model is uncertain.</li>
+</ul>
+<h3 id="rules-that-should-not-be-invented">Rules that should not be invented</h3>
+<p>The public material reviewed does <strong>not</strong> say that every line of code must be written after 17:00; it does require disclosure. It does not publish a definitive allowance for completed prebuilt products either. It does not ban AI coding tools outright. It does not require a particular cloud, GPU, programming language, framework, Git provider or one of the four example model brands. It does not explicitly require an LLM for every forecasting/classification solution. It does not require the team's entire codebase to become open source.</p>
+<p>Ask about allowed preparation, data cleaning, pretrained weights, scaffolding, previous projects and post-build bug fixes. Disclosure is necessary; it may not be sufficient to make every type of prior work acceptable.</p>
+<p><strong>Source:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon rules</a>.</p>
+<h2 id="8-selection-judging-and-prizes">8. Selection, judging and prizes</h2>
+<h3 id="published-process">Published process</h3>
+<p><strong>Idea review → ~30 teams → in-person build → top 10 demonstration stalls → awards.</strong></p>
+<ul>
+<li>Each idea is evaluated by <strong>at least three reviewers</strong>.</li>
+<li>Approximately <strong>30 teams</strong> shortlisted.</li>
+<li>Feedback provided to <strong>all participating teams</strong>.</li>
+<li>General registration lists <strong>10 NITC + 20 external</strong> maximum team slots; ask how that interacts with merit ranking and waiting lists.</li>
+<li>Top <strong>10 teams</strong> shortlisted for final evaluation and given a stall/demo floor on 9–10 January.</li>
+<li>COEIR's programme adds top-three presentations to attendees on Sunday 14:00–15:00.</li>
+</ul>
+<h3 id="prize-breakdown">Prize breakdown</h3>
+<table>
+<thead>
+<tr>
+<th>Award</th>
+<th style="text-align: right;">Advertised amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td style="text-align: right;">₹75,000</td>
+</tr>
+<tr>
+<td>Second</td>
+<td style="text-align: right;">₹50,000</td>
+</tr>
+<tr>
+<td>Third</td>
+<td style="text-align: right;">₹25,000</td>
+</tr>
+<tr>
+<td>Popular</td>
+<td style="text-align: right;">₹25,000</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>₹1,75,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Popular prize is described as based on attendee feedback. Exact voting method, who can vote, duplicate-vote controls, whether a ranked winner can also win popular prize, ties, tax/TDS, per-team disbursement, documents needed and payout timing are not published in the reviewed material.</p>
+<h3 id="judges-what-is-actually-known">Judges: what is actually known</h3>
+<p><strong>No named hackathon jury was found.</strong> Named organizing chairs, steering members, speakers, alumni and research-funding pitch judges are not automatically hackathon judges. Promotional invitations to alumni to judge pitches do not assign those individuals to this jury.</p>
+<p>No public weighted rubric, score sheet, conflict-of-interest policy, appeal rule, tie-break sequence, pitch duration, Q&amp;A duration or shortlist score threshold was found. Nor was a named list of the three initial reviewers found.</p>
+<h3 id="what-the-rules-suggest-will-matter-interpretation-not-a-secret-rubric">What the rules suggest will matter — interpretation, not a secret rubric</h3>
+<p>Prepare evidence for theme relevance, actual data/domain grounding, useful AI beyond a wrapper, a working integrated solution, deployment ownership, measurable engineering/business benefit, uncertainty/fallback, security/privacy, observability, original contribution and honest disclosure. Do not attach invented scoring percentages to these signals.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon</a>, <a href="https://rcai2027.nitc.ac.in/creg.php" rel="noopener noreferrer" target="_blank">fees/quota</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR top-three presentation slot</a>.</p>
+<h2 id="9-people-hackathon-leadership-and-verified-qualifications">9. People: hackathon leadership and verified qualifications</h2>
+<h3 id="vinod-pathari-published-nitc-hackathon-chair">Vinod Pathari — published NITC hackathon chair</h3>
+<ul>
+<li>Associate Professor, Computer Science and Engineering, NIT Calicut.</li>
+<li>Official faculty profile lists <strong>BTech, REC Calicut; MTech, IIT Kanpur; PhD, IIT Bombay</strong>.</li>
+<li>Official specialization: <strong>Information Security Management</strong>.</li>
+<li>Professional contact: <strong>pathari@nitc.ac.in</strong>, office <strong>+91 495 2286803</strong>.</li>
+<li>CoE-AI management history lists him as CITRA Vice Chair in the 2022–August 2026 grouping.</li>
+</ul>
+<p><strong>Preparation implication:</strong> Be ready to explain access control, trust boundaries, security assumptions and why your privacy claims follow from the architecture. This is sensible preparation given his background, <strong>not evidence of his personal judging preferences or confirmation he is a judge</strong>.</p>
+<p><strong>Sources:</strong> <a href="https://nitc.ac.in/department/computer-science-amp-engineering/faculty-and-staff/faculty/f6ebabe0-ef35-4efd-964a-59325844b7c5" rel="noopener noreferrer" target="_blank">1</a>, <a href="https://coeai.nitc.ac.in/manage.php" rel="noopener noreferrer" target="_blank">management history</a>, <a href="https://rcai2027.nitc.ac.in/team.php" rel="noopener noreferrer" target="_blank">event committee</a>.</p>
+<h3 id="hiran-v-nath-published-nitc-hackathon-chair">Hiran V Nath — published NITC hackathon chair</h3>
+<ul>
+<li>Assistant Professor, Computer Science and Engineering, NIT Calicut in public faculty/background sources.</li>
+<li><strong>PhD in Computer Science, University of Hyderabad / IDRBT</strong>, awarded 2017; research topic: advanced persistent threat surveillance.</li>
+<li><strong>MTech Cyber Security, Amrita</strong>; <strong>BTech Information Technology, University of Kerala</strong>.</li>
+<li>Exchange research at <strong>University at Buffalo</strong>, in information assurance/biometrics, is described in his CV.</li>
+<li>Research interests include cyber/banking security, malware, network vulnerability analysis, penetration testing and digital forensics.</li>
+<li>Personal academic site lists awarded US patents <strong>US9959406B2</strong> and <strong>US10262139B2</strong> concerning privilege-escalation malware and data-breach/ransomware detection/prevention.</li>
+<li>CoE-AI's CRC page lists him and S D Madhu Kumar as nodal officers for NITC's Cyber Resilience Centre.</li>
+<li>Professional email listed in NITC sources: <strong>hiranvnath@nitc.ac.in</strong>.</li>
+</ul>
+<p><strong>Preparation implication:</strong> Demonstrate failure containment, realistic data handling and test evidence rather than claiming 'secure because it uses AI' or 'private because it runs locally.' Again, he is a published chair, not a confirmed hackathon juror.</p>
+<p><strong>Sources:</strong> <a href="https://sites.google.com/site/hiranvnath/" rel="noopener noreferrer" target="_blank">1</a>, <a href="https://people.cse.nitc.ac.in/hiranvnath/biocv" rel="noopener noreferrer" target="_blank">2</a>, <a href="https://sites.google.com/site/hiranvnath/home-1/curriculum-vitae" rel="noopener noreferrer" target="_blank">4</a>, <a href="https://coeai.nitc.ac.in/crc.php" rel="noopener noreferrer" target="_blank">CRC</a>, <a href="https://rcai2027.nitc.ac.in/team.php" rel="noopener noreferrer" target="_blank">committee</a>. The older personal CV endpoint was indexed but failed direct page extraction; educational facts were cross-checked against the accessible personal-site indexed material.</p>
+<h3 id="other-hackathon-associated-names">Other hackathon-associated names</h3>
+<ul>
+<li><strong>Lijiya A</strong> and <strong>Ashraf Alam</strong> — listed under 'Hackathon Session' in the official organizing committee. Their listing does not establish jury membership.</li>
+<li>Public indexed COEIR promotional text additionally names <strong>Bobby Rajagopal</strong> and <strong>Dipanjan Dutta</strong> as alumni hackathon chairs, alongside Vinod Pathari and Hiran V Nath. The main NITC committee page lists only the two NITC chairs, so label these as additional promotional-role evidence rather than silently rewriting the official committee. <a href="https://www.linkedin.com/in/binshadh-basheer-369476227/" rel="noopener noreferrer" target="_blank">3</a></li>
+</ul>
+<p>For authoritative participation questions, start with the event mailbox rather than contacting every committee member.</p>
+<h2 id="10-all-18-published-panelkeynote-speakers">10. All 18 published panel/keynote speakers</h2>
+<p>These are the roles the event pages advertise. They are <strong>not a confirmed hackathon judge list</strong>, and the site does not assign every person to a particular session. Alumni years below come from COEIR and describe that page's alumni association, not independently audited degree histories.</p>
+<table>
+<thead>
+<tr>
+<th>Person</th>
+<th>Published affiliation/role</th>
+<th>COEIR NITC year</th>
+<th>Useful discussion angle — my interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dipanjan Dutta</td>
+<td>Head of Solutions Engineering, Sanas AI, Bengaluru</td>
+<td>1996</td>
+<td>Integration, enterprise deployment, speech/voice systems.</td>
+</tr>
+<tr>
+<td>Harisankar Radhakrishnan</td>
+<td>CEO, Technopark, Thiruvananthapuram</td>
+<td>Not given</td>
+<td>Ecosystem, scaling and industry connections.</td>
+</tr>
+<tr>
+<td>Anjana A Karumathil</td>
+<td>Associate Professor of Practice, IIM Kozhikode</td>
+<td>2000</td>
+<td>Adoption, work, organizational value and accountable AI.</td>
+</tr>
+<tr>
+<td>Shabana K M</td>
+<td>Senior Project Scientist, Wadhwani School of Data Science &amp; AI, IIT Madras</td>
+<td>2013</td>
+<td>Learning systems, evaluation and AI literacy.</td>
+</tr>
+<tr>
+<td>Deepak Warrier</td>
+<td>Chief AI Officer, Mstack AI, Bengaluru</td>
+<td>1998</td>
+<td>Enterprise AI strategy, deployment, measurable value.</td>
+</tr>
+<tr>
+<td>Bhaswar Goswami</td>
+<td>Co-founder and COO, Secondbrain.AI, Pune</td>
+<td>1998</td>
+<td>Productization, operations and buyer value.</td>
+</tr>
+<tr>
+<td>Nikkitha Shanker</td>
+<td>Co-founder and CEO, SuperBryn; event page lists San Francisco Bay Area</td>
+<td>2012</td>
+<td>AI testing, failure detection, observability and reliability.</td>
+</tr>
+<tr>
+<td>Anupama Reddy</td>
+<td>Country Manager, Managed Services Delivery, HP, Gurugram</td>
+<td>Not given</td>
+<td>Service operations, maintainability and scale.</td>
+</tr>
+<tr>
+<td>Shantanu Chandra</td>
+<td>Managing Director / Head of Applied Science, CIB Payments, JPMorganChase, Seattle</td>
+<td>1998</td>
+<td>Applied science, financial workflows and governance.</td>
+</tr>
+<tr>
+<td>Abbad Maliyekkal</td>
+<td>Founder, IQUED/Pentadots; Project Engineer, HTIC, IIT Madras Research Park</td>
+<td>2023</td>
+<td>Early-stage products, prototyping and healthcare translation.</td>
+</tr>
+<tr>
+<td>Abhilash Edacherian</td>
+<td>Assistant Professor, King Khalid University, Saudi Arabia</td>
+<td>1998</td>
+<td>Research-to-practice and COEIR support.</td>
+</tr>
+<tr>
+<td>Pradeep Kumar Ashok</td>
+<td>Senior Research Scientist, Drilling Automation, UT Austin; COEIR also lists Intellicess co-founder/CTO</td>
+<td>1998</td>
+<td>Physical systems, controls, deployment and engineering evidence.</td>
+</tr>
+<tr>
+<td>S D Madhu Kumar</td>
+<td>Professor, NIT Calicut; CoE-AI chairperson</td>
+<td>Not given</td>
+<td>AI/cloud/cybersecurity, institutional collaboration.</td>
+</tr>
+<tr>
+<td>Bobby Rajagopal</td>
+<td>Head, AI and Digital Transformation, DSAT Consulting Services, UAE; COEIR also lists Aqlaar Tech partner/CTO</td>
+<td>1998</td>
+<td>Enterprise architecture, business value and mentorship.</td>
+</tr>
+<tr>
+<td>Srijith P K</td>
+<td>Associate Professor, IIT Hyderabad</td>
+<td>2002</td>
+<td>Probabilistic ML, uncertainty and reliable evaluation.</td>
+</tr>
+<tr>
+<td>Sukumaran Mathoor</td>
+<td>NITC page: IC Pro Solutions, Bengaluru; COEIR: IXS Academy LLP, Kochi</td>
+<td>1981</td>
+<td>Industry 4.0 training and practical engineering skills.</td>
+</tr>
+<tr>
+<td>Nabeel P M</td>
+<td>Principal Project Scientist, IIT Madras; COEIR calls him Principal Scientist, Cardiovascular Science &amp; Engineering</td>
+<td>Not given</td>
+<td>Instrumentation, real-world validation and medical-device translation.</td>
+</tr>
+<tr>
+<td>Vinod Sankaranarayanan</td>
+<td>Head, Digital Health and Digital Public Infrastructure, Thoughtworks, Bengaluru</td>
+<td>1998</td>
+<td>Ownership, deployment, digital public infrastructure.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/panel.php" rel="noopener noreferrer" target="_blank">NITC speaker roster</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR speakers</a>.</p>
+<h3 id="additional-qualification-checks">Additional qualification checks</h3>
+<ul>
+<li><strong>Srijith P K:</strong> IIT Hyderabad's own profile lists a <strong>PhD from IISc Bengaluru</strong> and interests in probabilistic ML, Bayesian learning and deep learning. An IITH-hosted course biography lists <strong>MTech CSE, IIT Bombay; BTech CSE, NIT Calicut</strong>, and Sheffield/Melbourne postdoctoral work. <a href="https://iith.ac.in/cse/srijith/" rel="noopener noreferrer" target="_blank">1</a>, <a href="https://people.iith.ac.in/srijith/sina/home.html" rel="noopener noreferrer" target="_blank">4</a></li>
+<li><strong>Shabana K M:</strong> personal academic page lists <strong>PhD IIT Palakkad (2019–2025), MTech NIT Calicut (2011–2013), BTech Amrita, Kollam (2007–2011)</strong>. Research concerns AI for education, personalized activity sequencing and educational data mining; CurriculumTutor received an AIED 2022 best-paper award according to her academic profile and another event biography. IIT Palakkad's thesis list confirms her 2025 thesis. <a href="https://shabanakm.github.io/" rel="noopener noreferrer" target="_blank">1</a>, <a href="https://charcha26.thespark.org.in/speakers-2026/dr-shabana-k-m" rel="noopener noreferrer" target="_blank">2</a>, <a href="https://iitpkd.ac.in/phd-theses" rel="noopener noreferrer" target="_blank">5</a></li>
+<li><strong>Anjana Karumathil:</strong> published biography identifies <strong>PhD organizational behaviour, IIM Bangalore; MBA, University of Strathclyde; engineering undergraduate degree, NIT Calicut</strong>, and experience at Deloitte/TCS. IIMB lists her 2022 doctoral thesis on relatedness and skilled gig workers. <a href="https://www.forbesindia.com/article/iim-kozhikode/the-myth-of-algorithmic-transparency/79255/1" rel="noopener noreferrer" target="_blank">4</a>, <a href="https://www.iimb.ac.in/programmes/doctoral-programme/alumni" rel="noopener noreferrer" target="_blank">2</a></li>
+<li><strong>Nabeel P M:</strong> webinar biography lists <strong>BTech EEE, GEC Barton Hill (2012); MS and PhD biomedical instrumentation, IIT Madras (2019)</strong> and research in cuffless blood-pressure measurement, cardiovascular modelling and instrumentation. That older biography should not be used for current patent/publication counts. <a href="https://www.adinstruments.com/support/videos/pulse-wave-velocity-webinar-dr-nabeel-p-m" rel="noopener noreferrer" target="_blank">2</a></li>
+<li><strong>Nikkitha Shanker:</strong> her investor describes her as an NIT Calicut graduate and a previous Shoppre co-founder; SuperBryn's work is voice-AI evaluation and observability. This supports a professional background, not a prediction she will judge a particular track. <a href="https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-superbryn-2" rel="noopener noreferrer" target="_blank">2</a></li>
+</ul>
+<p>Degrees for the remaining speakers were not independently established to a comparable standard. I have deliberately not filled them from name matches or scraped contact databases.</p>
+<h2 id="11-full-organizing-and-steering-committees">11. Full organizing and steering committees</h2>
+<p>The event's committee page publishes the following roles. Unless noted otherwise, affiliations are NIT Calicut. These are committee roles, not additional jury appointments.</p>
+<table>
+<thead>
+<tr>
+<th>Responsibility</th>
+<th>Names</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Patron</td>
+<td>Prasad Krishna, Director, NIT Calicut</td>
+</tr>
+<tr>
+<td>General chairs</td>
+<td>Abhilash Edacherian (King Khalid University); Pradeep Kumar Ashok (UT Austin); S D Madhu Kumar</td>
+</tr>
+<tr>
+<td>Organizing chairs</td>
+<td>Priya Chandran; Santosh G Thampi; Kumaravel S</td>
+</tr>
+<tr>
+<td>Technical programme chairs</td>
+<td>Shihabudheen K V; Munavar Fairooz C</td>
+</tr>
+<tr>
+<td>Finance chair / treasurer</td>
+<td>Hema K Menon, Tata Elxsi</td>
+</tr>
+<tr>
+<td>Local organizing chairs</td>
+<td>Rakesh Warrier R; Prateek Negi; Preethi M</td>
+</tr>
+<tr>
+<td>Hackathon chairs</td>
+<td>Vinod Pathari; Hiran V Nath</td>
+</tr>
+<tr>
+<td>Publicity</td>
+<td>Vrinda Varma; Anu Mary Chacko; Jay Prakash; Venkitesh Hariharan (enGen Global)</td>
+</tr>
+<tr>
+<td>Accommodation, transport, hospitality</td>
+<td>Ravindra Kumar; Chandra Shekar Bestha</td>
+</tr>
+<tr>
+<td>Publishing, printing, certificates</td>
+<td>Abdul Nazeer K A; Arjun Anil Kumar; Ashutosh Mishra</td>
+</tr>
+<tr>
+<td>Registration</td>
+<td>Sanjay M; Sreekanth V K; Arun Raj Kumar P</td>
+</tr>
+<tr>
+<td>Food / cultural programme</td>
+<td>Anu Mary Chacko; B Umamaheswara Sharma</td>
+</tr>
+<tr>
+<td>Technical sessions</td>
+<td>Prabu M; Jay Prakash; Prateek Negi</td>
+</tr>
+<tr>
+<td>Stage, photography, mementos</td>
+<td>Jayaraj P B; Vidhya Kamakshi; Labeeba K</td>
+</tr>
+<tr>
+<td>Poster sessions</td>
+<td>Sudeep P V; Nimal Madhu M</td>
+</tr>
+<tr>
+<td>Exhibition / stalls</td>
+<td>Rakesh Warrier R; Athkuri Sai Saketha Chandra; Benil Joseph; Beljith P</td>
+</tr>
+<tr>
+<td>Hackathon session</td>
+<td>Lijiya A; Ashraf Alam</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Steering committee:</strong> Abhilash Edacherian; Bobby Rajagopal (DSAT Consulting Services, UAE); Hema K Menon (Tata Elxsi); Pradeep Kumar Ashok; S D Madhu Kumar.</p>
+<p>The public text contains spelling/order variants for some faculty names across pages. Use an individual's institutional profile for formal correspondence rather than assuming every event-page spelling is canonical.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/team.php" rel="noopener noreferrer" target="_blank">Organizing committee</a>, <a href="https://rcai2027.nitc.ac.in/scommitte.php" rel="noopener noreferrer" target="_blank">steering</a>.</p>
+<h2 id="12-organizer-credibility-institutions-and-surrounding-ecosystem">12. Organizer credibility, institutions and surrounding ecosystem</h2>
+<h3 id="coeir-and-fair">COEIR and FAIR</h3>
+<p>COEIR is the <strong>Center of Excellence in Industrial Research</strong>, operating under an NITC-alumni-managed nonprofit, <strong>Academic Excellence in Industrial Research Foundation</strong>, described as FAIR and a Section 8 company. Its formation was approved by NITC's Director in <strong>2023</strong>, according to its own FAQ/sponsorship descriptions. This was not an independent company-registry audit.</p>
+<p>Its four recurring areas are industry outreach, faculty research support, student mentorship/startup/competition support, and a student–faculty–alumni conference. Its FAQ names foundation directors <strong>Abhilash Edacherian</strong> and <strong>Hemadevi Kayappurath</strong>. It says funds are held and allocated by the nonprofit and members receive annual activity/funding updates.</p>
+<p>Volunteer leads: Bobby Rajagopal for industry outreach; Pradeepkumar Ashok and Abhilash Edacherian for faculty research; Abhilash/Bobby for mentorship; Abhilash/Hema Menon/Pradeep for events; Pradeep for media; Pradeep/Bobby for fundraising. The about page says an advisory board will be formed in 2026/27, so do not represent that proposed board as a published final membership list.</p>
+<p><strong>Sources:</strong> <a href="https://coeir.org/about/" rel="noopener noreferrer" target="_blank">About</a>, <a href="https://coeir.org/faq/" rel="noopener noreferrer" target="_blank">FAQ</a>, <a href="https://coeir.org/activities/" rel="noopener noreferrer" target="_blank">activities</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">2027 event</a>.</p>
+<h3 id="coe-ai-nit-calicut">CoE-AI, NIT Calicut</h3>
+<p>CoE-AI's about page says it was established in <strong>2025</strong> to develop scalable AI solutions and products, with a vision centred on safety, security and sustainability. Its management lists <strong>S D Madhu Kumar</strong> as chairperson and <strong>Munavar Fairooz C</strong> as vice chair. Its research is interdisciplinary, not confined to conversational AI.</p>
+<p>The <strong>SAMUDRA</strong> expansion is <em>Sustainable Applications for Mobility, Urban Development, and Resilience using Artificial Intelligence</em>. Published work includes smart traffic/RL signal optimization, traveller security/multimodal travel, flood/crowd decision support, structural-health-monitoring digital twins and smart parking. Listed consortium parties include IIT Madras, IIT Bombay, DUK Kerala, LTTS, Tata Elxsi, Quantamweave, Kozhikode Municipality, Kerala Police and JMR Infotech. <strong>These are consortium partners, not automatically hackathon sponsors or promised data providers.</strong></p>
+<p><strong>NEOHIVE AI Innovation Lab:</strong> CoE-AI says it was inaugurated <strong>27 December 2025</strong>, powered by JMR Infotech's AI Innovation Team, supporting applied AI, industry collaboration, hands-on learning, internships and joint research. The existence of a lab does not mean competitors get its GPUs or proprietary datasets.</p>
+<p><strong>Cyber Resilience Centre / CLICK:</strong> CoE-AI describes CLICK as a Kerala Police/Home Department community cybersecurity initiative launched <strong>31 October 2026</strong>, with Cyber First Responder and Cyber Safe Villages programmes. NITC is described as Kozhikode's anchor institute; Prasad Krishna is academic head and Madhu Kumar/Hiran V Nath are nodal officers. This is relevant background for privacy/security projects, not an announced challenge specification.</p>
+<p><strong>Sources:</strong> <a href="https://coeai.nitc.ac.in/about.php" rel="noopener noreferrer" target="_blank">About</a>, <a href="https://coeai.nitc.ac.in/manage.php" rel="noopener noreferrer" target="_blank">management</a>, <a href="https://coeai.nitc.ac.in/consortium.php" rel="noopener noreferrer" target="_blank">SAMUDRA</a>, <a href="https://coeai.nitc.ac.in/ailab.php" rel="noopener noreferrer" target="_blank">NEOHIVE</a>, <a href="https://coeai.nitc.ac.in/crc.php" rel="noopener noreferrer" target="_blank">CRC</a>.</p>
+<h3 id="coe-ai-research-areas-relevant-to-idea-selection">CoE-AI research areas relevant to idea selection</h3>
+<p>The public research pages include AI/cloud/cybersecurity; smart traffic/parking; infrastructure digital twins; assistive technology; network-flow analysis; NLP/deep learning; ML for software engineering; hardware acceleration; healthcare/precision medicine; prediction/control; energy-storage deterioration; agriculture/geospatial AI; water-demand modelling; responsible/theoretical AI; ultrasound; and drug-delivery modelling.</p>
+<p>Published faculty associations include Shihabudheen K V for prediction/control; Nimal Madhu M for energy-storage deterioration/estimation; Ashutosh Mishra for AI hardware; Sreekanth V K for responsible AI; Jay Prakash for NLP; Lijiya A for assistive/sustainability AI. These are research connections, not promised mentors.</p>
+<p><strong>Sources:</strong> <a href="https://coeai.nitc.ac.in/research.php" rel="noopener noreferrer" target="_blank">Research</a>, <a href="https://coeai.nitc.ac.in/" rel="noopener noreferrer" target="_blank">CoE-AI home</a>.</p>
+<h3 id="other-linked-coe-ai-pages">Other linked CoE-AI pages</h3>
+<ul>
+<li><code>faculty.php</code> and <code>pop.php</code> expose minimal headings in their public text; no additional hackathon jury was found there.</li>
+<li><code>people.php</code>/<code>manage.php</code> list management; <code>phdstudent.php</code> and <code>intern.php</code> list scholars/interns, not hackathon finalists.</li>
+<li><code>program.php</code> and <code>news.php</code> list DHP'25 (27–29 Nov 2025), YouTube/digital-society workshop (16 Jan 2026), Marks, Machines, and Mindsets (17 Jan), AI-in-education/CurriculumTutor talks (30 Mar), career-platform/planning talks (3–4 Aug), Skylight (31 Aug–2 Sep 2026), and in-campus internships. None is proof of a prior RCAI hackathon.</li>
+<li><code>upevents.php</code> links RCAI and doctoral admissions, but its hackathon card has the conflicting 8–9 January dates noted earlier.</li>
+<li><code>gallery.php</code> labels AI Innovation Lab, collaborations, ECO-VISION25, expert talks, GCDI25, India-AI, Onam, SAMUDRA, Skylight and workshops. Image/category labels are not competition rules or verified event outcomes.</li>
+<li><code>contact.php</code>: CoE-AI office at NITC, office.coeai@nitc.ac.in, +91 495 2285072; published office hours Monday–Friday 09:00–18:00.</li>
+</ul>
+<h3 id="nitcaa-and-six-supporting-student-groups">NITCAA and six supporting student groups</h3>
+<p>NITCAA is the NIT Calicut Alumni Association, linked at https://www.worldnitcaa.com/. Its public landing page did not provide a separate hackathon rulebook.</p>
+<p>COEIR names these six groups as supporting the colloquium with stalls and/or cultural participation:</p>
+<ol>
+<li><strong>AeroModelling Club / AeroUnwired</strong> — planes, drones, rockets, hands-on aerospace work: https://www.aerounwired.org/</li>
+<li><strong>Cyber Security Club</strong> — security/CTFs and learning resources: https://kattangalsec.in/</li>
+<li><strong>Team Unwired</strong> — engineering/SAE projects and competitions: https://teamunwired.in/about</li>
+<li><strong>Robotics Interest Group</strong> — mechatronics, intelligent systems, automation; site features RIGGU, a semi-humanoid demonstration robot: https://rignitc.com/</li>
+<li><strong>Open AI Student Collective, NITC chapter</strong> — named on event page, no separate URL there. This name does not establish a corporate affiliation or sponsorship.</li>
+<li><strong>AlgoZenith, NITC chapter</strong> — named on event page, no separate URL there.</li>
+</ol>
+<p>Do not assume these clubs are a recruiting pool you can join for the competition, that they provide components, or that their own competition rules govern RCAI.</p>
+<p><strong>Source:</strong> <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR student-club section</a>, plus linked club sites.</p>
+<h2 id="13-sponsors-confirmed-branding-versus-speculation">13. Sponsors — confirmed branding versus speculation</h2>
+<h3 id="ahtrel">AHTREL</h3>
+<p>The dedicated hackathon flyer names <strong>AHTREL</strong> as <strong>hackathon sponsor</strong>. COEIR's 2027 page also displays an Ahtrel logo under that heading.</p>
+<p>I did not establish a reliable independent company profile, legal entity, official product site, founder list or detailed sponsor challenge using the exact name. Search results drifting to <strong>Ather Energy</strong> are not evidence of the same organization. Do not conflate the two or claim an EV-specific sponsor challenge.</p>
+<h3 id="regulationflow">RegulationFlow</h3>
+<p>Named <strong>Bronze Sponsor</strong> on the dedicated flyer and COEIR page. Its own website presents enterprise privacy/AI-governance software, advisory, training, audit, data mapping, risk assessment, consent and data-subject-rights workflows, under DPDP/GDPR/EU AI Act positioning. DPDPFlow is a related publicly presented compliance-workflow product.</p>
+<p>This is useful context for the privacy theme, <strong>not proof RegulationFlow wrote the theme, judges it, requires its product, or will hire competitors</strong>. Its commercial claims and legal summaries are not substitutes for authoritative legal text or independently audited certification.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/assets/file/hackflyer2027.pdf" rel="noopener noreferrer" target="_blank">Hackathon flyer</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR</a>, <a href="https://regulationflow.com/" rel="noopener noreferrer" target="_blank">RegulationFlow</a>, <a href="https://dpdpflow.com/" rel="noopener noreferrer" target="_blank">DPDPFlow</a>.</p>
+<h3 id="sponsorship-menu-for-contextnot-prizes-or-participant-fees">Sponsorship menu, for context—not prizes or participant fees</h3>
+<table>
+<thead>
+<tr>
+<th>Package</th>
+<th style="text-align: right;">Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Platinum</td>
+<td style="text-align: right;">₹4 lakh</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td style="text-align: right;">₹2.5 lakh</td>
+</tr>
+<tr>
+<td>Silver</td>
+<td style="text-align: right;">₹1.5 lakh</td>
+</tr>
+<tr>
+<td>Bronze</td>
+<td style="text-align: right;">₹75,000</td>
+</tr>
+<tr>
+<td>Alumni dinner add-on</td>
+<td style="text-align: right;">₹3 lakh</td>
+</tr>
+<tr>
+<td>Hackathon sponsorship add-on</td>
+<td style="text-align: right;">₹2.5 lakh</td>
+</tr>
+<tr>
+<td>Tea/coffee breaks</td>
+<td style="text-align: right;">₹2 lakh</td>
+</tr>
+<tr>
+<td>Lunch, per day</td>
+<td style="text-align: right;">₹1.5 lakh</td>
+</tr>
+<tr>
+<td>Pitch-session sponsorship</td>
+<td style="text-align: right;">₹1 lakh</td>
+</tr>
+<tr>
+<td>Tabletop/stall</td>
+<td style="text-align: right;">₹60,000</td>
+</tr>
+<tr>
+<td>Digital/highlights</td>
+<td style="text-align: right;">₹40,000</td>
+</tr>
+</tbody>
+</table>
+<p>Tier benefits include programme/website/signage recognition; delegate passes 5/3/2/1 from Platinum to Bronze; higher tiers add profile/slide acknowledgments, distribution materials, tabletop/stall and dedicated LinkedIn recognition. COEIR describes a paid 3×3 m commercial stall with fittings, while the NITC page says tabletop display—do <strong>not</strong> infer top-10 student stalls get identical dimensions or equipment.</p>
+<p>The NITC sponsor menu offers the hackathon sponsor an opportunity to set a challenge problem. No detailed sponsor-authored brief was found publicly. In-kind compute/service support is solicited, not guaranteed to all teams. Sponsorship commitment deadline: <strong>10 December 2026</strong>, via <strong>info@coeir.org</strong>. Fundraising leads: Pradeepkumar Ashok and Bobby Rajagopal.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/sponsors.php" rel="noopener noreferrer" target="_blank">Sponsorship</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR sponsorship</a>.</p>
+<h2 id="14-past-editions-what-happened-what-did-not-become-verified">14. Past editions: what happened, what did not become verified</h2>
+<h3 id="verified-predecessor-research-colloquium-2024">Verified predecessor: Research Colloquium 2024</h3>
+<ul>
+<li><strong>28–30 July 2024</strong>, <strong>Bhaskara Hall, NIT Calicut</strong>.</li>
+<li>Theme: <strong>Clean Energy and Circular Economy</strong>.</li>
+<li>COEIR collaboration with the Centre for Clean Energy and Circular Economy (C-CECE); NITC's recap also names NITCAA and IEEE.</li>
+<li>Financial support from the <strong>1994–1998 alumni batch</strong>.</li>
+<li>Day 1: Arijit Ghosh's geothermal/net-zero course and Naseef Ahammed's startup workshop.</li>
+<li>Day 2: inauguration, clean-energy talks/panels, alumni–faculty–student interaction and gala/cultural programme.</li>
+<li>Day 3: ongoing/proposed project presentations and posters.</li>
+</ul>
+<h3 id="full-published-2024-topicspeaker-inventory">Full published 2024 topic/speaker inventory</h3>
+<table>
+<thead>
+<tr>
+<th>Speaker(s)</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arijit Ghosh, S.A.P Automation</td>
+<td>Geothermal energy for net zero</td>
+</tr>
+<tr>
+<td>Naseef Ahammed, ReShift</td>
+<td>Starting a startup; sustainable campus</td>
+</tr>
+<tr>
+<td>A Shaija</td>
+<td>Biofuels and waste management</td>
+</tr>
+<tr>
+<td>Joseph Martin Francis, PwC</td>
+<td>Campus as a catalyst for sustainable development</td>
+</tr>
+<tr>
+<td>Krishnakumar G, SEEM</td>
+<td>Energy auditing for a sustainable campus</td>
+</tr>
+<tr>
+<td>A P Sudheer</td>
+<td>Student projects, innovation, technology business incubation</td>
+</tr>
+<tr>
+<td>Kiriti Sahoo; Gangadhara Kiran Kumar L</td>
+<td>Net-zero buildings</td>
+</tr>
+<tr>
+<td>Arun P</td>
+<td>Biofuel / waste management</td>
+</tr>
+<tr>
+<td>Hanish Kumar P K, Applied Materials</td>
+<td>High-tech materials and energy management</td>
+</tr>
+<tr>
+<td>Kumaravel S; Nikhil Sasidharan</td>
+<td>Future of EVs in India</td>
+</tr>
+<tr>
+<td>Sooraj V, Tata Elxsi</td>
+<td>Power-electronic converters for EV charging</td>
+</tr>
+<tr>
+<td>V Sajith</td>
+<td>Thermal management of EV batteries; campus-cleaning EV</td>
+</tr>
+<tr>
+<td>P Muhammed Shafi</td>
+<td>Battery energy storage</td>
+</tr>
+<tr>
+<td>Vivek Mohan</td>
+<td>Grid modernization and electricity markets</td>
+</tr>
+<tr>
+<td>A K Balasubrahmanian, retired NPCIL</td>
+<td>NITC research supporting nuclear energy</td>
+</tr>
+<tr>
+<td>Santosh K Gurunath, H2 CarbonZero/Umagine</td>
+<td>Green hydrogen</td>
+</tr>
+<tr>
+<td>Vinod Kumar Sharma</td>
+<td>Hydrogen storage; metal-hydride thermal storage</td>
+</tr>
+<tr>
+<td>Sharu B K</td>
+<td>3D-printed carbonated cementitious structures</td>
+</tr>
+<tr>
+<td>Sandip Rudha Budhe</td>
+<td>Thermocol-waste lap boards</td>
+</tr>
+<tr>
+<td>Nitinkumar D Banker</td>
+<td>Compressed-CO2 two-seat green cart</td>
+</tr>
+<tr>
+<td>T J Sarvoththama Jothi</td>
+<td>Leafy-biomass briquetting machine</td>
+</tr>
+<tr>
+<td>Ishan Zalpuri</td>
+<td>Piezoelectric rain-energy harvesting</td>
+</tr>
+</tbody>
+</table>
+<p>NITC's recap additionally mentions Team Unwired's electric all-terrain vehicle and Ayisha Fahmi's campus plastic-waste project. The historical title/affiliation/spelling variants should not be treated as current 2027 appointments.</p>
+<p><strong>Sources:</strong> <a href="https://coeir.org/research-colloquium-2024/" rel="noopener noreferrer" target="_blank">Organizer archive</a>, <a href="https://nitc.ac.in/news-and-events/research-colloquium-2024-on-clean-energy" rel="noopener noreferrer" target="_blank">NITC institutional recap</a>. NITC's recap reports COEIR announced <strong>₹15 lakh</strong> for C-CECE projects. <a href="https://nitc.ac.in/news-and-events/research-colloquium-2024-on-clean-energy" rel="noopener noreferrer" target="_blank">6</a></p>
+<h3 id="published-follow-through-four-funded-projects">Published follow-through: four funded projects</h3>
+<table>
+<thead>
+<tr>
+<th>Project / PI</th>
+<th>Grant identifier</th>
+<th style="text-align: right;">Published support</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carbonated cementitious hybrid slurries / Sharu B K</td>
+<td>FP-01/COEIR/2024</td>
+<td style="text-align: right;">₹1,50,000</td>
+</tr>
+<tr>
+<td>Metal-hydride thermal storage / Vinod Kumar Sharma</td>
+<td>FP-03/COEIR/2024</td>
+<td style="text-align: right;">₹6,00,000</td>
+</tr>
+<tr>
+<td>Thermocol/natural-fibre/Tetra Pak lap-board upcycling / Sandip Rudha Budhe</td>
+<td>FP-04/COEIR/2024</td>
+<td style="text-align: right;">₹1,50,000</td>
+</tr>
+<tr>
+<td>Small-scale leafy-biomass briquetting / T J Sarvoththama Jothi</td>
+<td>FP-05/COEIR/2024</td>
+<td style="text-align: right;">₹2,00,000</td>
+</tr>
+<tr>
+<td><strong>Sum of these four displayed amounts</strong></td>
+<td></td>
+<td style="text-align: right;"><strong>₹11,00,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The four posted amounts do not reconcile by themselves to the ₹15 lakh announcement. They may be an incomplete public list; do not invent a missing grant or claim the remaining ₹4 lakh was spent. No audited financial reconciliation was reviewed.</p>
+<p>The published work describes carbonation reactors/material performance, finned hydride-reactor development, EPS-composite testing, and biomass shredding/sieving/densification. This is evidence of a research-support track record, not prior hackathon winners.</p>
+<p><strong>Source:</strong> <a href="https://coeir.org/research-projects-2024/" rel="noopener noreferrer" target="_blank">COEIR ongoing supported research</a>.</p>
+<h3 id="was-there-a-2025-or-2026-rcai-hackathon">Was there a 2025 or 2026 RCAI hackathon?</h3>
+<p>Not verified. An indexed legacy page at <code>/rc2024/</code> had the title 'Research Colloquium 2025' and announced a proposed August 2025 industrial-AI colloquium while mostly carrying 2024 material. The live legacy URL returned 404. The working organizer site describes <strong>July 2024 as the previous colloquium</strong>. An announcement or search-index title is not proof an event happened. <a href="https://coeir.org/rc2024/" rel="noopener noreferrer" target="_blank">1</a></p>
+<p>No reliable public winner list, project repository, score distribution, acceptance statistics or prior jury for <strong>this exact hackathon</strong> was found. Therefore there is no sound basis for a 'past RCAI winning-project pattern.'</p>
+<h3 id="other-nitc-hackathons-are-separate-events">Other NITC hackathons are separate events</h3>
+<p>NITC has hosted or participated in Hack4Good, Smart India Hackathon, Code.INIT and others. For example, NITC reports <strong>Hack4Good, 28–29 December 2024</strong>, with 35 shortlisted teams from 60+ entries and winners Breaking Minds, IEEE SB CEV and Innominds. This is campus experience—not an RCAI previous edition and not a transferable promise about infrastructure or judging. <a href="https://nitc.ac.in/news-and-events/the-ieee-student-branch-nit-calicut-has-successfully-organized-hack4good" rel="noopener noreferrer" target="_blank">4</a></p>
+<h2 id="15-location-travel-and-accommodation">15. Location, travel and accommodation</h2>
+<h3 id="confirmed-location">Confirmed location</h3>
+<p><strong>National Institute of Technology Calicut</strong><br/>
+NIT Campus P.O., Kozhikode, Kerala <strong>673601</strong>, India.<br/>
+Official event map: https://maps.app.goo.gl/cUtbP9fAWkPEQrnSA</p>
+<p><strong>Not published:</strong> exact hackathon hall/lab/building, reporting desk, gate/check-in instructions, workstation allocation, hostel block or top-10 stall map. <strong>Bhaskara Hall was the 2024 venue, not a confirmed 2027 hackathon room.</strong></p>
+<h3 id="getting-there">Getting there</h3>
+<ul>
+<li>Rail destination: <strong>Kozhikode (CLT)</strong>; NITC institutional guidance places the campus roughly <strong>22 km</strong> from the station/city.</li>
+<li>Airport: <strong>Calicut International Airport (CCJ), Karipur</strong>. Published institutional/event guidance gives conflicting route distances (roughly 28 km on one page versus around 40–45 km elsewhere). Use a live route to the actual gate rather than booking based on one quoted number.</li>
+<li>Local-bus guidance describes services toward <strong>Mukkam via Kunnamangalam and NIT/REC</strong>, often accessed from Palayam; ask specifically whether the bus goes via NITC.</li>
+<li>Bengaluru–Mysuru–Kozhikode road travellers may find <strong>Kunnamangalam</strong> relevant; NITC guidance places campus about 7 km from there. Confirm the actual operator stop and last-mile service.</li>
+</ul>
+<p>No current fare, train/flight availability or specific service timetable was booked or verified. Historical taxi/bus prices on unrelated event pages should not be treated as January 2027 quotes.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/venue.php" rel="noopener noreferrer" target="_blank">Event venue</a>, <a href="https://nitc.ac.in/department/mathematics/faculty-and-staff/faculty/db3d4218-d27a-46b0-ad78-dc70bb93e4a0" rel="noopener noreferrer" target="_blank">2</a>, <a href="https://perc26.nitc.ac.in/venue" rel="noopener noreferrer" target="_blank">3</a>, <a href="https://nitc.ac.in/imgserver/uploads/attachments/Ed__d3d219b2-ac47-4ef5-a438-53c88e16902e_.pdf" rel="noopener noreferrer" target="_blank">5</a>.</p>
+<h3 id="lodging-meals-and-infrastructure">Lodging, meals and infrastructure</h3>
+<p>No verified hackathon-specific free accommodation, lodging rate, hostel booking form, night access policy, travel grant, reimbursement, lab GPU allocation, cloud-credit amount, bandwidth guarantee, hardware-kit provision or overnight catering schedule was found.</p>
+<p>The general policy excludes travel, lodging, local transport, meals and personal expenses <strong>unless specifically included</strong>. General delegate inclusions do name colloquium lunch/refreshments/dinner; this does not establish all four days' team benefits. Having an accommodation committee or an AI lab is not evidence of a free allocation.</p>
+<p><strong>Recommendation:</strong> Stay near campus or an organizer-approved location if overnight access/re-entry is constrained. Allow recovery after the build. Pack ID, college proof, confirmation, laptop/charger, adapters, offline dependencies/weights, demo data, power bank, water bottle, medication and spare presentation copies. Bring only safe, permitted hardware. Ask before bringing drones, high-current batteries, soldering tools or mains-connected equipment.</p>
+<h2 id="16-both-official-programmes-compared">16. Both official programmes, compared</h2>
+<h3 id="saturday-9-january-nitc-programme">Saturday 9 January — NITC programme</h3>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Session</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08:30–09:30</td>
+<td>Registration/welcome</td>
+</tr>
+<tr>
+<td>09:30–10:30</td>
+<td>Inauguration, Director's address; Generative AI → Grounded Intelligence</td>
+</tr>
+<tr>
+<td>10:30–11:15</td>
+<td>Plenary: Pragmatic AI for Engineering; speaker TBA</td>
+</tr>
+<tr>
+<td>11:15–11:30</td>
+<td>Tea</td>
+</tr>
+<tr>
+<td>11:30–13:00</td>
+<td>Trustworthy and Explainable AI for High-Stakes Engineering</td>
+</tr>
+<tr>
+<td>13:00–14:00</td>
+<td>Lunch and top-10 hackathon display</td>
+</tr>
+<tr>
+<td>14:00–15:30</td>
+<td>Five-room parallel technical sessions; four presentations per topic</td>
+</tr>
+<tr>
+<td>15:30–17:00</td>
+<td>What Makes AI Useful in Engineering? Data, Domain, Deployment, Ethics</td>
+</tr>
+<tr>
+<td>17:00–18:00</td>
+<td>Tea</td>
+</tr>
+<tr>
+<td>18:00–19:30</td>
+<td>UnGoogleable Talks; three entrepreneurs</td>
+</tr>
+<tr>
+<td>19:30 onward</td>
+<td>Networking dinner and cultural programme</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sunday-10-january-nitc-programme">Sunday 10 January — NITC programme</h3>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Session</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>09:00–09:15</td>
+<td>Recap</td>
+</tr>
+<tr>
+<td>09:15–10:00</td>
+<td>Enterprise AI: Business to Measurable Value</td>
+</tr>
+<tr>
+<td>10:00–10:15</td>
+<td>Tea</td>
+</tr>
+<tr>
+<td>10:30–13:00</td>
+<td>Five parallel hands-on masterclasses</td>
+</tr>
+<tr>
+<td>13:00–14:00</td>
+<td>Lunch: Impossible / Really Hard Problems</td>
+</tr>
+<tr>
+<td>14:00–15:00</td>
+<td>Research Tasting Menu; faculty funding pitches</td>
+</tr>
+<tr>
+<td>15:00–16:30</td>
+<td>Employability in the Age of AI</td>
+</tr>
+<tr>
+<td>16:30–17:00</td>
+<td>Awards / valedictory</td>
+</tr>
+<tr>
+<td>17:00–17:30</td>
+<td>Closing</td>
+</tr>
+<tr>
+<td>17:30–18:00</td>
+<td>Tea</td>
+</tr>
+</tbody>
+</table>
+<h3 id="differences-on-coeir">Differences on COEIR</h3>
+<p>Saturday starts 30 minutes earlier; plenary becomes <strong>AI Policy Framework and Look Ahead: Where India Stands</strong>. Sunday's opening/enterprise plenary also start earlier; a <strong>Physical and Infrastructure AI</strong> panel is added 09:30–11:00; research pitches move to 11:30–13:00; top-three hackathon presentations occupy 14:00–15:00. Employability and awards remain in the late-afternoon slots. This version does not list the five-masterclass block.</p>
+<p>Networking table themes are GenAI, healthcare, infrastructure, manufacturing, logistics, climate, robotics, fintech and education. Technical-session topics include energy, environment, manufacturing, infrastructure, healthcare, mobility, climate, education and cybersecurity. These broad colloquium topics do <strong>not</strong> expand the hackathon automatically beyond its two themes.</p>
+<p>No individual masterclass titles/instructors, final speaker-to-session mapping, guaranteed recruiter list or hiring outcome was found. Treat 350 attendees and alumni counts as targets.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/techpgm.php" rel="noopener noreferrer" target="_blank">NITC technical programme</a>, <a href="https://coeir.org/rc2027/" rel="noopener noreferrer" target="_blank">COEIR programme</a>, <a href="https://rcai2027.nitc.ac.in/assets/file/brochure2027.pdf" rel="noopener noreferrer" target="_blank">brochure</a>.</p>
+<h2 id="17-papers-and-project-funding-related-but-different-competitions">17. Papers and project funding: related, but different competitions</h2>
+<h3 id="researchindustry-paper-track">Research/industry paper track</h3>
+<ul>
+<li>Academia/research and industry submission tracks are described separately.</li>
+<li>Original full papers <strong>4–6 pages, including figures/references</strong>; PDF only.</li>
+<li>Embedded/scalable fonts; no PDF document protection; avoid image alpha/transparency according to author guidelines.</li>
+<li>Use linked Word/LaTeX conference templates; LaTeX archive contains IEEEtran resources; bibliography ZIP includes <code>.bib</code>/<code>.bst</code> resources; Overleaf link is an IEEE conference template.</li>
+<li>No substantially similar simultaneous submission during review.</li>
+<li>Peer reviewed through <strong>Microsoft CMT</strong>: https://cmt3.research.microsoft.com/RCAI2027</li>
+<li>Promised publication: <strong>RCAI 2027 Colloquium Proceedings</strong>; selected papers <strong>may be recommended</strong> to suitable journals.</li>
+<li><strong>Do not infer IEEE Xplore, Scopus indexing, guaranteed journal acceptance or IEEE technical sponsorship merely from a template or the use of CMT.</strong> Those guarantees were not established.</li>
+<li>At least one author registers and presents; an author registration covers one person; extra attending authors register as delegates. Payment and paper-ID rules apply.</li>
+</ul>
+<p>The dedicated dates/author timeline visibly extends paper submission <strong>15→30 November</strong>, notification <strong>30 November→15 December</strong>, camera-ready <strong>10→25 December 2026</strong>. Older headings, CFP text and brochures retain the earlier dates. At this snapshot even the extended paper-submission deadline has passed; an old 'now open' banner is not evidence of an extension beyond 30 November.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/cpaper.php" rel="noopener noreferrer" target="_blank">CFP</a>, <a href="https://rcai2027.nitc.ac.in/author.php" rel="noopener noreferrer" target="_blank">author guidelines</a>, <a href="https://rcai2027.nitc.ac.in/dates.php" rel="noopener noreferrer" target="_blank">dates</a>, <a href="https://rcai2027.nitc.ac.in/creg.php" rel="noopener noreferrer" target="_blank">registration</a>.</p>
+<h3 id="complete-cfp-area-map">Complete CFP area map</h3>
+<p>The CFP spans: engineering analysis (digital twins, maintenance, surrogates/optimization, physics-informed ML, geospatial AI, IoT/sensor fusion, structural monitoring, uncertainty, energy/grids); GenAI for research/academics (literature/evidence tools, learning/feedback, programming/research workflows, ethics/integrity/attribution, AI literacy, writing/communication, accessibility/privacy/policy); reliable AI applications (RAG/knowledge graphs, evaluation, hallucination checking, human-in-the-loop systems, efficient hardware, NLP/multimodal models, medical imaging/devices/drug delivery, explainability/security, monitoring and edge AI); research-to-startup (discovery, MVPs, TRL/product fit, IP/transfer, incubation/funding, go-to-market and governance); employability (portfolios, Git workflows, résumés/interviews, coding, communication, freelance/consulting, agents and oversight); and development applications (governance, cities, agriculture, health, manufacturing, energy/circular economy, climate/disasters, interoperable platforms and responsible deployment).</p>
+<p>These are <strong>paper topics</strong>, not automatically acceptable hackathon themes.</p>
+<h3 id="nitc-project-funding-call">NITC project-funding call</h3>
+<p>This is specifically for <strong>NITC faculty and students</strong>, and must include <strong>at least one NITC faculty investigator</strong>. It is not the national hackathon prize pool.</p>
+<p>Four image flyers specify:</p>
+<ul>
+<li>AI/ML central to technical approach; real societal, industrial or environmental significance; practical product/prototype/technology/validated-method outcome.</li>
+<li>Application examples: agriculture, health, education, Indic languages, climate/disasters, mobility/cities.</li>
+<li>Maximum <strong>two A4 pages</strong>, prescribed proposal template.</li>
+<li>Opens 6 November; closes 26 November; shortlist 10 December; pitch deck 20 December; pitch at RCAI 9–10 January. General flyer has a possible extension to 30 November.</li>
+<li>Selection language on this <strong>project call</strong>: technical merit, feasibility, innovation and impact. Do not import it as a published weighted hackathon rubric.</li>
+<li>Funding subject to selection and sponsor approval.</li>
+</ul>
+<p>The downloaded proposal template asks for project title, department, duration, requested amount/contact, PI/co-investigators/student team, <strong>150-word abstract</strong>, <strong>150-word core research idea/technology</strong>, current/target <strong>TRL 1–9</strong>, beneficiaries/impact, deliverables/success criteria, milestones, budget justification, overlapping funding, risks/collaborations and PI declaration/signature.</p>
+<p>The ₹1 crore headline, smaller grant targets and brochure numerical inconsistency require clarification. A hackathon finalist has no published automatic right to a research grant, equity investment or incubation.</p>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/cproject.php" rel="noopener noreferrer" target="_blank">Funding call and four flyers</a>, <a href="https://rcai2027.nitc.ac.in/assets/templates/Template-for-project-proposal-submission.docx" rel="noopener noreferrer" target="_blank">proposal template</a>, <a href="https://rcai2027.nitc.ac.in/sponsors.php" rel="noopener noreferrer" target="_blank">sponsor funding targets</a>.</p>
+<h2 id="18-ip-publicity-responsibility-and-privacy">18. IP, publicity, responsibility and privacy</h2>
+<h3 id="team-ip">Team IP</h3>
+<p>The hackathon says IP created by the team remains with the team, subject to third-party rights/licences and applicable institutional policy. It does not say organizers own the invention.</p>
+<p>However, teams will be asked to grant organizers a <strong>non-exclusive, royalty-free right to showcase the title, summary, images and demo video</strong> for RCAI and promotion. That is a publicity permission, not expressly a transfer of all underlying source-code rights.</p>
+<h3 id="originality-prior-work">Originality / prior work</h3>
+<p>Confirm originality; accurately identify pre-existing assets; respect licences; make information accurate. This covers datasets and model weights as well as code, papers and AI coding assistants. Keep a dependency/licence inventory and distinguish your contribution from reused systems.</p>
+<h3 id="responsibility-indemnity">Responsibility / indemnity</h3>
+<p>Members must accept responsibility, indemnity, participation and other terms presented in the application. The page says those clauses are subject to final organizer/NITC approval. <strong>The full logged-in text was not reviewed.</strong> Read the actual agreement before accepting; the public summary is not a complete legal risk assessment.</p>
+<h3 id="general-privacy-policy">General privacy policy</h3>
+<p>It describes collecting contact/affiliation/category/payment-reference and submission information; use for event administration, review, confirmations, certificates and legal requirements; necessary sharing with authorized organizers/service providers; no sale or unrelated commercial marketing; reasonable security measures; cookies/analytics may be used; requests for clarification/correction through organizers. It says complete card numbers, CVVs, UPI PINs and banking passwords are not intended to be stored by the event.</p>
+<p>A specific retention period, detailed hackathon data-management policy, deletion-service deadline and full vendor/security audit were not established.</p>
+<h3 id="practical-safeguards-recommendations">Practical safeguards — recommendations</h3>
+<ul>
+<li>Use synthetic or authorized de-identified enterprise examples; no private customer records in a public stall.</li>
+<li>Do not assume 'publicly downloadable' means licence-free or consented for all uses.</li>
+<li>Check whether showcasing could affect patent strategy; get qualified advice if the invention is sensitive.</li>
+<li>Agree internally on ownership/contributions/prize sharing before submitting.</li>
+<li>Rotate secrets accidentally exposed in code/video; do not rely on deleting a repository commit alone.</li>
+<li>Local inference is not automatically lawful, secure, anonymous or bias-free.</li>
+<li>Pseudonymization is not the same as irreversible anonymization.</li>
+</ul>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon IP/responsibility</a>, <a href="https://rcai2027.nitc.ac.in/policies.php" rel="noopener noreferrer" target="_blank">general policies</a>.</p>
+<h2 id="19-understanding-the-two-themes">19. Understanding the two themes</h2>
+<p>Everything in this section beyond the quoted themes is <strong>interpretation/preparation advice</strong>, not an official problem statement.</p>
+<h3 id="theme-1-solving-indias-energy-challenges-through-ai-solutions">Theme 1: Solving India's Energy Challenges through AI Solutions</h3>
+<p>Good scope connects data to an operational decision: campus demand, PV underperformance, constrained charging, battery deterioration, pump efficiency, cooling waste, outage planning, industrial load scheduling or energy forecasting. The strongest 24-hour projects narrow to one operator, one decision and a measurable outcome against a baseline.</p>
+<p>A dashboard alone is often insufficient. Add a validated prediction/detection/optimization step, communicate uncertainty, and show a human-controlled action. Avoid untested 'save 30%' claims and unsafe live control of electrical equipment.</p>
+<h3 id="theme-2-enterprise-and-architecture-digital-privacy-aware-ai-solutions">Theme 2: Enterprise and Architecture: Digital privacy aware AI Solutions</h3>
+<p>Think about where data travels, who can retrieve it, whether consent/purpose permits the use, what is logged, deletion/retention, permission changes, model/data ownership and containment. A privacy-policy generator alone can drift into the generic-wrapper category.</p>
+<p>Compelling demos make a leak impossible or detectable in a specific tested scenario: denied access before retrieval, local redaction before inference, audit-trace generation, consent-aware action gating, deletion propagation or privacy-preserving energy aggregation.</p>
+<h3 id="cross-theme-opportunity">Cross-theme opportunity</h3>
+<p>A <strong>privacy-preserving campus energy assistant</strong> could forecast/detect energy anomalies while avoiding individual occupancy profiling, enforcing per-building roles, using local models and recording approved interventions. This creates a coherent connection to both themes—but choose a primary track and verify whether cross-theme entries are allowed.</p>
+<h2 id="20-ten-project-directions-with-feasible-demonstrations">20. Ten project directions with feasible demonstrations</h2>
+<p><strong>These are original recommendations, not official challenges, prior winners or promised winning strategies.</strong> Feasibility assumes a capable 3–4-person team and access to the stated data/hardware; all prior preparation must follow organizer rules.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Idea</th>
+<th>24-hour core</th>
+<th>Evidence/metric</th>
+<th>Main risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Campus energy anomaly triage</td>
+<td>Replay building-meter stream, forecast expected use, flag deviations, produce grounded operator incident card</td>
+<td>Held-out MAE; reviewed anomaly precision/recall; latency</td>
+<td>Statistical anomaly is not confirmed waste/fault.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Privacy-preserving enterprise RAG</td>
+<td>Two roles/tenants, pre-retrieval authorization, local answer model, citations, auditable refusal</td>
+<td>Unauthorized retrieval/answer leakage rate; authorized task accuracy</td>
+<td>UI-only permissions and post-generation filtering leak data.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>PII-safe support-ticket workflow</td>
+<td>Detect/redact personal data locally, classify/escalate ticket, reversible vault only for authorized operator</td>
+<td>Entity-level recall; false positives; utility after redaction</td>
+<td>Missed Indian-language/numeric identifiers; sensitive logs.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Solar underperformance triage</td>
+<td>Compare measured PV output with weather-conditioned expectation and route maintenance ticket</td>
+<td>Residual error; detection tests; false alarms</td>
+<td>Weather data is not measured generation; site differences.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Deadline-aware EV charging scheduler</td>
+<td>Simulated fleet, arrival/departure, power cap, tariffs and baseline versus optimized schedule</td>
+<td>Cost, peak demand, unmet deadlines, constraint violations</td>
+<td>Quietly violating battery/charger/departure constraints.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Battery health triage</td>
+<td>Replay cells/cycles, estimate health or anomalies, calibrated uncertainty, technician review</td>
+<td>Error/calibration; cross-cell holdout</td>
+<td>Dataset transfer and safety claims beyond evidence.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Consent-aware document-use gateway</td>
+<td>Purpose-bound authorization, document retrieval/action gate, consent withdrawal and audit export</td>
+<td>Prohibited-use block rate; legitimate success; stale-cache tests</td>
+<td>Claiming legal compliance from a simplistic checkbox.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Private smart-meter analytics</td>
+<td>Aggregate/coarsen household traces, run forecasting, quantify utility/privacy tradeoff</td>
+<td>Forecast error versus aggregation; tested attack/failure cases</td>
+<td>Calling aggregation 'differential privacy' without a formal mechanism/accounting.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Architecture privacy-risk mapper</td>
+<td>Ingest a small service/data-flow manifest, identify sensitive flows and policy violations, generate evidence-linked review</td>
+<td>Known-case detection; false positives; trace completeness</td>
+<td>Producing only an attractive diagram and LLM opinions.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Building load-shifting recommender</td>
+<td>Forecast loads, propose operator-approved rescheduling under operating constraints</td>
+<td>Cost/peak versus feasible rule-based baseline</td>
+<td>Unrealistic tariffs/flexibility and overstated savings.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="my-strongest-picks">My strongest picks</h3>
+<ul>
+<li><strong>Best energy-focused choice:</strong> #1, campus energy anomaly triage, because a public Indian campus dataset exists and the operator workflow is easy to explain.</li>
+<li><strong>Best software/security choice:</strong> #2, permission-aware local enterprise RAG, provided security tests—not chat UI polish—are the core contribution.</li>
+<li><strong>Fastest concrete privacy demo:</strong> #3, local PII-safe ticket processing, with adversarial cases and an honest missed-entity analysis.</li>
+<li><strong>Best domain-heavy team:</strong> #5 or #6 if an electrical/controls member can defend constraints and validation.</li>
+</ul>
+<h3 id="three-demonstrations-to-design-before-writing-the-pitch">Three demonstrations to design before writing the pitch</h3>
+<p><strong>Energy:</strong> 'Replay an unseen day; flag an abnormal interval; show the evidence and uncertainty; compare with a baseline; ask the operator to approve an action. Missing data causes abstention, not invented measurements.'</p>
+<p><strong>Enterprise retrieval:</strong> 'Authorized user gets a cited answer. A different user asks the same thing and is denied before secret documents reach the model. A malicious document attempts to override policy; the system maintains the boundary. Revoking access is reflected on the next query.'</p>
+<p><strong>PII workflow:</strong> 'A ticket contains deliberately seeded personal data. The local pipeline identifies and masks it before downstream processing. The support agent sees only the needed summary; a privileged officer can inspect the vault entry. Logs never reproduce the original secret.'</p>
+<h2 id="21-data-sources-and-component-research">21. Data sources and component research</h2>
+<h3 id="i-blend-particularly-well-matched-to-energy-ideas">I-BLEND — particularly well matched to energy ideas</h3>
+<p>The original dataset paper describes <strong>52 months</strong> of one-minute electrical data from <strong>seven IIIT-Delhi campus buildings</strong>, plus occupancy at ten-minute resolution and supplementary calendar/building/weather information. It supports forecasting, benchmarking and anomaly research. It is <strong>historical IIIT-Delhi data</strong>, not NIT Calicut telemetry. <a href="https://www.nature.com/articles/sdata201915" rel="noopener noreferrer" target="_blank">1</a></p>
+<p>Data collection spans 2013–2017 in the paper; use a clearly labelled historical replay. Do not pretend a one-minute building meter provides appliance-level labels or new 2027 live data. The paper explicitly notes it is not targeted at energy-disaggregation research. Download via the paper's data links and check the actual dataset licence/attribution requirements.</p>
+<p><strong>Recommendation:</strong> Slice a manageable building/time interval, split chronologically, report missingness and keep a seasonal/persistence baseline. Existing open-source I-BLEND dashboards already exist, so novelty should be in the tested workflow/constraint/privacy design, not 'first campus energy dashboard.'</p>
+<h3 id="nasa-power">NASA POWER</h3>
+<p>Official NASA portal offers solar and meteorological parameters, data viewer, API endpoints and methodology/uncertainty documentation. Useful for weather context and solar modelling; not itself a building-load or measured rooftop-PV-generation dataset. https://power.larc.nasa.gov/</p>
+<p>Cache a declared slice for the demonstration rather than depending on event Wi-Fi. Historical reanalysis is not the same as an operational future forecast; do not accidentally use future information when evaluating predictive performance.</p>
+<h3 id="open-power-system-data">Open Power System Data</h3>
+<p>Provides documented electricity time-series/capacity/plant data and versioned processing scripts. Much of its system data is European; it cannot establish Indian operational performance on its own. Individual source-data licences can be restrictive even where code is open. <a href="https://open-power-system-data.org/" rel="noopener noreferrer" target="_blank">1</a></p>
+<h3 id="synthetic-enterprise-data">Synthetic enterprise data</h3>
+<p>For privacy projects, author your own explicitly synthetic tenants, documents, personal identifiers, purposes, permissions and revocation scenarios. Include known ground truth and automated leakage tests. Do not reuse real Aadhaar/PAN/customer documents without authorization.</p>
+<h3 id="presidio-as-a-reusable-component">Presidio as a reusable component</h3>
+<p>Presidio documentation describes customizable PII identification/anonymization with NER, regex, rules, checksums and image redaction, and warns automated mechanisms <strong>do not guarantee all sensitive information will be found</strong>. It is a starting component, not an originality claim or compliance certificate. Add/test relevant Indian identifiers and language cases. https://presidio.dataprivacystack.org/</p>
+<h2 id="22-models-named-by-the-hackathon-practical-meaning">22. Models named by the hackathon: practical meaning</h2>
+<p>The event names <strong>families</strong>, not precise checkpoints. Pick a pinned model/version/quantization that actually runs on your equipment; record its model-card licence and limitations. 'Open weight' and 'open source' are not interchangeable legal labels.</p>
+<table>
+<thead>
+<tr>
+<th>Family named by event</th>
+<th>Practical note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sarvam</td>
+<td>Official model repository offers multiple checkpoints and sizes. Select a specific one, verify language capability and licence. Brand origin is not proof every component or data flow is sovereign.</td>
+</tr>
+<tr>
+<td>gpt-oss</td>
+<td>The gpt-oss-20b model card describes an approximately 21B-total/3.6B-active model, Apache 2.0, with a stated 16 GB memory configuration using its quantization. Follow required formatting/runtime guidance; do not assume every 16 GB laptop will have identical speed/available memory.</td>
+</tr>
+<tr>
+<td>Gemma</td>
+<td>Official docs describe open-weight models across different sizes/deployment targets. Check the exact generation's terms, runtime and hardware. Do not transfer one version's licence/specs to all family members.</td>
+</tr>
+<tr>
+<td>Mistral Small</td>
+<td>Example verified model card: Small 3.1 24B, Apache 2.0, local quantized deployment described on consumer hardware. 'Small' is not necessarily small enough for a basic laptop.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources:</strong> <a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Event model guidance</a>, <a href="https://huggingface.co/sarvamai" rel="noopener noreferrer" target="_blank">Sarvam official model hub</a>, <a href="https://huggingface.co/openai/gpt-oss-20b" rel="noopener noreferrer" target="_blank">gpt-oss-20b card</a>, <a href="https://ai.google.dev/gemma/docs/core" rel="noopener noreferrer" target="_blank">Gemma documentation</a>, <a href="https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503" rel="noopener noreferrer" target="_blank">Mistral Small 3.1 card</a>.</p>
+<h3 id="modeldeployment-recommendations">Model/deployment recommendations</h3>
+<ul>
+<li>Use the smallest adequate model and a tested local runtime. Do not make a new model download the critical path during the build.</li>
+<li>If the core task is forecasting/classification, a compact statistical/ML model may be more credible than a large conversational model; clarify whether the event has additional model expectations.</li>
+<li>Avoid full-model training during a 24-hour event unless data, compute and training time are demonstrably tractable and allowed.</li>
+<li>A credible API→local migration path should specify a checkpoint/licence, runtime, hardware, adapter/interface, quality comparison, latency/cost and restrictions. 'We will switch later' is not engineering evidence.</li>
+<li>Explainability should be evidence: cited documents, decision features, constraint checks, uncertainty and intervention logs. A generated rationale alone does not establish the actual causal reason for a prediction.</li>
+<li>Sovereignty needs a data-flow/deployment argument: where weights, inputs, embeddings, logs and backups reside; which remote calls remain; who controls access. 'Indian model' alone is not sufficient.</li>
+</ul>
+<h2 id="23-how-to-make-a-strong-submission-and-live-evaluation">23. How to make a strong submission and live evaluation</h2>
+<p>This entire section is <strong>recommendation</strong>, not an unpublished organizer rubric.</p>
+<h3 id="a-five-layer-build">A five-layer build</h3>
+<ol>
+<li><strong>Real problem/data:</strong> one identifiable operator and authorized data, or clearly labelled synthetic data.</li>
+<li><strong>AI task:</strong> one prediction/classification/retrieval capability with a baseline.</li>
+<li><strong>Operational workflow:</strong> the result changes an actual decision, not just a displayed paragraph.</li>
+<li><strong>Control plane:</strong> permissions, validation, logs, uncertainty, fallback and human approval.</li>
+<li><strong>Demonstration:</strong> reproducible inputs, measured outputs, offline operation and known limitations.</li>
+</ol>
+<h3 id="recommended-evidence-pack">Recommended evidence pack</h3>
+<ul>
+<li>One-page problem/architecture overview.</li>
+<li>Baseline versus proposed method, using a held-out set or defined scenario suite.</li>
+<li>Data provenance and licence record.</li>
+<li>Model card/version/quantization/runtime/hardware summary.</li>
+<li>Dependency/licence inventory and prior-work disclosure.</li>
+<li>Security/privacy threat model and permission tests.</li>
+<li>Failure demonstration and human escalation path.</li>
+<li>Latency, memory, cost and relevant domain metrics.</li>
+<li>Reproducible run instructions and offline fallback.</li>
+<li>Clear division between real functionality, simulations and future work.</li>
+<li>Short recorded backup demonstration <strong>if permitted</strong>; do not substitute a video for a required live demo without approval.</li>
+</ul>
+<h3 id="metric-menu">Metric menu</h3>
+<p><strong>Energy:</strong> MAE/RMSE versus persistence/seasonality; false alarms; calibration; constraint violations; missed deadlines; baseline/optimized peak and cost. Quantify savings only when the comparison justifies a counterfactual. Use train/test chronological separation and do not treat missing readings as zero.</p>
+<p><strong>Privacy:</strong> entity-level recall/precision, unauthorized retrieval leakage, tenant isolation, policy-evasion tests, revocation/deletion propagation, useful-task success, redacted-log checks, incident trace completeness. Report the scope of test coverage; '0 leaks in 100 tests' is not a universal security guarantee.</p>
+<p><strong>Governance:</strong> explain who can approve/override, how uncertainty is detected, which actions fail closed, what gets logged and how to recover safely.</p>
+<h3 id="four-person-role-split">Four-person role split</h3>
+<ul>
+<li>Captain/product/demo/integration.</li>
+<li>ML/data/baseline/evaluation.</li>
+<li>Backend/security/local serving.</li>
+<li>Frontend/domain constraints/testing/documentation.</li>
+</ul>
+<p>For three, combine product/frontend or backend/frontend; do not eliminate testing.</p>
+<h3 id="sample-24-hour-execution-plan">Sample 24-hour execution plan</h3>
+<table>
+<thead>
+<tr>
+<th>Elapsed</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–2 h</td>
+<td>Confirm scope/rules, lock interface/data contract, get skeleton running.</td>
+</tr>
+<tr>
+<td>2–6 h</td>
+<td>Functional baseline and minimal end-to-end path.</td>
+</tr>
+<tr>
+<td>6–12 h</td>
+<td>Core AI and real input integration.</td>
+</tr>
+<tr>
+<td>12–16 h</td>
+<td>Permissions, privacy, uncertainty/fallback and logs.</td>
+</tr>
+<tr>
+<td>16–20 h</td>
+<td>Evaluation, domain checks, fixes and offline run.</td>
+</tr>
+<tr>
+<td>20–22 h</td>
+<td>Pitch, architecture slide, metrics, disclosure completeness.</td>
+</tr>
+<tr>
+<td>22–24 h</td>
+<td>Feature freeze, clean-start rehearsal, packaging and required submission.</td>
+</tr>
+</tbody>
+</table>
+<p>Keep team rest/rotation in the plan. A sleep-deprived final integration is a predictable failure mode, not a badge of merit.</p>
+<h3 id="recommended-pitch-spine">Recommended pitch spine</h3>
+<p>Problem → current baseline → live workflow → evidence/metric → architecture/data control → failure case → deployment/business value → what the team built during the event.</p>
+<p>No official pitch length is published. Prepare modular <strong>one-minute, three-minute and five-minute</strong> explanations rather than assuming a final format.</p>
+<h3 id="popular-prize-preparation">Popular-prize preparation</h3>
+<p>Design a clear public-stall story without private data, visible before/after result, accessible language, concise evidence and a memorable live interaction. Ask about voting rules. Do not use fake votes, undisclosed incentives, or claim popularity can replace technical qualification.</p>
+<h2 id="24-what-to-ask-the-organizers-prioritized-checklist">24. What to ask the organizers — prioritized checklist</h2>
+<h3 id="resolve-before-applicationpayment">Resolve before application/payment</h3>
+<ol>
+<li>Is the initial idea deadline <strong>10 December, 23:59 IST</strong>? What exactly closes then?</li>
+<li>Is final shortlisted-team registration/payment due <strong>25 December</strong> or <strong>15 December</strong>?</li>
+<li>Are both advertised themes open, including privacy-only projects?</li>
+<li>Is the team fee ₹1,500 NITC / ₹3,000 external <strong>for the entire 3–4-person team</strong>, GST included?</li>
+<li>Are mixed-college teams allowed? How are mixed NITC/external teams classified?</li>
+<li>Are your exact degree programmes/year/status eligible? What date is used for the 18+ test?</li>
+<li>What prior preparation/prebuilt code/data/model fine-tuning is allowed, beyond disclosure?</li>
+<li>What is the complete submission checklist after creating a team account? Is there a final receipt?</li>
+</ol>
+<h3 id="resolve-before-travel">Resolve before travel</h3>
+<ol start="9">
+<li>Confirm <strong>7 Jan 13:00 workshop; 7 Jan 17:00–8 Jan 17:00 build; 9–10 Jan showcase</strong>.</li>
+<li>Must all approximately 30 teams remain through 10 January or only top 10? Must all team members attend all sessions?</li>
+<li>Exact hall, reporting time, gate and overnight/re-entry arrangements?</li>
+<li>Accommodation availability, cost, check-in/out dates, advisor eligibility and transport?</li>
+<li>Which meals are included on <strong>7, 8, 9 and 10 January</strong>, for whom?</li>
+<li>Are lab machines/GPUs/internet/compute credits/hardware provided? Specifications/quotas?</li>
+<li>Is a separate delegate pass required for colloquium sessions, dinner and masterclasses?</li>
+</ol>
+<h3 id="resolve-before-final-build">Resolve before final build</h3>
+<ol start="16">
+<li>Named judges/reviewers and conflict-of-interest handling?</li>
+<li>Weighted rubric and whether initial-review scores carry forward?</li>
+<li>Are tracks separately ranked or combined? How do 10 NITC/20 external slots operate?</li>
+<li>Repository requirements, source visibility, video/slides, upload sizes and exact deadlines?</li>
+<li>Demo duration, Q&amp;A, presentation language, allowed equipment and internet?</li>
+<li>Code freeze, post-freeze fixes, external help, advisor assistance and AI-tool rules?</li>
+<li>What qualifies as a credible open-weight migration path? Are classical ML-only entries acceptable?</li>
+<li>Is the Jan 10 top-three presentation slot confirmed? Which programme is final?</li>
+<li>Popular voting mechanism, award stacking, ties, payout/tax documents and disbursement date?</li>
+<li>Certificates for all applicants, shortlisted participants, advisors or finalists?</li>
+<li>Full final indemnity/publicity agreement; any confidential judging option?</li>
+<li>Refund treatment for cancellation, non-selection, duplicate payment and event changes?</li>
+</ol>
+<h3 id="draft-email-not-sent">Draft email — not sent</h3>
+<p><strong>To:</strong> rcai2027@nitc.ac.in<br/>
+<strong>Subject:</strong> RCAI 2027 hackathon — deadline, eligibility, fees and on-campus arrangements</p>
+<p>Dear RCAI 2027 Hackathon Organising Team,</p>
+<p>We are preparing a [three/four]-member student-team application from [institution(s)], working on [energy/privacy theme]. Before submitting and arranging travel, could you please confirm:</p>
+<ol>
+<li>Whether ideas are due on 10 December at 23:59 IST and final shortlisted-team payment is due on 25 December, given the 15 December date on the general registration page.</li>
+<li>Our eligibility: [degree, year, institution and age for each student], including whether [mixed-college/mixed-affiliation] teams are allowed.</li>
+<li>Whether the published external/NITC fee is per entire team, and which workshop/colloquium access, meals, accommodation and certificates it includes.</li>
+<li>Whether the confirmed on-campus schedule is 7 January 13:00 workshop, 7 January 17:00–8 January 17:00 build, and 9–10 January showcase; and who must stay through Sunday.</li>
+<li>The detailed rulebook/rubric, allowed prior preparation and AI-tool use, final submission requirements, open-weight migration expectations, and exact venue/compute arrangements.</li>
+</ol>
+<p>We would also appreciate clarification of the prize/popular-vote terms and the final programme to follow.</p>
+<p>Thank you,
+[Captain name, team name, institution, contact]</p>
+<h2 id="25-contact-directory-and-channels">25. Contact directory and channels</h2>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Published contact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RCAI participation / rules / registration</td>
+<td><strong>rcai2027@nitc.ac.in</strong></td>
+</tr>
+<tr>
+<td>RCAI phone</td>
+<td><strong>+91 80788 40854</strong></td>
+</tr>
+<tr>
+<td>CoE-AI office</td>
+<td><strong>office.coeai@nitc.ac.in</strong></td>
+</tr>
+<tr>
+<td>CoE-AI phones as printed on event site</td>
+<td><strong>0495 2285071 / 2285072</strong> (use +91 495 from abroad)</td>
+</tr>
+<tr>
+<td>COEIR / sponsorship</td>
+<td><strong>info@coeir.org</strong></td>
+</tr>
+<tr>
+<td>Event site</td>
+<td>https://rcai2027.nitc.ac.in/</td>
+</tr>
+<tr>
+<td>COEIR event</td>
+<td>https://coeir.org/rc2027/</td>
+</tr>
+<tr>
+<td>COEIR organization</td>
+<td>https://coeir.org/</td>
+</tr>
+<tr>
+<td>CoE-AI</td>
+<td>https://coeai.nitc.ac.in/</td>
+</tr>
+<tr>
+<td>NITCAA</td>
+<td>https://www.worldnitcaa.com/</td>
+</tr>
+<tr>
+<td>Event-linked LinkedIn</td>
+<td>https://www.linkedin.com/in/coeir-rcai-b96687448/</td>
+</tr>
+<tr>
+<td>COEIR LinkedIn</td>
+<td>https://www.linkedin.com/company/coeir/</td>
+</tr>
+<tr>
+<td>Event-linked Facebook</td>
+<td>https://www.facebook.com/profile.php?id=61595529317393</td>
+</tr>
+</tbody>
+</table>
+<p>Some HTML contains generic template residue, including an unrelated-looking <code>tel:415 256 365</code> link. Use the explicitly printed event email/Indian contact above rather than assuming every footer hyperlink is authoritative. No verified public WhatsApp/Discord/Telegram participant group was found.</p>
+<p><strong>Source:</strong> <a href="https://rcai2027.nitc.ac.in/contact.php" rel="noopener noreferrer" target="_blank">Contact page</a>, plus event navigation/footer and COEIR.</p>
+<h2 id="26-page-by-page-audit-and-source-map">26. Page-by-page audit and source map</h2>
+<h3 id="rcai-public-site-all-distinct-discovered-event-content-pages">RCAI public site: all distinct discovered event content pages</h3>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>What was checked / outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/index.php" rel="noopener noreferrer" target="_blank">Home</a></td>
+<td>Theme, organizer statement, expected audience, alumni value proposition; repeated banner content.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/about.php" rel="noopener noreferrer" target="_blank">About</a></td>
+<td>Purpose, dates, institution, real-world applications and networking.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/hackathon.php" rel="noopener noreferrer" target="_blank">Hackathon</a></td>
+<td>Full timeline, rules, selection, eligibility, AI governance, IP.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php" rel="noopener noreferrer" target="_blank">Signup</a></td>
+<td>Public account fields, team-name/password limits, categories. No submission made.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-login.php" rel="noopener noreferrer" target="_blank">Login</a></td>
+<td>Public login only; dashboard not accessed.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/team.php" rel="noopener noreferrer" target="_blank">Organizing committee</a></td>
+<td>All listed roles/names.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/scommitte.php" rel="noopener noreferrer" target="_blank">Steering committee</a></td>
+<td>Five named members.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/panel.php" rel="noopener noreferrer" target="_blank">Speakers</a></td>
+<td>All 18 published people and linked profiles; no jury designation.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/dates.php" rel="noopener noreferrer" target="_blank">Dates</a></td>
+<td>Paper extensions; no comprehensive hackathon-specific timeline here.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/techpgm.php" rel="noopener noreferrer" target="_blank">Programme</a></td>
+<td>Full workshop/build and two-day schedule.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/venue.php" rel="noopener noreferrer" target="_blank">Venue</a></td>
+<td>Campus/address/map only; no hall/lodging details.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/creg.php" rel="noopener noreferrer" target="_blank">Registration fees</a></td>
+<td>All fee categories, quotas, inclusions, payment instructions, no-refund language.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/registration.php" rel="noopener noreferrer" target="_blank">General form</a></td>
+<td>Delegate/payment/ID fields, upload limits, policy checkbox. Not submitted.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/organizers.php" rel="noopener noreferrer" target="_blank">Organizers</a></td>
+<td>Institutional organizer links/branding; no separate competition rules.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/sponsors.php" rel="noopener noreferrer" target="_blank">Sponsors</a></td>
+<td>Full menu, deadlines, funding claims, benefits and contacts.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/policies.php" rel="noopener noreferrer" target="_blank">Policies</a></td>
+<td>Terms, privacy, refunds, service limitations.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/cpaper.php" rel="noopener noreferrer" target="_blank">Paper call</a></td>
+<td>Both tracks, all area groups, publication language.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/author.php" rel="noopener noreferrer" target="_blank">Author guidelines</a></td>
+<td>Format, templates, originality, updated timeline.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/cproject.php" rel="noopener noreferrer" target="_blank">Project call</a></td>
+<td>Page plus four full-size image flyers and proposal template.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/soon.php" rel="noopener noreferrer" target="_blank">Camera-ready placeholder</a></td>
+<td>Placeholder; no final camera-ready procedure established there.</td>
+</tr>
+<tr>
+<td><a href="https://rcai2027.nitc.ac.in/" rel="noopener noreferrer" target="_blank">Root</a></td>
+<td>Same event entry point rather than separate rulebook.</td>
+</tr>
+</tbody>
+</table>
+<p><code>#</code> menu placeholders and <code>#hack-rules</code> anchors are not additional pages. The linked admin login is an administrative endpoint, not participant content; no attempt was made to authenticate, enumerate private pages, test access controls or retrieve unpublished applications.</p>
+<h3 id="pdfs-and-downloadable-resources">PDFs and downloadable resources</h3>
+<ul>
+<li><a href="https://rcai2027.nitc.ac.in/assets/file/hackflyer2027.pdf" rel="noopener noreferrer" target="_blank">Dedicated hackathon flyer</a>: themes, 3–4 team size, top-10/~30, ₹1.75 lakh, dates, sponsors and contact.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/file/flyer2027.pdf" rel="noopener noreferrer" target="_blank">General colloquium flyer</a>: papers/projects/hackathon; older ₹1.5 lakh and single-day finals wording; lab highlights.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/file/brochure2027.pdf" rel="noopener noreferrer" target="_blank">Brochure</a>: broader programme, initial speaker subset, funding pitches and sponsorship. Extraction contains duplicated/overlapping text; numerical claims were not silently normalized.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/img/cproject/1.png" rel="noopener noreferrer" target="_blank">Project image 1</a>, <a href="https://rcai2027.nitc.ac.in/assets/img/cproject/2.png" rel="noopener noreferrer" target="_blank">2</a>, <a href="https://rcai2027.nitc.ac.in/assets/img/cproject/3.png" rel="noopener noreferrer" target="_blank">3</a>, <a href="https://rcai2027.nitc.ac.in/assets/img/cproject/4.png" rel="noopener noreferrer" target="_blank">4</a>: visually inspected, including the NITC-faculty-investigator requirement.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/templates/Template-for-project-proposal-submission.docx" rel="noopener noreferrer" target="_blank">Project DOCX</a>: opened and text extracted; detailed fields summarized above.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/templates/conference-template.docx" rel="noopener noreferrer" target="_blank">Paper Word template</a>: package/XML inspected; standard conference template, not evidence of publisher acceptance/indexing.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/templates/conference-latex-template.zip" rel="noopener noreferrer" target="_blank">LaTeX template</a>, <a href="https://rcai2027.nitc.ac.in/assets/templates/latexb.zip" rel="noopener noreferrer" target="_blank">bibliography ZIP</a>: inventories inspected; standard IEEEtran-related resources.</li>
+<li><a href="https://www.overleaf.com/latex/templates/ieee-conference-template/grfzhhncsfqn" rel="noopener noreferrer" target="_blank">Linked Overleaf template</a>: reference formatting resource, not hackathon rules.</li>
+<li><a href="https://rcai2027.nitc.ac.in/assets/videos/video.mp4" rel="noopener noreferrer" target="_blank">Linked website video</a>: identified but not transcribed/analyzed; do not count it as a reviewed rule source.</li>
+</ul>
+<h3 id="organizer-and-supporting-site-coverage">Organizer and supporting-site coverage</h3>
+<p>COEIR: home, about, activities, contact, FAQ, donation/sponsorship information, 2027 event (both chunks), 2024 full archive (both chunks), four supported research projects; legacy <code>/rc2024/</code> access failure recorded. CoE-AI: home plus about, lab, consortium, contact, CRC, faculty, interns, management, news, people, PhD students, professors-of-practice, programmes, research and upcoming events. Gallery categories were inspected from the home/navigation; individual photos were not treated as textual evidence of event rules. Four supporting clubs and the NITCAA landing page were checked.</p>
+<h3 id="other-external-destinations-and-limits">Other external destinations and limits</h3>
+<ul>
+<li><strong>LinkedIn:</strong> 19 event/profile URLs attempted by the research script returned a blocking response (HTTP 999), including the event account. The report relies on official event affiliations and selective indexed/public background sources, not a claim of full profile access.</li>
+<li><strong>Facebook:</strong> event-linked destination recorded; no reliable full timeline/comment archive reviewed.</li>
+<li><strong>Microsoft CMT:</strong> official submission destination identified; no login-only submissions/reviewers inspected.</li>
+<li><strong>Google Maps:</strong> official map destination recorded; exact January journey times not verified.</li>
+<li><strong>Whole NITC domain:</strong> targeted institutional biographies/history/travel material checked; unrelated admissions/department/lab archives were not recursively crawled without limit.</li>
+<li><strong>Model/tool/data sites:</strong> checked to support feasible preparation advice; every model release and every downstream dependency was not audited.</li>
+</ul>
+<h2 id="27-research-conclusions-and-recommended-next-move">27. Research conclusions and recommended next move</h2>
+<ol>
+<li><strong>The opportunity appears institutionally grounded:</strong> it is hosted on an NITC subdomain, cross-linked by CoE-AI and COEIR, with named organizers and a documented 2024 predecessor/funded-research history. That is not a guarantee of flawless administration.</li>
+<li><strong>The theme is unusually clear about deployment:</strong> ground the AI in data/domain evidence; show ownership, privacy, observation, uncertainty handling and a real decision. A generic wrapper conflicts with explicit guidance.</li>
+<li><strong>The main avoidable risks are administrative:</strong> contradictory deadlines, uncertain team-fee inclusions, unpublished jury/rubric, unclear travel/lodging and a changing programme.</li>
+<li><strong>The initial deadline should drive your work:</strong> submit by 10 December 23:59 IST; do not wait for a supposed 15 or 25 December idea deadline.</li>
+<li><strong>There is no verified prior-edition winning formula:</strong> 2024 was an energy/circular-economy colloquium, not a proven previous edition of this hackathon.</li>
+<li><strong>Do not confuse ₹1.75 lakh in hackathon prizes with ₹1 crore research-funding publicity.</strong> External hackathon participation is not automatic eligibility for the NITC funding call.</li>
+<li><strong>Recommended next move:</strong> secure eligibility/deadline/fee clarification, choose a narrow problem with accessible data, draft the three ≤250-word fields, disclose all prior assets/tools, and plan an offline-capable demonstration with a measurable baseline and an explicit failure path.</li>
+</ol>
+<hr/>
+<h3 id="snapshot-and-evidence-note">Snapshot and evidence note</h3>
+<p>Public websites can change after 2 December 2026. Archived source downloads/text, link inventories and the machine-readable crawl results accompany this report. These preserve what was retrieved, not a legal certification or an exhaustive archive of inaccessible pages. Search-result dates and social repost timestamps were not used as authoritative event revision dates. Missing details were left missing rather than inferred from unrelated hackathons.</p></article></main><script>addEventListener("scroll",()=>{const d=document.documentElement;document.getElementById("progress").style.width=((scrollY/(d.scrollHeight-innerHeight))*(innerWidth>1000?(innerWidth-290):innerWidth))+"px";});</script></body></html>

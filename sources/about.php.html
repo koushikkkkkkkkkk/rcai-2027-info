@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="Monoline - Design Agency HTML Template">
+    <meta name="keywords" content="agency, business, corporate, creative, html5, modern, multipurpose, One Page, parallax, startup ">
+    <!-- SITE TITLE -->
+    <title>Research Colloquium 2027 </title>
+    <!-- Latest Bootstrap min CSS -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/fonts/themify-icons.css">
+    <!--- owl carousel Css-->
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">
+    <!--materialdesignicons Css-->
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <!-- animate CSS -->
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <!-- Venobox CSS -->
+    <!-- <link rel="stylesheet" href="assets/css/venobox.css"> -->
+    <!-- MAGNIFIC CSS -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/slider.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+    <style>
+        :root {
+            --navy: #07152f;
+            --navy-light: #102747;
+            --navy-card: #10213d;
+            --gold: #12a89d;
+            --gold-light: #12d8cb;
+            --white: #ffffff;
+            --text: #263449;
+            --muted: #66758a;
+            --light: #f4f6fa;
+            --border: #e4e9f0;
+
+        }
+
+        /* * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        } */
+
+        /* body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background: #fff;
+            line-height: 1.75;
+        } */
+
+        /* a {
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1160px, 92%);
+            margin: auto;
+        } */
+
+        /* HEADER */
+
+        .site-header {
+            background: var(--navy);
+            border-bottom: 1px solid rgba(255, 255, 255, .12);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-inner {
+            min-height: 82px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .brand {
+            color: var(--white);
+            display: flex;
+            flex-direction: column;
+            line-height: 1.3;
+            flex-shrink: 0;
+        }
+
+        .brand-main {
+            font-family: 'Poppins', sans-serif;
+            font-size: 19px;
+            font-weight: 800;
+            letter-spacing: .4px;
+        }
+
+        .brand-sub {
+            color: var(--gold-light);
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 4px;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .main-nav a {
+            color: #e3eaf4;
+            font-size: 13px;
+            font-weight: 600;
+            transition: .25s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: var(--gold-light);
+        }
+
+        .nav-button {
+            background: var(--gold);
+            color: var(--navy) !important;
+            padding: 10px 17px;
+            border-radius: 4px;
+            font-weight: 800 !important;
+        }
+
+        .nav-button:hover {
+            background: var(--gold-light);
+        }
+
+        /* PAGE HERO */
+
+        .page-hero {
+            /* background:
+                radial-gradient(circle at 85% 15%, rgba(215, 173, 85, .15), transparent 28%),
+                linear-gradient(120deg, #07152f 0%, #102747 100%); */
+            background:
+                radial-gradient(ellipse at 90% 15%,
+                    rgba(18, 168, 157, .30), transparent 38%),
+                linear-gradient(125deg, #102a43 0%, #174d78 60%, #126d86 100%);
+            color: var(--white);
+            padding: 90px 0 85px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero:after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 1px solid rgba(215, 173, 85, .2);
+            border-radius: 50%;
+            right: -100px;
+            bottom: -180px;
+        }
+
+        .eyebrow {
+            color: var(--gold-light);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .page-hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(36px, 5vw, 54px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .page-hero h1 span {
+            color: var(--white);
+        }
+
+        .hero-description {
+            max-width: 760px;
+            color: #d4dfed;
+            font-size: 16px;
+        }
+
+        .event-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .meta-item {
+            border: 1px solid rgba(255, 255, 255, .2);
+            color: #f0f3f8;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .meta-item strong {
+            color: var(--gold-light);
+        }
+
+        /* COMMON SECTIONS */
+
+        .section {
+            padding: 75px 0;
+        }
+
+        .section-light {
+            background: var(--light);
+        }
+
+        .section-label {
+            color: #a77c2e;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(27px, 3vw, 36px);
+            line-height: 1.3;
+            color: var(--navy);
+            font-weight: 800;
+            margin-bottom: 22px;
+        }
+
+        .section-intro {
+            color: var(--muted);
+            max-width: 800px;
+            margin-bottom: 28px;
+        }
+
+        .content-text {
+            color: #536176;
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        /* ABOUT */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .about-highlight {
+            background: var(--navy);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--gold);
+        }
+
+        .about-highlight h3 {
+            color: var(--gold-light);
+            font-family: 'Poppins', sans-serif;
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .about-highlight p {
+            color: #d8e1ed;
+            font-size: 14px;
+        }
+
+        .highlight-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .highlight-list li {
+            color: #e8edf4;
+            padding: 9px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, .12);
+            font-size: 14px;
+        }
+
+        .highlight-list li:before {
+            content: "✓";
+            color: var(--gold-light);
+            font-weight: 800;
+            margin-right: 10px;
+        }
+
+        /* OBJECTIVES */
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .info-card {
+            background: #fff;
+            padding: 27px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            transition: .25s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--gold);
+            box-shadow: 0 12px 30px rgba(7, 21, 47, .07);
+        }
+
+        .card-number {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f8f0df;
+            color: #8d6727;
+            font-weight: 800;
+            border-radius: 5px;
+            margin-bottom: 17px;
+        }
+
+        .info-card h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--navy);
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .info-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* DOMAINS */
+
+        .domain-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px 35px;
+            margin-top: 25px;
+        }
+
+        .domain-item {
+            background: #fff;
+            border: 1px solid var(--border);
+            padding: 14px 18px;
+            border-radius: 5px;
+            color: #34445a;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .domain-item:before {
+            content: "◆";
+            color: var(--gold);
+            margin-right: 12px;
+            font-size: 11px;
+        }
+
+        /* ORGANISERS */
+
+        .organiser-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .organiser-card {
+            padding: 30px;
+            background: var(--navy);
+            border-radius: 7px;
+            border-left: 4px solid var(--gold);
+        }
+
+        .organiser-card h3 {
+            color: var(--gold-light);
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .organiser-card p {
+            color: #d4dfed;
+            font-size: 14px;
+        }
+
+        .organiser-card a {
+            color: var(--gold-light);
+            font-weight: 700;
+        }
+
+        /* CONTACT STRIP */
+
+        .contact-strip {
+            background: #f8f0df;
+            padding: 35px;
+            border-radius: 7px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .contact-strip h3 {
+            color: var(--navy);
+            font-family: 'Poppins', sans-serif;
+            font-size: 21px;
+        }
+
+        .contact-strip p {
+            color: #586579;
+            font-size: 14px;
+        }
+
+        .gold-button {
+            display: inline-block;
+            background: var(--navy);
+            color: #fff;
+            padding: 12px 22px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 700;
+            white-space: nowrap;
+            transition: .2s;
+        }
+
+        .gold-button:hover {
+            background: #18385f;
+        }
+
+        /* FOOTER */
+
+        .site-footer {
+            background: #061329;
+            color: #d3dce8;
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 40px;
+        }
+
+        .footer-title {
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            font-size: 15px;
+            font-weight: 800;
+            margin-bottom: 17px;
+        }
+
+        .footer-description {
+            color: #aebbd0;
+            font-size: 13px;
+            max-width: 400px;
+            line-height: 1.8;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin: 8px 0;
+        }
+
+        .footer-links a {
+            color: #b8c5d7;
+            font-size: 13px;
+            transition: .2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .12);
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+            color: #9cabc0;
+            font-size: 12px;
+        }
+
+        .footer-bottom a {
+            color: var(--gold-light);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+            .header-inner {
+                flex-direction: column;
+                padding: 17px 0;
+            }
+
+            .main-nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 13px 19px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .page-hero {
+                padding: 65px 0;
+            }
+
+            .section {
+                padding: 55px 0;
+            }
+
+            .card-grid,
+            .domain-list,
+            .organiser-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-strip {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .main-nav {
+                gap: 10px 14px;
+            }
+
+            .main-nav a {
+                font-size: 12px;
+            }
+
+            .brand {
+                text-align: center;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-offset="80">
+
+    	<!-- START PRELOADER -->
+	<div class="preloader">
+		<div class="spinner">
+			<div class="double-bounce1"></div>
+			<div class="double-bounce2"></div>
+		</div>
+	</div>
+	<!-- END PRELOADER -->
+
+	<!-- START NAVBAR -->
+	<div class="site-mobile-menu site-navbar-target">
+		<div class="site-mobile-menu-header">
+			<div class="site-mobile-menu-close mt-3">
+				<span class="icon-close2 js-menu-toggle"></span>
+			</div>
+		</div>
+		<div class="site-mobile-menu-body"></div>
+	</div>
+
+	<header class="site-navbar js-sticky-header site-navbar-target" role="banner">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-6 d-inline-block d-xl-none ml-md-0 py-3" style="position: relative; top: 3px;">
+					<a href="#" class="site-menu-toggle js-menu-toggle float-right"><span class="icon-menu h3"></span></a>
+				</div>
+				<div class="col-1 col-xl-2">
+					<h1 class="mb-0 site-logo"><a href="index.php"><img src="assets/img/ai3elogo.png" alt=""></a></h1>
+				</div>
+				<div class="col-11 col-md-10 d-none d-xl-block">
+					<nav class="site-navigation position-relative text-right" role="navigation">
+						<ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+
+							<!-- <li><a class="nav-link" href="index.php">Home</a></li> -->
+
+							<li class="has-children">
+								<a href="index.php" class="nav-link">Home</a>
+								<ul class="dropdown">
+									<li><a href="about.php" class="nav-link">About</a></li>
+
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="assets/file/brochure2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Brochure</a></li>
+									<li><a href="assets/file/hackflyer2027.pdf" class="nav-link" target="_blank">RCAI2027 Hackacthon Flyer</a></li>
+
+
+									<li><a class="nav-link" href="contact.php">Contact</a></li>
+								</ul>
+							</li>
+							<!-- <li class="has-children">
+								<a href="" class="nav-link">Keynotes & Discussions</a>
+								<ul class="dropdown">
+									<li><a href="soon.php" class="nav-link">Keynotes</a></li>
+									<li><a href="panel.php" class="nav-link">Panel Discussions</a></li>
+									
+								</ul>
+							</li> -->
+							<!-- <li><a class="nav-link" href="casestudy.html">Case Study</a></li> -->
+
+							<li class="has-children">
+								<a href="" class="nav-link">Committee</a>
+								<ul class="dropdown">
+									<li><a href="team.php" class="nav-link">Organizing Committee</a></li>
+									<li><a href="scommitte.php" class="nav-link">Steering Committee</a></li>
+
+								</ul>
+							</li>
+							<li><a href="panel.php" class="nav-link">Panel & Keynote Speakers</a></li>
+							<li class="has-children">
+								<a href="" class="nav-link">Submissions</a>
+								<ul class="dropdown">
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="hackathon.php" class="nav-link">Call for Hackathon Participation</a></li>
+									<li><a href="cproject.php" class="nav-link">Call for NITC Projects for funding</a></li>
+									<li><a href="cpaper.php" class="nav-link">Call for Papers</a></li>
+
+									<li><a href="author.php" class="nav-link">Author Guidelines</a></li>
+
+									<!-- <li><a href="soon.php" class="nav-link">Call for Reviews</a></li> -->
+
+									<li><a href="soon.php" class="nav-link">Camera-Ready Submissions</a></li>
+
+
+								</ul>
+							</li>
+
+							<li><a class="nav-link" href="dates.php">Dates</a></li>
+							<li><a class="nav-link" href="hackathon.php">Hackathon</a></li>
+							<li><a class="nav-link" href="techpgm.php">Program</a></li>
+
+							<li><a class="nav-link" href="venue.php">Venue</a></li>
+							<li><a class="nav-link" href="creg.php">Registration</a></li>
+							<li><a class="nav-link" href="organizers.php">Organisers</a></li>
+							<li><a class="nav-link" href="sponsors.php">Sponsors</a></li>
+
+							<!-- <li class="has-children">
+	                            <a href="blog.html" class="nav-link">Blog</a>
+	                            <ul class="dropdown">
+	                                <li><a href="blog.html" class="nav-link">Blog No Sidebar</a></li>
+	                                <li><a href="blog_sidebar.html" class="nav-link">Blog With Sidebar</a></li>
+	                                <li><a href="blog_single.html" class="nav-link">Single Blog</a></li>
+	                            </ul>
+	                        </li>-->
+
+						</ul>
+					</nav>
+				</div>
+
+			</div>
+		</div>
+	</header>
+	<!-- END NAVBAR-->
+    <!-- START SECTION TOP -->
+    <section class="section-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-sm-12 col-xs-12 text-center">
+                    <div class="section-top-title">
+                        <h1>About</h1>
+                    </div>
+                </div><!--- END COL -->
+            </div><!--- END ROW -->
+        </div><!--- END CONTAINER -->
+    </section>
+
+
+
+    <!-- <section class="case_content_area section-padding">
+        <div class="container">
+        </div>
+
+    </section> -->
+    <!-- END SECTION TOP -->
+
+
+    <!-- END CASE STUDY -->
+
+
+
+    <section class="page-hero">
+        <div class="container">
+
+            <div class="eyebrow">RCAI 2027 · ABOUT THE EVENT</div>
+
+            <h1><span>About the Colloquium</span></h1>
+
+            <p class="hero-description">
+                GROUNDED INTELLIGENCE – Pragmatic AI for Engineering,
+                Employability & Enterprise.
+            </p>
+
+            <div class="event-meta">
+                <div class="meta-item"><strong>Dates:</strong> 9–10 January 2027</div>
+                <div class="meta-item"><strong>Venue:</strong> NIT Calicut Campus</div>
+                <div class="meta-item"><strong>Location:</strong> Kozhikode, Kerala, India</div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= ABOUT THE EVENT ================= -->
+
+    <section class="section">
+        <div class="container">
+
+            <div class="about-grid">
+
+                <div>
+                    <div class="section-label">ABOUT RCAI 2027</div>
+
+                    <h2 class="section-title">
+                        GROUNDED INTELLIGENCE
+                    </h2>
+
+                    <p class="content-text">
+                        COEIR Colloquium 2027 on Artificial Intelligence
+                        at the National Institute of Technology Calicut
+                        brings together NITC alumni working in AI leadership
+                        roles, academic experts, researchers, industry
+                        professionals and students.
+                    </p>
+
+                    <p class="content-text">
+                        With the theme <strong>“Pragmatic AI for Engineering,
+                            Employability & Enterprise”</strong>, the colloquium
+                        aims to explore how artificial intelligence can
+                        move beyond theoretical possibilities and create
+                        meaningful impact in engineering, education,
+                        industry and enterprise.
+                    </p>
+
+                    <p class="content-text">
+                        The event provides a platform for knowledge sharing,
+                        research interaction, industry collaboration and
+                        networking among academia, industry and the
+                        wider AI community.
+                    </p>
+
+                    <p class="content-text">
+                        The colloquium will feature keynote addresses,
+                        parallel technical tracks, a 24-hour student
+                        hackathon, fireside sessions and live pitch
+                        evaluations.
+                    </p>
+                </div>
+
+                <aside class="about-highlight">
+                    <h3>RCAI 2027 at a Glance</h3>
+
+                    <p>
+                        A collaborative platform connecting research,
+                        innovation and practical applications of AI.
+                    </p>
+
+                    <ul class="highlight-list">
+                        <li>Keynote addresses</li>
+                        <li>Parallel technical tracks</li>
+                        <li>24-hour student hackathon</li>
+                        <li>Industry and academic interactions</li>
+                        <li>Fireside sessions</li>
+                        <li>Live pitch evaluations</li>
+                        <li>Networking and collaboration</li>
+                    </ul>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= OBJECTIVES ================= -->
+
+    <section class="section section-light">
+        <div class="container">
+
+            <div class="section-label">OUR PURPOSE</div>
+
+            <h2 class="section-title">Objectives of the Colloquium</h2>
+
+            <p class="section-intro">
+                The colloquium aims to create meaningful connections
+                between AI research, engineering practice, industry
+                requirements and future opportunities.
+            </p>
+
+            <div class="card-grid">
+
+                <div class="info-card">
+                    <div class="card-number">01</div>
+                    <h3>Research and Innovation</h3>
+                    <p>
+                        Encourage research, innovation and knowledge
+                        exchange in artificial intelligence and
+                        related emerging technologies.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-number">02</div>
+                    <h3>Industry Collaboration</h3>
+                    <p>
+                        Strengthen collaboration between academic
+                        institutions, industry experts, researchers
+                        and technology organisations.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-number">03</div>
+                    <h3>Employability and Skills</h3>
+                    <p>
+                        Explore the skills, competencies and practical
+                        experience required for AI-driven careers
+                        and future employment.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-number">04</div>
+                    <h3>Practical AI Applications</h3>
+                    <p>
+                        Highlight real-world AI applications and
+                        their impact on engineering, enterprise
+                        and society.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-number">05</div>
+                    <h3>Student Engagement</h3>
+                    <p>
+                        Provide opportunities for students to
+                        demonstrate creativity, technical skills
+                        and entrepreneurial thinking.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-number">06</div>
+                    <h3>Networking and Partnerships</h3>
+                    <p>
+                        Build a strong network among alumni,
+                        academia, industry professionals,
+                        researchers and students.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= DOMAINS ================= -->
+
+
+
+
+    <!-- ================= ORGANISERS ================= -->
+
+    <section class="section section-light">
+        <div class="container">
+
+            <div class="section-label">ORGANISATION</div>
+
+            <h2 class="section-title">Organised By</h2>
+
+            <p class="section-intro">
+                COEIR Colloquium 2027 is organised by the Center of Excellence in Industrial Research, COEIR (FAIR) & Centre of Excellence in Artificial Intelligence, CoE-AI (NITC) and supported by NITCAA.
+            </p>
+
+            <div class="organiser-grid">
+
+                <div class="organiser-card">
+                    <h3>COEIR</h3>
+
+                    <p>
+                        Center of Excellence in Industrial Research (COEIR), Foundation for Academic Excellence in Industrial Research.  
+                    </p>
+
+                    <p style="margin-top:15px;">
+                        <a href="https://coeir.org/" target="_blank"
+                            rel="noopener noreferrer">Visit COEIR →</a>
+                    </p>
+                </div>
+
+                <div class="organiser-card">
+                    <h3>Centre of Excellence in Artificial Intelligence</h3>
+
+                    <p>
+                        Centre of Excellence in Artificial Intelligence
+                        (CoE-AI), National Institute of Technology Calicut.
+                    </p>
+
+                    <p style="margin-top:15px;">
+                        <a href="https://coeai.nitc.ac.in/" target="_blank"
+                            rel="noopener noreferrer">Visit CoE-AI →</a>
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="contact-strip">
+
+                <div>
+                    <h3>Be Part of RCAI 2027</h3>
+                    <p>
+                        Join researchers, industry professionals,
+                        faculty and students at NIT Calicut.
+                    </p>
+                </div>
+
+                <a href="registration.php" class="gold-button">
+                    Explore Registrations →
+                </a>
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    	<!-- START FOOTER -->
+	<div class="footer" style="background-image: url(assets/img/bg/footer.png);  background-size:cover;">
+		<div class="container">
+			<div class="row footer_bg">
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="footer_logo">
+						<img src="assets/img/ai3elogo.png" alt="" />
+						<p>COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+
+						</p>
+					</div>
+					<div class="social_profile">
+						<ul>
+							<li><a href="https://www.facebook.com/profile.php?id=61595529317393" target="_blank" class="f_facebook"><i class="fa fa-facebook" title="Facebook"></i></a></li>
+							<!-- <li><a href="#" class="f_twitter"><i class="fa fa-youtube" target="_blank" title="Twitter"></i></a></li>
+							<li><a href="#" class="f_instagram"><i class="fa fa-instagram"  target="_blank" title="Instagram"></i></a></li> -->
+							<li><a href="https://www.linkedin.com/in/coeir-rcai-b96687448/" class="f_linkedin" target="_blank"><i class="fa fa-linkedin" title="LinkedIn"></i></a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="single_footer">
+						<h4>Main Links</h4>
+						<ul>
+							<li><a href="cpaper.php">Call for papers</a></li>
+							<li><a href="panel.php">Panel Discussions</a></li>
+							<li><a href="https://nitc.ac.in/" target="_blank">NITC</a></li>
+							<li><a href="https://coeai.nitc.ac.in/" target=" _blank">CoE-AI</a></li>
+							<li><a href="https://coeir.org/" target="_blank">COEIR</a></li>
+							<li><a href="https://www.worldnitcaa.com/" target="_blank">NITCAA</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-1">
+					<div class="single_footer">
+						<h4>RCAI2027</h4>
+						<ul>
+							<li><a href="author.php">Author Guidelines</a></li>
+							<li><a href="policies.php">Policies & Guidelines</a></li>
+							<li><a href="techpgm.php">Program</a></li>
+							<li><a href="venue.php">Venue</a></li>
+							<li><a href="creg.php">Registration</a></li>
+							<li><a href="admin/hackathon-admin-login.php">Admin</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<!-- <div class="col-lg-3 col-sm-6 col-xs-12">
+	                <div class="newsletter-form">
+	                    <h4>Subscribe for get updates</h4>
+	                    <form id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate">
+	                        <div class="input-group input-group-lg newsletter">
+	                            <input type="email" name="EMAIL" class="subscribe__input" placeholder="Email Address">
+	                            <button type="submit" class="subs_btn">Subscribe</button>
+	                        </div>
+
+	                        <div id="mce-responses">
+	                            <div class="response" id="mce-error-response" style="display:none"></div>
+	                            <div class="response" id="mce-success-response" style="display:none"></div>
+	                        </div>
+	                    </form>
+	                </div>
+	            </div> -->
+
+				<!--- END COL -->
+			</div><!--- END ROW -->
+			<div class="row">
+				<div class="col-lg-12 text-center">
+					<div class="footer_copyright">
+						<p>&copy; 2026 RCAI2027. All Rights Reserved by <a href="https://coeai.nitc.ac.in/" target="_blank">COEAI</a></p>
+						<!-- <p>Distributed by <a href="https://coeir.org/" target="_blank">COEIR-NITC</a></p> -->
+					</div>
+				</div>
+			</div>
+		</div><!--- END CONTAINER -->
+	</div>
+	<!-- END FOOTER -->    <!-- Latest jQuery -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <!-- Latest compiled and minified Bootstrap -->
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <!-- modernizer JS -->
+    <script src="assets/js/modernizr-2.8.3.min.js"></script>
+    <!-- owl-carousel min js  -->
+    <script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+    <!-- magnific-popup js -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- jquery mixitup js -->
+    <script src="assets/js/jquery.mixitup.js"></script>
+    <!-- jquery appear js -->
+    <script src="assets/js/jquery.appear.js"></script>
+    <!-- countTo js -->
+    <script src="assets/js/jquery.inview.min.js"></script>
+    <!-- jquery touchSwipe min JS -->
+    <script src="assets/js/jquery.touchSwipe.min.js"></script>
+    <!-- stellar js -->
+    <script src="assets/js/jquery.stellar.min.js"></script>
+    <!-- WOW - Reveal Animations When You Scroll -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- form contact js -->
+    <script src="assets/js/form-contact.js"></script>
+    <!-- scrolltopcontrol js -->
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/scrolltopcontrol.js"></script>
+    <!-- scripts js -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+
+</html>

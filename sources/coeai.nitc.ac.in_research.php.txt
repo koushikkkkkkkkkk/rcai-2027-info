@@ -1,0 +1,87 @@
+NITC- Centre of Excellence in Artificial Intelligence (CoE-AI)
+Research
+CoE-AI focuses on Inter Disciplinary areas of research where AI has a key role. CoE-AI explores avenues for funded R&D projects from India and abroad as well as from the Industry in projects which are multi-disciplinary in nature.
+📢 PhD Admissions - Winter 2026-2027 - Research Aptitude Test - Details → 📍 CoE-AI, National Institute of Technology Calicut (NITC), Kozhikode, Kerala
+RESEARCH AREAS
+Doctoral Level Research Programmes
+CoE-AI also offers doctoral level
+                                        research programmes (leading to PhD Degree of NITC)
+Agentic AI
+AI and NLP for Software Engineering
+AI for Sports Data Analytics
+AI, Cloud Computing, Cyber Security
+AI driven geospatial analysis, predictive analytics
+AI and ML in transportation
+AI in health care and precision medicine
+AI in medical electronics
+AI and ML in smart parking and for smart traffic control
+Assistive technology - AI for sustainability
+Deep learning for agriculture
+Digital twin -Structural health monitoring
+Generative AI, LLMs applied to Agriculture
+Integration of Geospatial AI & IoT technologies
+ML applied to Software Engineering
+ML and DL for prediction and control
+ML for disaster management
+ML techniques for Nano carrier-supported drug delivery
+Next generation Hardware Accelerators for AI/ML
+Network flow analysis using AI
+NLP and Deep learning
+Residential water demand modeling using AI/ML
+Responsible AI ,Theoretical AI
+USG analysis using AI in Digital health
+PhD Admissions
+PhD Co-ordinators
+Dr. Priya Chandran (priya@nitc.ac.in)
+Dr. Sanjay M (msanjay@nitc.ac.in)
+Dr. S D Madhu Kumar, CSED
+AI, Cloud Computing & Cyber Security
+01
+Dr. Munavar Fairooz C, CED
+AI and ML in smart parking
+02
+Dr. Prateek Negi, CED
+Digital twin - structural health monitoring
+03
+Dr. Jayaraj P B, CSED
+USG analysis using AI in Digital health
+04
+Dr. Prabu M, CSED
+AI and ML for smart traffic control
+05
+Dr. Lijiya A, CSED
+Assistive technology - AI for sustainability
+06
+Dr. Arun Raj Kumar P, CSED
+Network flow analysis using AI
+07
+Dr. Jay Prakash, CSED
+NLP and Deep learning
+08
+Dr. Umamaheswara Sharma B, CSED
+ML applied to Software Engineering
+09
+Dr. Ashutosh Mishra, ECED
+Next generation Hardware Accelerators for AI/ML
+10
+Dr. Sudeep P V, ECED
+AI in health care and precision medicine
+11
+Dr. Shihabudheen K V, EED
+ML and DL for prediction and control
+12
+Dr. Nimal Madhu M, EED
+ML based target tracking, deterioration modelling and estimation in energy storage devices
+13
+Dr. Sanjay M, EED
+AI in medical electronics
+14
+Dr. Sai Saketha Chandra Athkuri, MED
+AI for agriculture
+15
+Dr. Arjun AniL Kumar, DMS
+Residential water demand modeling using AI/ML methods
+16
+Dr. Sreekanth V K, DMS
+Responsible AI
+17

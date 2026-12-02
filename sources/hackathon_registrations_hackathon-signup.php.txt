@@ -1,0 +1,25 @@
+Hackathon Team Registration | RCAI 2027
+RCAI 2027 · NIT Calicut
+Hackathon Team Registration
+Create your team account to participate in the 24-Hour AI Hackathon. The captain will manage the team and complete the application.
+Entry Category
+*
+NITC
+Other
+Institute Name
+*
+Team Name
+*
+Maximum 30 characters.
+Captain's Email
+*
+This email will be your team login ID and primary contact.
+Password
+*
+Minimum 8 characters.
+Confirm Password
+*
+Create Team Account
+Already registered?
+Login here
+RCAI 2027 · Research Colloquium · NIT Calicut

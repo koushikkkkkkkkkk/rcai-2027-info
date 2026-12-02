@@ -1,0 +1,112 @@
+Research Colloquium 2027
+Author Guidelines
+RCAI 2027 · AUTHOR INFORMATION
+Author Guidelines
+Prepare your manuscript, select the appropriate submission track, and submit your research to RCAI 2027.
+Submit Your Paper
+↗
+Paper submission deadline
+15 November 2026
+📢 RCAI 2027 Call for Papers is open
+View Call for Papers →
+📍 National Institute of Technology Calicut (NITC), Kozhikode, Kerala
+BEFORE YOU SUBMIT
+Instructions for Preparing Manuscripts
+Prospective authors are invited to submit original full-length research papers. By submitting a manuscript to RCAI 2027, authors acknowledge that no paper substantially similar in content has been or will be submitted to another journal, conference, or workshop during the review period. Such submissions may be rejected without review.
+01
+Research Track – Academia
+Exclusively for authors from academic and research institutions working in AI, Machine Learning, and related areas.
+02
+Industry Track
+Exclusively for authors from industry presenting industrial research, development, innovation, deployment experiences, and real-world AI/ML solutions.
+MANUSCRIPT REQUIREMENTS
+Submission Checklist
+Please review the following requirements before uploading your paper.
+✓
+Paper length
+Prepare an original full-length paper of
+4–6 pages
+, including all text, figures, and references.
+✓
+File format
+Submit the manuscript in
+PDF format only
+.
+✓
+Fonts
+Use a suitable tool to generate the PDF with scalable fonts and ensure that all fonts are embedded.
+✓
+Images
+Images embedded in the paper should not contain transparent pixels (an alpha channel), as this may cause problems when displaying or printing the PDF.
+✓
+PDF security
+Do not enable Adobe Document Protection or Document Security on the submitted PDF.
+✓
+Originality and exclusivity
+The manuscript must not be under review elsewhere at a journal, conference, or workshop during the RCAI 2027 review period.
+PAPER FORMAT
+Preparing Your Manuscript
+Authors must use the prescribed conference manuscript template. Download the relevant template below.
+DOC
+Microsoft Word Template
+Download the conference template (.docx)
+↓
+TEX
+LaTeX Template
+Download the LaTeX template (.zip)
+↓
+BIB
+LaTeX Bibliography Files
+Download bibliography resources (.zip)
+↓
+OL
+Overleaf Template
+Open the online LaTeX template
+↗
+IMPORTANT DATES
+Submission Timeline
+Paper Submission
+Submissions are now open
+NOW OPEN
+Last Date for Paper Submission
+15 November 2026
+30 November 2026
+Notification of Acceptance/Rejection
+30 November 2026
+15 December 2026
+Camera-Ready Paper Submission
+10 December 2026
+25 December 2026
+RCAI 2027 Colloquium
+9–10 January 2027
+AFTER REVIEW
+Proceedings and Research Opportunities
+All submitted manuscripts will undergo peer review. Accepted papers will be published in the RCAI 2027 Colloquium Proceedings. Selected contributions may also be recommended to suitable journals in related domains. Research demonstrating strong potential and relevance may additionally be considered for possible research-support opportunities.
+Acknowledgment
+The Microsoft CMT service is used to manage the peer-review process for this conference. Microsoft provides the service for free and bears the associated costs, including Azure cloud services, software development, and support.
+RCAI 2027 · MANUSCRIPT SUBMISSION
+Ready to Submit Your Paper?
+Upload your 4–6 page PDF manuscript through the official Microsoft CMT submission portal.
+Go to Microsoft CMT Portal ↗
+Read the full Call for Papers →
+|
+RCAI 2027 Website →
+COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+Main Links
+Call for papers
+Panel Discussions
+NITC
+CoE-AI
+COEIR
+NITCAA
+RCAI2027
+Author Guidelines
+Policies & Guidelines
+Program
+Venue
+Registration
+Admin
+© 2026 RCAI2027. All Rights Reserved by
+COEAI

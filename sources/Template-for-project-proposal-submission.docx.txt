@@ -1,0 +1,84 @@
+  Research Colloquium on Artificial Intelligence (RCAI 2027)
+ALUMNI-SUPPORTED AI/ML PROJECT PROPOSAL
+Funding opportunity up to ₹1 crore  •  Maximum 2 A4 pages  •  Submit by 26 November 2026
+01  PROJECT INFORMATION
+
+
+Department / Centre: _______________________________________    Proposed duration (months): __________
+Total funding requested (₹): ________________________________    Contact email: __________________________
+At least one NITC faculty member must be included as an investigator.
+02  PROJECT ABSTRACT (MAXIMUM 150 WORDS)
+State the problem, proposed solution and anticipated outcome in plain language.
+ 
+ 
+ 
+ 
+ 
+ 
+03  CORE RESEARCH IDEA AND PROPOSED TECHNOLOGY (MAXIMUM 150 WORDS)
+Describe the technical novelty, role of AI/ML and approach. Explain what differentiates the proposal from existing solutions.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+04  CURRENT PROJECT STATUS / TECHNOLOGY READINESS
+Specify current TRL (1–9), evidence of maturity (if any) and target TRL. Early-stage research is welcome.
+Current TRL: ________       Target TRL: ________       Evidence / current status:
+ 
+ 
+ 
+ 
+05  EXPECTED IMPACT AND BENEFICIARIES
+Who benefits, in what way, and how will impact be assessed? Societal, industrial, environmental or economic impact may be included.
+ 
+ 
+ 
+ 
+ 
+ 
+
+RCAI 2027   /   PROJECT PROPOSAL  /   CONTINUED
+06  EXPECTED DELIVERABLES AND SUCCESS CRITERIA
+List tangible outputs such as a prototype, validated method, dataset, tool or deployable system and how success will be demonstrated.
+ 
+ 
+ 
+ 
+ 
+ 
+07  WORK PLAN, PROJECT DURATION AND MILESTONES
+
+08  FUNDING REQUESTED: BUDGET BREAKUP
+Provide realistic figures and brief justifications. State any existing funding or overlapping support.
+
+TOTAL REQUESTED (₹): _______________________
+09  OTHER RELEVANT INFORMATION (OPTIONAL)
+Mention special resources, collaborations, constraints, risks or other information relevant to assessment.
+ 
+ 
+ 
+ 
+ 
+ 
+10  DECLARATION
+The applicants confirm that the information provided is accurate and disclose any overlapping funding for the proposed work.
+Name & signature of PI: ________________________________________________     Date: __________________
+Project title | 
+  |  
+Principal Investigator (PI) | Co-Investigator(s) / Student team
+  |  
+Period / Month | Activity / milestone | Expected measurable outcome
+  |   |  
+  |   |  
+  |   |  
+Budget head | Amount (₹) | Brief justification
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  
+  |   |  

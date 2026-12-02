@@ -1,0 +1,66 @@
+CSC NITC
+the hacker club of nitc :)
+ANNOUNCEMENTS:
+✕
+Cyber Security Club: Induction Prep Guide
+: 2026-11-10
+|
+Tags: 
+[
+induction
+]  
+[
+roadmap
+]  
+[
+guide
+]
+A beginner-friendly roadmap covering Linux, networking, programming, cybersecurity domains, and CTFs to help you prepare for club inductions.
+READ MORE >_
+SHOW ALL >_
+Recent Posts
+ApoorvCTF 4.0 - GEM (Glen's Enigmatic Module)
+: 2026-03-09
+|
+Author:
+JayJayTee
+|
+Tags: 
+[
+writeups
+]
+READ MORE >_
+ApoorvCTF 4.0 - Project Mirrorfall
+: 2026-03-09
+|
+Author:
+JayJayTee
+|
+Tags: 
+[
+writeups
+]
+READ MORE >_
+ApoorvCTF 4.0 - Two Files. One Network.
+: 2026-03-09
+|
+Author:
+JayJayTee
+|
+Tags: 
+[
+writeups
+]
+READ MORE >_
+ApoorvCTF 4.0 - Days of Future Past
+: 2026-03-09
+|
+Author:
+JayJayTee
+|
+Tags: 
+[
+writeups
+]
+READ MORE >_
+All Posts

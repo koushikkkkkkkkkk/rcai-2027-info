@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="Monoline - Design Agency HTML Template">
+    <meta name="keywords" content="agency, business, corporate, creative, html5, modern, multipurpose, One Page, parallax, startup ">
+    <!-- SITE TITLE -->
+    <title>Research Colloquium 2027 </title>
+    <!-- Latest Bootstrap min CSS -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/fonts/themify-icons.css">
+    <!--- owl carousel Css-->
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">
+    <!--materialdesignicons Css-->
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <!-- animate CSS -->
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <!-- Venobox CSS -->
+    <!-- <link rel="stylesheet" href="assets/css/venobox.css"> -->
+    <!-- MAGNIFIC CSS -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/slider.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <style>
+        /* ===== THEME TOKENS – adjust these 6 values to match the live site exactly ===== */
+        :root {
+            --primary: #0b1f3a;
+            /* dark navy: header, hero overlay, footer */
+            --primary-2: #12305a;
+            --accent: #12d8cb;
+            /* highlight / buttons */
+            --accent-2: #12a89d;
+            --ink: #1c2533;
+            --muted: #5f6b7a;
+            --bg: #ffffff;
+            --soft: #f3f6fb;
+            --line: #e1e7f0;
+            --warn-bg: #fff6e5;
+            --radius: 10px;
+            --shadow: 0 8px 24px rgba(11, 31, 58, .08);
+
+
+
+        }
+
+
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+            color: var(--ink);
+            background: var(--bg);
+            line-height: 1.65;
+            font-size: 15px
+        }
+
+        a {
+            color: var(--primary-2);
+            text-decoration: none
+        }
+
+        a:hover {
+            color: var(--accent-2)
+        }
+
+        img {
+            max-width: 100%
+        }
+
+        .wrap {
+            width: min(1140px, 92%);
+            margin: auto
+        }
+
+        /* ===== Header / nav ===== */
+        /* header {
+            background: var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, .25)
+        } */
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 72px
+        }
+
+        .nav img.logo {
+            height: 52px;
+            background: #fff;
+            border-radius: 6px;
+            padding: 3px
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2px;
+            flex-wrap: wrap
+        }
+
+        nav li {
+            position: relative
+        }
+
+        nav a.top {
+            display: block;
+            color: #e8eef8;
+            padding: 10px 12px;
+            font-size: 13px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: .4px;
+            border-radius: 6px
+        }
+
+        nav a.top:hover,
+        nav a.top.active {
+            color: var(--accent)
+        }
+
+        nav .sub {
+            display: none;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            min-width: 230px;
+            background: #fff;
+            border-top: 3px solid var(--accent);
+            box-shadow: var(--shadow);
+            border-radius: 0 0 8px 8px;
+            z-index: 10
+        }
+
+        nav li:hover .sub,
+        nav li:focus-within .sub {
+            display: block
+        }
+
+        nav .sub a {
+            display: block;
+            padding: 9px 16px;
+            color: var(--ink);
+            font-size: 13px
+        }
+
+        nav .sub a:hover {
+            background: var(--soft);
+            color: var(--accent-2)
+        }
+
+        .burger {
+            display: none;
+            background: none;
+            border: 1px solid #fff4;
+            color: #fff;
+            font-size: 22px;
+            border-radius: 6px;
+            padding: 2px 10px;
+            cursor: pointer
+        }
+
+        @media(max-width:1020px) {
+            .burger {
+                display: block
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 100%;
+                background: var(--primary);
+                padding: 8px 4%;
+                max-height: 75vh;
+                overflow: auto
+            }
+
+            nav.open {
+                display: block
+            }
+
+            nav ul {
+                flex-direction: column
+            }
+
+            nav .sub {
+                display: block;
+                position: static;
+                box-shadow: none;
+                border: 0;
+                background: transparent;
+                margin-left: 12px
+            }
+
+            nav .sub a {
+                color: #b9c6dc
+            }
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            position: relative;
+            color: #fff;
+            text-align: center;
+            padding: 84px 0 70px;
+            background:
+                linear-gradient(rgba(11, 31, 58, .86), rgba(11, 31, 58, .9)), url('https://rcai2027.nitc.ac.in/assets/img/bg/1.jpg') center/cover no-repeat
+        }
+
+        .hero small {
+            display: inline-block;
+            letter-spacing: 3px;
+            font-weight: 600;
+            color: var(--accent);
+            font-size: 12px;
+            text-transform: uppercase
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            font-weight: 800;
+            margin: 8px 0 6px;
+            letter-spacing: .5px
+        }
+
+        .hero p {
+            color: #cdd8ea;
+            max-width: 680px;
+            margin: 0 auto
+        }
+
+        .crumbs {
+            margin-top: 18px;
+            font-size: 13px;
+            color: #aebcd4
+        }
+
+        .crumbs a {
+            color: #fff
+        }
+
+        .hero .bar {
+            width: 70px;
+            height: 4px;
+            background: var(--accent);
+            margin: 18px auto 0;
+            border-radius: 4px
+        }
+
+        /* ===== Sections ===== */
+        section {
+            padding: 56px 0
+        }
+
+        section.alt {
+            background: var(--soft)
+        }
+
+        .eyebrow {
+            color: var(--accent-2);
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            font-size: 12px;
+            text-transform: uppercase
+        }
+
+        h2.title {
+            font-size: clamp(24px, 3.4vw, 32px);
+            color: var(--primary);
+            font-weight: 700;
+            margin: 4px 0 8px
+        }
+
+        h2.title::after {
+            content: "";
+            display: block;
+            width: 56px;
+            height: 4px;
+            background: var(--accent);
+            margin-top: 10px;
+            border-radius: 4px
+        }
+
+        .lead {
+            color: var(--muted);
+            max-width: 760px;
+            margin-bottom: 26px
+        }
+
+        .center {
+            text-align: center
+        }
+
+        .center h2.title::after {
+            margin-left: auto;
+            margin-right: auto
+        }
+
+        .center .lead {
+            margin-left: auto;
+            margin-right: auto
+        }
+
+        /* Deadline cards */
+        .grid {
+            display: grid;
+            gap: 20px
+        }
+
+        .g3 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))
+        }
+
+        .g2 {
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr))
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 26px;
+            box-shadow: var(--shadow)
+        }
+
+        .dl {
+            border-top: 4px solid var(--accent);
+            text-align: center
+        }
+
+        .dl .lbl {
+            font-size: 13px;
+            color: var(--muted);
+            font-weight: 500
+        }
+
+        .dl .date {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 6px 0 2px
+        }
+
+        .dl .tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            background: var(--primary);
+            color: #fff;
+            padding: 3px 12px;
+            border-radius: 20px
+        }
+
+        .dl .tag.late {
+            background: var(--accent);
+            color: var(--primary)
+        }
+
+        .gst {
+            margin: 0 auto 6px;
+            display: inline-block;
+            background: var(--warn-bg);
+            border: 1px solid #f4d89a;
+            color: #7a5200;
+            border-radius: 30px;
+            padding: 5px 18px;
+            font-size: 13px;
+            font-weight: 500
+        }
+
+        /* Fee table */
+        .tablebox {
+            overflow-x: auto;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--line);
+            background: #fff
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            min-width: 860px;
+            text-align: center
+        }
+
+        th,
+        td {
+            padding: 13px 10px;
+            border: 1px solid var(--line);
+            font-size: 14px
+        }
+
+        thead th {
+            background: var(--primary);
+            color: #fff;
+            font-weight: 600
+        }
+
+        thead tr.sub th {
+            background: var(--primary-2);
+            font-weight: 500;
+            font-size: 13px
+        }
+
+        tbody th {
+            text-align: left;
+            background: var(--soft);
+            color: var(--primary);
+            font-weight: 600;
+            min-width: 210px
+        }
+
+        tbody th span {
+            display: block;
+            font-weight: 400;
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        tbody td {
+            font-weight: 600
+        }
+
+        tbody tr.early td {
+            color: #0b6b3a
+        }
+
+        tbody tr.late td {
+            color: #a35a00
+        }
+
+        tbody tr:hover td {
+            background: #fffaf0
+        }
+
+        .cur::before {
+            content: "₹ ";
+            font-weight: 400;
+            color: var(--muted)
+        }
+
+        .note-sm {
+            font-size: 12.5px;
+            color: var(--muted);
+            margin-top: 10px
+        }
+
+        /* Steps */
+        .steps {
+            counter-reset: s;
+            list-style: none;
+            display: grid;
+            gap: 14px
+        }
+
+        .steps li {
+            counter-increment: s;
+            position: relative;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: 16px 18px 16px 70px;
+            box-shadow: var(--shadow)
+        }
+
+        .steps li::before {
+            content: counter(s);
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--accent);
+            display: grid;
+            place-items: center;
+            font-weight: 700
+        }
+
+        .steps li b {
+            color: var(--primary)
+        }
+
+        /* Payment boxes */
+        .pay {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            margin: 6px 0 4px
+        }
+
+        .placeholder {
+            border: 2px dashed #b8c5da;
+            border-radius: var(--radius);
+            padding: 24px;
+            text-align: center;
+            color: var(--muted);
+            background: #fbfcfe
+        }
+
+        .placeholder .qr {
+            width: 170px;
+            height: 170px;
+            margin: 0 auto 12px;
+            border: 2px dashed #b8c5da;
+            display: grid;
+            place-items: center;
+            font-size: 13px;
+            border-radius: 8px
+        }
+
+        .placeholder h4 {
+            color: var(--primary);
+            margin-bottom: 6px
+        }
+
+        dl.bank {
+            text-align: left;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 6px 16px;
+            font-size: 14px
+        }
+
+        dl.bank dt {
+            font-weight: 600;
+            color: var(--primary)
+        }
+
+        dl.bank dd {
+            color: var(--muted)
+        }
+
+        /* Lists */
+        ul.tick {
+            list-style: none;
+            display: grid;
+            gap: 10px
+        }
+
+        ul.tick li {
+            position: relative;
+            padding-left: 30px
+        }
+
+        ul.tick li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 1px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--accent);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            display: grid;
+            place-items: center
+        }
+
+        ul.dot {
+            list-style: none;
+            display: grid;
+            gap: 10px
+        }
+
+        ul.dot li {
+            position: relative;
+            padding-left: 22px
+        }
+
+        ul.dot li::before {
+            content: "";
+            position: absolute;
+            left: 2px;
+            top: 10px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-2)
+        }
+
+        .card h3 {
+            color: var(--primary);
+            font-size: 19px;
+            margin-bottom: 14px
+        }
+
+        .callout {
+            background: var(--warn-bg);
+            border-left: 5px solid var(--accent);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-top: 18px
+        }
+
+        .callout.red {
+            background: #fdecec;
+            border-left-color: #d64545
+        }
+
+        /* Hackathon */
+        .hack {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            max-width: 620px
+        }
+
+        .hack .card {
+            text-align: center
+        }
+
+        .hack .price {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--primary)
+        }
+
+        .hack .price::before {
+            content: "₹";
+            font-size: 20px;
+            font-weight: 500;
+            color: var(--muted);
+            margin-right: 3px
+        }
+
+        /* CTA */
+        .cta {
+            background: linear-gradient(135deg, var(--primary), var(--primary-2));
+            color: #fff;
+            text-align: center;
+            padding: 58px 0
+        }
+
+        .cta h2 {
+            font-size: clamp(24px, 3.4vw, 32px);
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        .cta p {
+            color: #cdd8ea;
+            max-width: 640px;
+            margin: 0 auto 22px
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            font-weight: 700;
+            padding: 13px 30px;
+            border-radius: 40px;
+            letter-spacing: .4px;
+            margin: 4px;
+            border: 2px solid var(--accent);
+            transition: .2s
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--accent)
+        }
+
+        .btn.ghost {
+            background: transparent;
+            color: #fff;
+            border-color: #ffffff66
+        }
+
+        .btn.ghost:hover {
+            border-color: var(--accent);
+            color: var(--accent)
+        }
+
+        /* Footer */
+        footer {
+            background: #08162b;
+            color: #aebcd4;
+            padding: 48px 0 0;
+            font-size: 14px
+        }
+
+        .fgrid {
+            display: grid;
+            gap: 30px;
+            grid-template-columns: 2fr 1fr 1fr
+        }
+
+        @media(max-width:760px) {
+            .fgrid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        footer img {
+            height: 60px;
+            background: #fff;
+            border-radius: 6px;
+            padding: 4px;
+            margin-bottom: 12px
+        }
+
+        footer h4 {
+            color: #fff;
+            margin-bottom: 12px;
+            font-size: 16px
+        }
+
+        footer ul {
+            list-style: none;
+            display: grid;
+            gap: 7px
+        }
+
+        footer a {
+            color: #aebcd4
+        }
+
+        footer a:hover {
+            color: var(--accent)
+        }
+
+        .copy {
+            border-top: 1px solid #ffffff1a;
+            margin-top: 34px;
+            padding: 16px 0;
+            text-align: center;
+            font-size: 13px
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-offset="80">
+
+    	<!-- START PRELOADER -->
+	<div class="preloader">
+		<div class="spinner">
+			<div class="double-bounce1"></div>
+			<div class="double-bounce2"></div>
+		</div>
+	</div>
+	<!-- END PRELOADER -->
+
+	<!-- START NAVBAR -->
+	<div class="site-mobile-menu site-navbar-target">
+		<div class="site-mobile-menu-header">
+			<div class="site-mobile-menu-close mt-3">
+				<span class="icon-close2 js-menu-toggle"></span>
+			</div>
+		</div>
+		<div class="site-mobile-menu-body"></div>
+	</div>
+
+	<header class="site-navbar js-sticky-header site-navbar-target" role="banner">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-6 d-inline-block d-xl-none ml-md-0 py-3" style="position: relative; top: 3px;">
+					<a href="#" class="site-menu-toggle js-menu-toggle float-right"><span class="icon-menu h3"></span></a>
+				</div>
+				<div class="col-1 col-xl-2">
+					<h1 class="mb-0 site-logo"><a href="index.php"><img src="assets/img/ai3elogo.png" alt=""></a></h1>
+				</div>
+				<div class="col-11 col-md-10 d-none d-xl-block">
+					<nav class="site-navigation position-relative text-right" role="navigation">
+						<ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+
+							<!-- <li><a class="nav-link" href="index.php">Home</a></li> -->
+
+							<li class="has-children">
+								<a href="index.php" class="nav-link">Home</a>
+								<ul class="dropdown">
+									<li><a href="about.php" class="nav-link">About</a></li>
+
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="assets/file/brochure2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Brochure</a></li>
+									<li><a href="assets/file/hackflyer2027.pdf" class="nav-link" target="_blank">RCAI2027 Hackacthon Flyer</a></li>
+
+
+									<li><a class="nav-link" href="contact.php">Contact</a></li>
+								</ul>
+							</li>
+							<!-- <li class="has-children">
+								<a href="" class="nav-link">Keynotes & Discussions</a>
+								<ul class="dropdown">
+									<li><a href="soon.php" class="nav-link">Keynotes</a></li>
+									<li><a href="panel.php" class="nav-link">Panel Discussions</a></li>
+									
+								</ul>
+							</li> -->
+							<!-- <li><a class="nav-link" href="casestudy.html">Case Study</a></li> -->
+
+							<li class="has-children">
+								<a href="" class="nav-link">Committee</a>
+								<ul class="dropdown">
+									<li><a href="team.php" class="nav-link">Organizing Committee</a></li>
+									<li><a href="scommitte.php" class="nav-link">Steering Committee</a></li>
+
+								</ul>
+							</li>
+							<li><a href="panel.php" class="nav-link">Panel & Keynote Speakers</a></li>
+							<li class="has-children">
+								<a href="" class="nav-link">Submissions</a>
+								<ul class="dropdown">
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="hackathon.php" class="nav-link">Call for Hackathon Participation</a></li>
+									<li><a href="cproject.php" class="nav-link">Call for NITC Projects for funding</a></li>
+									<li><a href="cpaper.php" class="nav-link">Call for Papers</a></li>
+
+									<li><a href="author.php" class="nav-link">Author Guidelines</a></li>
+
+									<!-- <li><a href="soon.php" class="nav-link">Call for Reviews</a></li> -->
+
+									<li><a href="soon.php" class="nav-link">Camera-Ready Submissions</a></li>
+
+
+								</ul>
+							</li>
+
+							<li><a class="nav-link" href="dates.php">Dates</a></li>
+							<li><a class="nav-link" href="hackathon.php">Hackathon</a></li>
+							<li><a class="nav-link" href="techpgm.php">Program</a></li>
+
+							<li><a class="nav-link" href="venue.php">Venue</a></li>
+							<li><a class="nav-link" href="creg.php">Registration</a></li>
+							<li><a class="nav-link" href="organizers.php">Organisers</a></li>
+							<li><a class="nav-link" href="sponsors.php">Sponsors</a></li>
+
+							<!-- <li class="has-children">
+	                            <a href="blog.html" class="nav-link">Blog</a>
+	                            <ul class="dropdown">
+	                                <li><a href="blog.html" class="nav-link">Blog No Sidebar</a></li>
+	                                <li><a href="blog_sidebar.html" class="nav-link">Blog With Sidebar</a></li>
+	                                <li><a href="blog_single.html" class="nav-link">Single Blog</a></li>
+	                            </ul>
+	                        </li>-->
+
+						</ul>
+					</nav>
+				</div>
+
+			</div>
+		</div>
+	</header>
+	<!-- END NAVBAR-->
+    <!-- START SECTION TOP -->
+    <section class="section-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-sm-12 col-xs-12 text-center">
+                    <div class="section-top-title">
+                        <h1>Registration</h1>
+                    </div>
+                </div><!--- END COL -->
+            </div><!--- END ROW -->
+        </div><!--- END CONTAINER -->
+    </section>
+    <!-- END SECTION TOP -->
+
+
+    <!-- <section class="case_content_area section-padding">
+        <div class="container">
+        </div>
+
+    </section> -->
+
+
+    <!-- ============ HERO ============ -->
+    <!-- <div class="hero">
+  <div class="wrap">
+    <small>Join us at NIT Calicut</small>
+    <h1>Registration</h1>
+    <p>COEIR Colloquium 2027 on AI &middot; <b>Grounded Intelligence</b> &mdash; Pragmatic AI for Engineering, Employability &amp; Enterprise</p>
+    <div class="crumbs"><a href="https://rcai2027.nitc.ac.in/index.php">Home</a> &nbsp;/&nbsp; Registration</div>
+    <div class="bar"></div>
+  </div>
+</div> -->
+
+    <!-- ============ DEADLINES ============ -->
+    <section>
+        <div class="wrap center">
+            <div class="eyebrow">Mark your calendar</div>
+            <h2 class="title">Important Deadlines</h2>
+            <p class="gst">All registration fees are inclusive of 18% GST</p>
+            <!-- <div class="grid g3" style="margin-top:24px">
+                <div class="card dl">
+                    <div class="lbl">Early Bird Registration</div>
+                    <div class="date">10 Dec 2026</div><span class="tag">Deadline</span>
+                </div>
+                <div class="card dl">
+                    <div class="lbl">Camera-ready Submission</div>
+                    <div class="date">10 Dec 2026</div><span class="tag">Deadline</span>
+                </div>
+                <div class="card dl">
+                    <div class="lbl">Late Registration</div>
+                    <div class="date">31 Dec 2026</div><span class="tag late">Open till</span>
+                </div>
+            </div> -->
+            <div class="grid g3" style="margin-top:24px">
+
+                <div class="card dl">
+                    <div class="lbl">Paper Submission Deadline</div>
+                    <div class="date">30 Nov 2026</div>
+                    <span class="tag">Deadline</span>
+                </div>
+
+                <div class="card dl">
+                    <div class="lbl">Early Bird Registration</div>
+                    <div class="date">15 Dec 2026</div>
+                    <span class="tag">Deadline</span>
+                </div>
+
+
+                <div class="card dl">
+                    <div class="lbl">Hackathon Registration</div>
+                    <div class="date">15 Dec 2026</div>
+                    <span class="tag">Deadline</span>
+                </div>
+                <div class="card dl">
+                    <div class="lbl">Camera-ready Submission</div>
+                    <div class="date">25 Dec 2026</div>
+                    <span class="tag">Deadline</span>
+                </div>
+
+                <div class="card dl">
+                    <div class="lbl">Late Registration</div>
+                    <div class="date">31 Dec 2026</div>
+                    <span class="tag late">Open till</span>
+                </div>
+
+                <div class="card dl">
+                    <div class="lbl">Spot Registration</div>
+                    <div class="date">09 Jan 2027</div>
+                    <span class="tag late">On-site</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FEE TABLE ============ -->
+    <section class="alt" id="fees">
+        <div class="wrap">
+            <div class="eyebrow">Fee structure</div>
+            <h2 class="title">Registration Fees</h2>
+            <p class="lead">Identify the appropriate registration category from the table below. All amounts are in Indian Rupees and inclusive of 18% GST.</p>
+            <div class="tablebox">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="text-align:left">Participant Category</th>
+                            <th>Early Bird Fee (₹)</th>
+                            <th>Late Fee (₹)</th>
+                            <th>Spot Registration (₹)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr class="early">
+                            <th>NITC Alumni (Author)</th>
+                            <td>3,000</td>
+                            <td>3,500</td>
+                            <td>4,000</td>
+                        </tr>
+                        <tr class="early">
+                            <th>NITC Alumni (Delegate)</th>
+                            <td>2,500</td>
+                            <td>3,000</td>
+                            <td>3,500</td>
+                        </tr>
+                        <tr class="early">
+                            <th>NITC Faculty (Author)</th>
+                            <td>2,500</td>
+                            <td>3,000</td>
+                            <td>3,500</td>
+                        </tr>
+                        <tr class="early">
+                            <th>NITC Faculty (Delegate)</th>
+                            <td>2,000</td>
+                            <td>2,500</td>
+                            <td>3,000</td>
+                        </tr>
+                        <tr class="early">
+                            <th>NITC Students (Author)</th>
+                            <td>1,500</td>
+                            <td>2,000</td>
+                            <td>2,500</td>
+                        </tr>
+                        <tr class="early">
+                            <th>NITC Students (Delegate)</th>
+                            <td>1,000</td>
+                            <td>1,500</td>
+                            <td>2,000</td>
+                        </tr>
+                        <tr class="early">
+                            <th>Industry (Author)</th>
+                            <td>3,500</td>
+                            <td>4,000</td>
+                            <td>4,500</td>
+                        </tr>
+                        <tr class="early">
+                            <th>Industry (Delegate)</th>
+                            <td>3,000</td>
+                            <td>3,500</td>
+                            <td>4,000</td>
+                        </tr>
+                        <tr class="early">
+                            <th>Non-NITC Faculty (Author)</th>
+                            <td>3,000</td>
+                            <td>3,500</td>
+                            <td>4,000</td>
+                        </tr>
+                        <tr class="early">
+                            <th>Non-NITC Faculty (Delegate)</th>
+                            <td>2,500</td>
+                            <td>3,000</td>
+                            <td>3,500</td>
+                        </tr>
+                        <tr class="early">
+                            <th>Non-NITC Students (Author)</th>
+                            <td>2,000</td>
+                            <td>2,500</td>
+                            <td>3,000</td>
+                        </tr>
+                        <tr class="early">
+                            <th>Non-NITC Students (Delegate)</th>
+                            <td>1,500</td>
+                            <td>2,000</td>
+                            <td>2,500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="note-sm">
+                All registration fees are inclusive of 18% GST.
+                Early Bird Registration closes on 15 December 2026.
+                Late Registration is available until 31 December 2026.
+                Spot Registration is available on 09 January 2027.
+            </p>
+            <p class="note-sm">&larr; Swipe sideways to view the full table on small screens.</p>
+
+            <h3 style="color:var(--primary);margin:34px 0 14px">
+                Hackathon Registration
+            </h3>
+
+            <div class="hack">
+
+                <div class="card">
+                    <h3>NITC Hackathon Team</h3>
+                    <div class="price">1,500</div>
+                    <p>Maximum 10 teams</p>
+                </div>
+
+                <div class="card">
+                    <h3>External Hackathon Team</h3>
+                    <div class="price">3,000</div>
+                    <p>Maximum 20 teams</p>
+                </div>
+
+            </div>
+
+            <p class="note-sm">
+                Hackathon Registration Deadline: <b>15 December 2026</b>.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============ HOW TO REGISTER ============ -->
+    <section id="how">
+        <div class="wrap">
+            <div class="eyebrow">Step by step</div>
+            <h2 class="title">Registration Instructions</h2>
+            <p class="lead">Please follow the steps below to complete your registration.</p>
+
+            <ol class="steps">
+                <li><b>Identify your category</b> from the fee table above (author / delegate, and your affiliation).</li>
+                <li><b>Pay the applicable fee</b> using the payment gateway provided on the page.</li>
+                <li><b>Pay the correct amount</b> for your registration category. Authors of accepted papers must mention their <b>RCAI 2027 Paper ID</b> in the payment remarks.</li>
+                <li><b>Save your payment receipt</b> / transaction confirmation. A screenshot or downloaded receipt may be used as proof of payment.</li>
+                <li><b>Complete the RCAI 2027 Registration Form</b> using the link below and upload the payment receipt and all other required supporting documents.</li>
+                <li><b>Verify all details</b> &mdash; name, affiliation, email address, paper ID, registration category and payment details &mdash; before submitting.</li>
+            </ol>
+
+            <div class="callout"><b>Note:</b> Registration is considered complete only after submission of the registration form along with valid payment proof.</div>
+
+            <!-- <div class="pay" style="margin-top:28px">
+                <div class="placeholder">
+                    <div class="qr">[ QR Code ]</div>
+                    <h4>Scan to Pay</h4>
+                    <p>Replace this block with the official RCAI 2027 payment QR image.<br><small><code>&lt;img src="assets/img/qr.png" alt="RCAI 2027 payment QR"&gt;</code></small></p>
+                </div>
+                <div class="card">
+                    <h3>Bank Transfer Details</h3>
+                    <dl class="bank">
+                        <dt>Account Name</dt>
+                        <dd>[ to be provided ]</dd>
+                        <dt>Account Number</dt>
+                        <dd>[ to be provided ]</dd>
+                        <dt>Bank &amp; Branch</dt>
+                        <dd>[ to be provided ]</dd>
+                        <dt>IFSC Code</dt>
+                        <dd>[ to be provided ]</dd>
+                    </dl>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- ============ DOCUMENTS + INCLUDES ============ -->
+    <section class="alt">
+        <div class="wrap">
+            <div class="grid g2">
+                <div class="card">
+                    <h3>Documents Required During Registration</h3>
+                    <p style="color:var(--muted);margin-bottom:12px">Depending on your category, you may need to upload:</p>
+                    <ul class="tick">
+                        <li>Payment receipt / transaction proof</li>
+                        <li>Student ID card or valid student-status certificate &mdash; for Student Author registration</li>
+                        <li>Paper ID and paper title &mdash; for authors of accepted papers</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>A Single Registration Includes</h3>
+                    <ul class="tick">
+                        <li>All RCAI 2027 technical sessions</li>
+                        <li>All keynote and invited talks, poster sessions and panel discussions</li>
+                        <li>Colloquium refreshments and lunch during the Colloquium days</li>
+                        <li>Colloquium dinner and cultural programme</li>
+                        <li>Colloquium kit and associated Colloquium materials</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ AUTHOR CONDITIONS ============ -->
+    <section id="authors">
+        <div class="wrap">
+            <div class="eyebrow">For authors</div>
+            <h2 class="title">Important Conditions for Authors</h2>
+            <div class="card" style="margin-top:22px">
+                <ul class="dot">
+                    <li>At least one author of every accepted paper must register for RCAI 2027.</li>
+                    <li>The registered author is expected to present the accepted paper at the Colloquium for inclusion in the Colloquium proceedings.</li>
+                    <li>Authors should ensure that the final camera-ready manuscript has been submitted in accordance with the <a href="https://rcai2027.nitc.ac.in/soon.php"><b>RCAI 2027 camera-ready instructions</b></a>.</li>
+                    <li>The author information provided during registration should be consistent with the final camera-ready manuscript and CMT submission.</li>
+                    <li>Authors registering under the Student category must provide valid proof of student status.</li>
+                    <li>For authors registering multiple papers, the fees for all papers should be paid through a <b>single payment</b>, and the details for all papers submitted through a <b>single registration form</b>.</li>
+                </ul>
+                <div class="callout red"><b>Important:</b> Each registration covers the participation of <b>one author only</b>. If multiple authors of the same paper wish to attend the Colloquium, each additional author must register separately under the &ldquo;Deligate&rdquo; registration category.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ IMPORTANT NOTES ============ -->
+    <section class="alt" id="notes">
+        <div class="wrap">
+            <div class="eyebrow">Please read carefully</div>
+            <h2 class="title">Important Notes</h2>
+            <div class="card" style="margin-top:22px">
+                <ul class="dot">
+                    <li><b>No cancellation or refund:</b> once the registration fee for RCAI 2027 has been paid, cancellation of registration and refund of the paid amount will not be possible.</li>
+                    <li>Please carefully verify the applicable registration category and the exact registration fee before proceeding with payment.</li>
+                    <li>All registration fees listed above are inclusive of 18% GST.</li>
+                    <li>Registration fees should be paid <b>only</b> through the official RCAI 2027 payment mechanism provided on this page.</li>
+                    <li>Authors must mention their <b>Paper ID</b> wherever possible while making the payment and while filling out the registration form.</li>
+                    <li>Please retain the original payment receipt until the completion of the Colloquium.</li>
+                    <li>The registration fee is associated with the participant and selected category. Incorrect or incomplete payment may delay registration confirmation.</li>
+                    <li>The Colloquium will be held during <b>January 9&ndash;10, 2027</b> at <b>NIT Calicut, Kerala, India</b>.</li>
+                    <li>For registration-related queries, contact the RCAI 2027 Organizing Committee at <a href="mailto:rcai2027@nitc.ac.in"><b>rcai2027@nitc.ac.in</b></a>.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <div class="cta">
+        <div class="wrap">
+            <div class="eyebrow" style="color:var(--accent)">Ready to join?</div>
+            <h2>Complete Your RCAI 2027 Registration</h2>
+            <p>After payment, fill in the registration form and upload your payment receipt and supporting documents.</p>
+            <!-- Replace # with the registration form URL -->
+            <a class="btn" href="soon.php" target="_blank" rel="noopener">Click here for Registration &rarr;</a>
+            <!-- <a class="btn ghost" href="mailto:rcai2027@nitc.ac.in">Contact Organizers</a> -->
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    	<!-- START FOOTER -->
+	<div class="footer" style="background-image: url(assets/img/bg/footer.png);  background-size:cover;">
+		<div class="container">
+			<div class="row footer_bg">
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="footer_logo">
+						<img src="assets/img/ai3elogo.png" alt="" />
+						<p>COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+
+						</p>
+					</div>
+					<div class="social_profile">
+						<ul>
+							<li><a href="https://www.facebook.com/profile.php?id=61595529317393" target="_blank" class="f_facebook"><i class="fa fa-facebook" title="Facebook"></i></a></li>
+							<!-- <li><a href="#" class="f_twitter"><i class="fa fa-youtube" target="_blank" title="Twitter"></i></a></li>
+							<li><a href="#" class="f_instagram"><i class="fa fa-instagram"  target="_blank" title="Instagram"></i></a></li> -->
+							<li><a href="https://www.linkedin.com/in/coeir-rcai-b96687448/" class="f_linkedin" target="_blank"><i class="fa fa-linkedin" title="LinkedIn"></i></a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="single_footer">
+						<h4>Main Links</h4>
+						<ul>
+							<li><a href="cpaper.php">Call for papers</a></li>
+							<li><a href="panel.php">Panel Discussions</a></li>
+							<li><a href="https://nitc.ac.in/" target="_blank">NITC</a></li>
+							<li><a href="https://coeai.nitc.ac.in/" target=" _blank">CoE-AI</a></li>
+							<li><a href="https://coeir.org/" target="_blank">COEIR</a></li>
+							<li><a href="https://www.worldnitcaa.com/" target="_blank">NITCAA</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-1">
+					<div class="single_footer">
+						<h4>RCAI2027</h4>
+						<ul>
+							<li><a href="author.php">Author Guidelines</a></li>
+							<li><a href="policies.php">Policies & Guidelines</a></li>
+							<li><a href="techpgm.php">Program</a></li>
+							<li><a href="venue.php">Venue</a></li>
+							<li><a href="creg.php">Registration</a></li>
+							<li><a href="admin/hackathon-admin-login.php">Admin</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<!-- <div class="col-lg-3 col-sm-6 col-xs-12">
+	                <div class="newsletter-form">
+	                    <h4>Subscribe for get updates</h4>
+	                    <form id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate">
+	                        <div class="input-group input-group-lg newsletter">
+	                            <input type="email" name="EMAIL" class="subscribe__input" placeholder="Email Address">
+	                            <button type="submit" class="subs_btn">Subscribe</button>
+	                        </div>
+
+	                        <div id="mce-responses">
+	                            <div class="response" id="mce-error-response" style="display:none"></div>
+	                            <div class="response" id="mce-success-response" style="display:none"></div>
+	                        </div>
+	                    </form>
+	                </div>
+	            </div> -->
+
+				<!--- END COL -->
+			</div><!--- END ROW -->
+			<div class="row">
+				<div class="col-lg-12 text-center">
+					<div class="footer_copyright">
+						<p>&copy; 2026 RCAI2027. All Rights Reserved by <a href="https://coeai.nitc.ac.in/" target="_blank">COEAI</a></p>
+						<!-- <p>Distributed by <a href="https://coeir.org/" target="_blank">COEIR-NITC</a></p> -->
+					</div>
+				</div>
+			</div>
+		</div><!--- END CONTAINER -->
+	</div>
+	<!-- END FOOTER -->    <!-- Latest jQuery -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <!-- Latest compiled and minified Bootstrap -->
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <!-- modernizer JS -->
+    <script src="assets/js/modernizr-2.8.3.min.js"></script>
+    <!-- owl-carousel min js  -->
+    <script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+    <!-- magnific-popup js -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- jquery mixitup js -->
+    <script src="assets/js/jquery.mixitup.js"></script>
+    <!-- jquery appear js -->
+    <script src="assets/js/jquery.appear.js"></script>
+    <!-- countTo js -->
+    <script src="assets/js/jquery.inview.min.js"></script>
+    <!-- jquery touchSwipe min JS -->
+    <script src="assets/js/jquery.touchSwipe.min.js"></script>
+    <!-- stellar js -->
+    <script src="assets/js/jquery.stellar.min.js"></script>
+    <!-- WOW - Reveal Animations When You Scroll -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- form contact js -->
+    <script src="assets/js/form-contact.js"></script>
+    <!-- scrolltopcontrol js -->
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/scrolltopcontrol.js"></script>
+    <!-- scripts js -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+
+</html>

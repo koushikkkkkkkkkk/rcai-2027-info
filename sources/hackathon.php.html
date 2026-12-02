@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <meta name="description" content="RCAI 2027 24-Hour AI Hackathon at NIT Calicut. Build grounded AI solutions for engineering, employability and enterprise.">
+    <meta name="keywords" content="RCAI 2027, AI Hackathon, NIT Calicut, 24 Hour Hackathon, Grounded Intelligence">
+
+    <title>24-Hour AI Hackathon | RCAI 2027</title>
+
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600">
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/fonts/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/slider.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/mystyle.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+    <style>
+        .rcai-hackathon {
+            --navy: #102a43;
+            --blue: #1769aa;
+            --teal: #12a89d;
+            --gold: #e2bd69;
+            --text: #334e68;
+            --muted: #627d98;
+            --border: #dce6ef;
+            --light: #f5f8fc;
+
+            font-family: "Poppins", sans-serif;
+            color: var(--text);
+            font-size: 14px;
+            line-height: 1.8;
+            background: #fff;
+        }
+
+        .rcai-hackathon * {
+            box-sizing: border-box;
+        }
+
+        .rcai-hackathon a {
+            text-decoration: none;
+        }
+
+        .hack-container {
+            width: 100%;
+            max-width: 1140px;
+            padding: 0 20px;
+            margin: auto;
+        }
+
+        /* HERO */
+
+        .hack-hero {
+            position: relative;
+            overflow: hidden;
+            padding: 85px 0 75px;
+            color: #fff;
+            background:
+                radial-gradient(ellipse at 90% 15%,
+                    rgba(18, 168, 157, .32), transparent 38%),
+                linear-gradient(125deg,
+                    #102a43 0%, #174d78 60%, #126d86 100%);
+        }
+
+        .hack-hero:after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            right: -120px;
+            bottom: -220px;
+            border: 1px solid rgba(255, 255, 255, .2);
+            border-radius: 50%;
+            box-shadow:
+                0 0 0 40px rgba(255, 255, 255, .035),
+                0 0 0 80px rgba(255, 255, 255, .025);
+        }
+
+        .hack-hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hack-eyebrow {
+            display: inline-block;
+            padding: 7px 14px;
+            border: 1px solid rgba(185, 255, 241, .35);
+            border-radius: 30px;
+            color: #b9fff1;
+            background: rgba(255, 255, 255, .07);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .hack-hero h1 {
+            margin: 23px 0 10px;
+            color: #fff;
+            font-size: clamp(36px, 5vw, 60px);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -1.5px;
+        }
+
+        .hack-hero h2 {
+            margin: 0 0 18px;
+            color: var(--gold);
+            font-size: clamp(20px, 3vw, 27px);
+            font-weight: 600;
+        }
+
+        .hack-hero p {
+            max-width: 720px;
+            color: #e0edf7;
+            font-size: 15px;
+        }
+
+        .hack-hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 27px;
+        }
+
+        .hack-btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 9px;
+            min-height: 48px;
+            padding: 12px 23px;
+            border-radius: 7px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: .2s ease;
+        }
+
+        .hack-btn-primary {
+            color: #fff;
+            background: var(--teal);
+        }
+
+        .hack-btn-primary:hover {
+            color: #fff;
+            background: #07877f;
+            transform: translateY(-2px);
+        }
+
+        .hack-btn-outline {
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, .55);
+        }
+
+        .hack-btn-outline:hover {
+            color: var(--navy);
+            background: #fff;
+        }
+
+        /* COMMON */
+
+        .hack-content {
+            padding-top: 55px;
+            padding-bottom: 65px;
+        }
+
+        .hack-section {
+            margin-top: 65px;
+            scroll-margin-top: 35px;
+        }
+
+        .hack-heading {
+            margin-bottom: 28px;
+        }
+
+        .hack-kicker {
+            color: var(--blue);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hack-heading h2 {
+            margin: 8px 0;
+            color: var(--navy);
+            font-size: clamp(24px, 3vw, 33px);
+            font-weight: 800;
+            line-height: 1.35;
+        }
+
+        .hack-heading p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        /* TIMELINE */
+
+        .hack-timeline {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .hack-date-card {
+            padding: 23px 19px;
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--teal);
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 7px 24px rgba(16, 42, 67, .05);
+        }
+
+        .hack-date-card span {
+            color: var(--blue);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hack-date-card h3 {
+            margin: 10px 0 5px;
+            color: var(--navy);
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .hack-date-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* INTRO */
+
+        .hack-intro {
+            padding: 30px;
+            border-left: 4px solid var(--teal);
+            border-radius: 8px;
+            background: var(--light);
+        }
+
+        .hack-intro h3 {
+            color: var(--navy);
+            font-size: 21px;
+            font-weight: 750;
+        }
+
+        .hack-intro p {
+            margin-bottom: 0;
+        }
+
+        /* RULES */
+
+        .hack-rule-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .hack-rule {
+            display: flex;
+            gap: 15px;
+            padding: 22px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .hack-rule-number {
+            flex: 0 0 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+            color: var(--blue);
+            background: #eaf3fc;
+            font-weight: 800;
+        }
+
+        .hack-rule h3 {
+            margin: 0 0 6px;
+            color: var(--navy);
+            font-size: 15px;
+            font-weight: 750;
+        }
+
+        .hack-rule p {
+            margin: 0;
+            font-size: 12px;
+        }
+
+        /* SCORING */
+
+        .hack-score-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .hack-score-card {
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: 11px;
+            background: #fff;
+            box-shadow: 0 7px 24px rgba(16, 42, 67, .05);
+        }
+
+        .hack-score-card h3 {
+            margin: 0 0 5px;
+            color: var(--navy);
+            font-size: 17px;
+            font-weight: 750;
+        }
+
+        .hack-score-points {
+            display: block;
+            margin-bottom: 15px;
+            color: var(--teal);
+            font-size: 30px;
+            font-weight: 800;
+        }
+
+        .hack-score-card ul {
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        .hack-score-card li {
+            padding: 5px 0;
+            font-size: 12px;
+        }
+
+        .hack-total {
+            margin-top: 18px;
+            padding: 18px;
+            border-radius: 9px;
+            color: #fff;
+            background: linear-gradient(110deg, #102a43, #1769aa);
+            text-align: center;
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        /* AI GOVERNANCE */
+
+        .hack-ai-panel {
+            padding: 30px;
+            border-radius: 12px;
+            color: #fff;
+            background: linear-gradient(120deg, #102a43, #174d78);
+        }
+
+        .hack-ai-panel h3 {
+            color: #fff;
+            font-size: 21px;
+            font-weight: 750;
+        }
+
+        .hack-ai-panel p {
+            color: #dceaf5;
+        }
+
+        .hack-ai-panel ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+        }
+
+        .hack-ai-panel li {
+            padding: 6px 0;
+            color: #e5f1f8;
+        }
+
+        /* ROUND DETAILS */
+
+        .hack-round-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .hack-round {
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--light);
+        }
+
+        .hack-round h3 {
+            color: var(--navy);
+            font-size: 17px;
+            font-weight: 750;
+        }
+
+        .hack-round strong {
+            color: var(--teal);
+        }
+
+        /* CTA */
+
+        .hack-final-cta {
+            margin-top: 70px;
+            padding: 48px 25px;
+            border-radius: 14px;
+            color: #fff;
+            background:
+                radial-gradient(ellipse at 100% 0%,
+                    rgba(18, 168, 157, .25), transparent 45%),
+                linear-gradient(120deg, #102a43, #174d78);
+            text-align: center;
+        }
+
+        .hack-final-cta .hack-kicker {
+            color: #91f0df;
+        }
+
+        .hack-final-cta h2 {
+            margin: 12px 0;
+            color: #fff;
+            font-size: clamp(25px, 3vw, 35px);
+            font-weight: 800;
+        }
+
+        .hack-final-cta p {
+            max-width: 680px;
+            margin: 0 auto 24px;
+            color: #e0edf7;
+        }
+
+        .hack-final-cta .hack-btn {
+            color: var(--navy);
+            background: #fff;
+        }
+
+        .hack-final-cta .hack-btn:hover {
+            color: var(--blue);
+            background: #eaf7ff;
+        }
+
+        .hack-note {
+            margin-top: 18px;
+            color: #c7dceb;
+            font-size: 11px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:991px) {
+            .hack-timeline {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hack-score-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width:767px) {
+            .hack-hero {
+                padding: 55px 0;
+            }
+
+            .hack-rule-grid,
+            .hack-round-grid,
+            .hack-score-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hack-section {
+                margin-top: 45px;
+            }
+
+            .hack-content {
+                padding-top: 38px;
+                padding-bottom: 40px;
+            }
+        }
+
+        @media(max-width:480px) {
+            .hack-timeline {
+                grid-template-columns: 1fr;
+            }
+
+            .hack-hero-buttons {
+                flex-direction: column;
+            }
+
+            .hack-btn {
+                width: 100%;
+            }
+
+            .hack-intro,
+            .hack-ai-panel {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-offset="80">
+
+    	<!-- START PRELOADER -->
+	<div class="preloader">
+		<div class="spinner">
+			<div class="double-bounce1"></div>
+			<div class="double-bounce2"></div>
+		</div>
+	</div>
+	<!-- END PRELOADER -->
+
+	<!-- START NAVBAR -->
+	<div class="site-mobile-menu site-navbar-target">
+		<div class="site-mobile-menu-header">
+			<div class="site-mobile-menu-close mt-3">
+				<span class="icon-close2 js-menu-toggle"></span>
+			</div>
+		</div>
+		<div class="site-mobile-menu-body"></div>
+	</div>
+
+	<header class="site-navbar js-sticky-header site-navbar-target" role="banner">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-6 d-inline-block d-xl-none ml-md-0 py-3" style="position: relative; top: 3px;">
+					<a href="#" class="site-menu-toggle js-menu-toggle float-right"><span class="icon-menu h3"></span></a>
+				</div>
+				<div class="col-1 col-xl-2">
+					<h1 class="mb-0 site-logo"><a href="index.php"><img src="assets/img/ai3elogo.png" alt=""></a></h1>
+				</div>
+				<div class="col-11 col-md-10 d-none d-xl-block">
+					<nav class="site-navigation position-relative text-right" role="navigation">
+						<ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+
+							<!-- <li><a class="nav-link" href="index.php">Home</a></li> -->
+
+							<li class="has-children">
+								<a href="index.php" class="nav-link">Home</a>
+								<ul class="dropdown">
+									<li><a href="about.php" class="nav-link">About</a></li>
+
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="assets/file/brochure2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Brochure</a></li>
+									<li><a href="assets/file/hackflyer2027.pdf" class="nav-link" target="_blank">RCAI2027 Hackacthon Flyer</a></li>
+
+
+									<li><a class="nav-link" href="contact.php">Contact</a></li>
+								</ul>
+							</li>
+							<!-- <li class="has-children">
+								<a href="" class="nav-link">Keynotes & Discussions</a>
+								<ul class="dropdown">
+									<li><a href="soon.php" class="nav-link">Keynotes</a></li>
+									<li><a href="panel.php" class="nav-link">Panel Discussions</a></li>
+									
+								</ul>
+							</li> -->
+							<!-- <li><a class="nav-link" href="casestudy.html">Case Study</a></li> -->
+
+							<li class="has-children">
+								<a href="" class="nav-link">Committee</a>
+								<ul class="dropdown">
+									<li><a href="team.php" class="nav-link">Organizing Committee</a></li>
+									<li><a href="scommitte.php" class="nav-link">Steering Committee</a></li>
+
+								</ul>
+							</li>
+							<li><a href="panel.php" class="nav-link">Panel & Keynote Speakers</a></li>
+							<li class="has-children">
+								<a href="" class="nav-link">Submissions</a>
+								<ul class="dropdown">
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="hackathon.php" class="nav-link">Call for Hackathon Participation</a></li>
+									<li><a href="cproject.php" class="nav-link">Call for NITC Projects for funding</a></li>
+									<li><a href="cpaper.php" class="nav-link">Call for Papers</a></li>
+
+									<li><a href="author.php" class="nav-link">Author Guidelines</a></li>
+
+									<!-- <li><a href="soon.php" class="nav-link">Call for Reviews</a></li> -->
+
+									<li><a href="soon.php" class="nav-link">Camera-Ready Submissions</a></li>
+
+
+								</ul>
+							</li>
+
+							<li><a class="nav-link" href="dates.php">Dates</a></li>
+							<li><a class="nav-link" href="hackathon.php">Hackathon</a></li>
+							<li><a class="nav-link" href="techpgm.php">Program</a></li>
+
+							<li><a class="nav-link" href="venue.php">Venue</a></li>
+							<li><a class="nav-link" href="creg.php">Registration</a></li>
+							<li><a class="nav-link" href="organizers.php">Organisers</a></li>
+							<li><a class="nav-link" href="sponsors.php">Sponsors</a></li>
+
+							<!-- <li class="has-children">
+	                            <a href="blog.html" class="nav-link">Blog</a>
+	                            <ul class="dropdown">
+	                                <li><a href="blog.html" class="nav-link">Blog No Sidebar</a></li>
+	                                <li><a href="blog_sidebar.html" class="nav-link">Blog With Sidebar</a></li>
+	                                <li><a href="blog_single.html" class="nav-link">Single Blog</a></li>
+	                            </ul>
+	                        </li>-->
+
+						</ul>
+					</nav>
+				</div>
+
+			</div>
+		</div>
+	</header>
+	<!-- END NAVBAR-->
+    <section class="section-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="section-top-title">
+                        <h1>24-Hour AI Hackathon</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="rcai-hackathon">
+
+        <!-- HERO -->
+        <section class="hack-hero">
+            <div class="hack-container hack-hero-content">
+
+                <span class="hack-eyebrow">
+                    RCAI 2027 · NIT CALICUT · 24-HOUR HACKATHON
+                </span>
+
+                <h1>Build. Innovate.<br>Demonstrate.</h1>
+
+                <h2>Grounded Intelligence</h2>
+
+                <p>
+                    Pragmatic AI for Engineering, Employability & Enterprise.
+                    Bring together your skills, solve real-world problems and
+                    build enterprise-ready AI solutions in an intensive
+                    24-hour hackathon at NIT Calicut.
+                </p>
+
+                <div class="hack-hero-buttons">
+                    <a href="hackathon/registrations/hackathon-signup.php" class="hack-btn hack-btn-primary">
+                        Register Your Team <span>→</span>
+                    </a>
+
+                    <a href="#hack-rules" class="hack-btn hack-btn-outline">
+                        Explore Hackathon Rules
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="hack-container hack-content">
+
+            <!-- INTRODUCTION -->
+            <section>
+                <div class="hack-intro">
+                    <span class="hack-kicker">THE CHALLENGE</span>
+
+                    <h3>Move Beyond AI Prototypes. Build Solutions That Matter.</h3>
+
+                    <p>
+                        RCAI 2027 invites student teams to develop practical,
+                        responsible and deployable AI solutions addressing
+                        real challenges in engineering and enterprise under the following two general themes. </p>
+                    <p style="color:#07877f">
+                        <strong> 1. Solving India's Energy Challenges through AI Solutions.</strong>
+                    </p>
+                    <p style="color:#07877f">
+                        <strong> 2. Enterprise and Architecture: Digital privacy aware AI Solutions.</strong>
+                    </p>
+
+                </div>
+            </section>
+            <!-- <br>
+            <section>
+                <div class="hack-intro">
+                    <span class="hack-kicker">THE THEMES/ FOCUS OF DOMAINS OF THE HACKATHON</span>
+
+                    <h3>Move Beyond AI Prototypes. Build Solutions That Matter.</h3>
+
+                    <p>
+                        <strong> 1. Solving India's Energy Challenges through AI Solutions.</strong>
+                    </p>
+                    <p>
+                        <strong> 2. Digital privacy aware AI agents.</strong>
+                    </p>
+                </div>
+            </section> -->
+
+            <!-- TIMELINE -->
+            <section class="hack-section" id="hack-dates">
+
+                <div class="hack-heading">
+                    <span class="hack-kicker">IMPORTANT DATES</span>
+                    <h2>Hackathon Timeline</h2>
+                    <p>Plan your participation around these important milestones.</p>
+                </div>
+
+                <div class="hack-timeline">
+                    <div class="hack-date-card">
+                        <span>Registration opens</span>
+                        <h3>30 Nov 2026</h3>
+                        <p>23:59 IST · Registration opens for team registration & Idea Submission</p>
+                    </div>
+
+                    <div class="hack-date-card">
+                        <span>Idea Submission closes</span>
+                        <h3>10 Dec 2026</h3>
+                        <p>23:59 IST · Final deadline for team registration</p>
+                    </div>
+
+                    <div class="hack-date-card">
+                        <span>Shortlisting & Feedback</span>
+                        <h3>17 Dec 2026</h3>
+                        <p>Shortlist announcement and reviewer feedback</p>
+                    </div>
+                    <div class="hack-date-card">
+                        <span>Registration Closes</span>
+                        <h3>25 Dec 2026</h3>
+                        <p>23:59 IST · Registration closes for final registration</p>
+                    </div>
+                    <div class="hack-date-card">
+                        <span>Hackathon</span>
+                        <h3>7–8 Jan 2027</h3>
+                        <p>Workshop and intensive 24-hour build</p>
+                    </div>
+
+                    <div class="hack-date-card">
+                        <span>Demo floor & finals</span>
+                        <h3>9-10 Jan 2027</h3>
+                        <p>Final presentations and showcase</p>
+                    </div>
+                    <div class="hack-date-card">
+                        <span>Final Result Announcement</span>
+                        <h3>10 Jan 2027</h3>
+                        <p>Prize distributions for top 3 teams and a popular prize for a team, based on attendees feedback</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- TEAM RULES -->
+            <section class="hack-section" id="hack-rules">
+
+                <div class="hack-heading">
+                    <span class="hack-kicker">PARTICIPATION GUIDELINES</span>
+                    <h2>Hackathon Rules</h2>
+                    <p>Please read all rules carefully before registering.</p>
+                </div>
+
+                <div class="hack-rule-grid">
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">01</div>
+                        <div>
+                            <h3>Team Composition</h3>
+                            <p>
+                                Each team must consist of 3 to 4 students.
+                                The first member must be designated as the
+                                Captain and serve as the single point of contact.
+                                One optional advisor may also be included.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">02</div>
+                        <div>
+                            <h3>Individual Participation</h3>
+                            <p>
+                                A participant may register with one team only.
+                                Multiple-team membership is not permitted.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">03</div>
+                        <div>
+                            <h3>Interdisciplinary Teams</h3>
+                            <p>
+                                Teams are encouraged to combine software,
+                                AI, domain engineering, data, hardware,
+                                business and design skills.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">04</div>
+                        <div>
+                            <h3>Idea Submission</h3>
+                            <p>
+                                The idea description, business value and
+                                deployment/demo plan are each limited to
+                                250 words. Reviewers will stop reading
+                                beyond the prescribed limit.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">05</div>
+                        <div>
+                            <h3>Grounded AI Solutions</h3>
+                            <p>
+                                Ideas must be grounded in real data,
+                                physics, verified enterprise systems or
+                                human-in-the-loop processes. A general
+                                chatbot wrapper is unlikely to score well.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">06</div>
+                        <div>
+                            <h3>Prior Work Disclosure</h3>
+                            <p>
+                                All pre-existing code, data, models,
+                                papers and AI coding assistants must be
+                                declared in the registration form.
+                                Undeclared prior work may lead to
+                                disqualification.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">07</div>
+                        <div>
+                            <h3>Intellectual Property</h3>
+                            <p>
+                                Intellectual property created by the team
+                                remains with the team, subject to applicable
+                                third-party licences and institutional policies.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">08</div>
+                        <div>
+                            <h3>Team Agreement</h3>
+                            <p>
+                                The Captain submits the registration on behalf
+                                of the team. All members must agree to the
+                                originality declaration and responsibility
+                                terms.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- SCORING -->
+            <!-- <section class="hack-section" id="hack-scoring">
+
+                <div class="hack-heading">
+                    <span class="hack-kicker">EVALUATION FRAMEWORK</span>
+                    <h2>Scoring Criteria</h2>
+                    <p>Every submission will be evaluated out of 100 points.</p>
+                </div>
+
+                <div class="hack-score-grid">
+
+                    <article class="hack-score-card">
+                        <h3>Practical & Business Value</h3>
+                        <span class="hack-score-points">50 Points</span>
+                        <ul>
+                            <li>Real problem with a clear user – 20</li>
+                            <li>Measurable impact – 15</li>
+                            <li>Path to adoption – 15</li>
+                        </ul>
+                    </article>
+
+                    <article class="hack-score-card">
+                        <h3>New AI IP</h3>
+                        <span class="hack-score-points">20 Points</span>
+                        <ul>
+                            <li>Novel AI approach, not a wrapper – 10</li>
+                            <li>Reusable, defensible asset – 10</li>
+                        </ul>
+                    </article>
+
+                    <article class="hack-score-card">
+                        <h3>Completeness & Demo</h3>
+                        <span class="hack-score-points">30 Points</span>
+                        <ul>
+                            <li>Works end to end – 15</li>
+                            <li>Clear story and live demo – 10</li>
+                            <li>Q&A and honest limits – 5</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+                <div class="hack-total">
+                    TOTAL EVALUATION SCORE: 100 POINTS
+                </div>
+            </section> -->
+
+            <!-- EVALUATION PROCESS -->
+
+            <section class="hack-section">
+                <div class="hack-intro">
+                    <span class="hack-kicker">REVIEW & SELECTION</span>
+                    <div class="hack-heading">
+
+                        <h2>Evaluation Process</h2>
+
+
+
+                        <h3>Idea Review & Shortlisting</h3>
+                        <p>
+                            Each idea will be evaluated by atleast three reviewers.
+                        </p>
+                        <p>
+                            Approximately <strong>30 teams</strong> will
+                            be shortlisted. Feedback will be provided
+                            to all participating teams.
+                        </p>
+                        <p>
+                            Shortlisted teams have to register and attend the 24 hour build in NITC Campus on the respective ideas proposed on 7-8 Jan 2027.
+                        </p>
+                        <p>
+                            Top <strong>10 teams</strong> will be shortlisted for the final evaluation. These teams will be given a demo floor/Stall on 9-10 Jan 2027.
+                        </p>
+                        <p>
+                            <strong>Four Prizes distribution : </strong> - 1st prize - <strong style="color:#07877f">Rs.75000</strong>, 2nd prize - <strong style="color:#07877f">Rs.50000</strong>, 3rd prize - <strong style="color:#07877f">Rs.25000</strong> and Popular prize -<strong style="color:#07877f"> Rs.25000</strong>.
+                        </p>
+
+
+
+
+                    </div>
+            </section>
+
+            <!-- AI MODELS -->
+            <section class="hack-section" id="hack-ai">
+
+                <div class="hack-ai-panel">
+                    <span class="hack-kicker" style="color:#91f0df;">
+                        TECHNOLOGY & RESPONSIBLE AI
+                    </span>
+
+                    <h3>AI Models and Governance</h3>
+
+                    <p>
+                        The hackathon encourages enterprise-ready AI/ML
+                        solutions that can be owned, deployed and
+                        governed by organisations.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Build on open-weight models that can run locally,
+                            on-premises or at the edge. Examples include
+                            Sarvam, gpt-oss, Gemma and Mistral Small.
+                        </li>
+
+                        <li>
+                            Hosted APIs may be used for prototyping.
+                            However, the final demonstration should run
+                            on an open-weight model or demonstrate a
+                            credible migration path to one.
+                        </li>
+
+                        <li>
+                            Verify the licence and usage restrictions
+                            applicable to every model and component.
+                        </li>
+
+                        <li>
+                            Demonstrate how your solution is sovereign,
+                            explainable, secure, observable and responsible.
+                        </li>
+
+                        <li>
+                            Include a fallback mechanism and human
+                            escalation when the AI model is uncertain.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- TEAM ELIGIBILITY -->
+            <section class="hack-section">
+
+                <div class="hack-heading">
+                    <span class="hack-kicker">WHO CAN PARTICIPATE?</span>
+                    <h2>Team Eligibility & Categories</h2>
+                </div>
+                <div class="hack-intro">
+                    <p>
+                        RCAI2027 invites Student teams from IITs/NITs/Other Engineering Colleges in India.
+                        Every student member must be at least
+                        18 years old and currently enrolled in an Engineering College/ Institute . Members
+                        must be available for the scheduled
+                        in-person sessions.
+                    </p>
+                </div>
+                <!-- <div class="hack-rule-grid">
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">01</div>
+                        <div>
+                            <h3>NITC Open Call</h3>
+                            <p>
+                                Student teams applying through the
+                                NIT Calicut open-call category.
+                            </p>
+                        </div>
+                    </article>
+
+                   <article class="hack-rule">
+                        <div class="hack-rule-number">02</div>
+                        <div>
+                            <h3>Invited Institute</h3>
+                            <p>
+                                Teams representing institutions
+                                invited to participate in RCAI 2027.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">03</div>
+                        <div>
+                            <h3>Research-Track Authors</h3>
+                            <p>
+                                Eligible research-track authors must
+                                provide their paper ID during registration.
+                            </p>
+                        </div>
+                    </article> 
+
+                    <article class="hack-rule">
+                        <div class="hack-rule-number">04</div>
+                        <div>
+                            <h3>Age & Attendance</h3>
+                            <p>
+                                Every student member must be at least
+                                18 years old and currently enrolled in an Engineering College/ Institute . Members
+                                must be available for the scheduled
+                                in-person sessions.
+                            </p>
+                        </div>
+                    </article>
+
+                </div> -->
+            </section>
+
+            <!-- IP & DECLARATIONS -->
+            <section class="hack-section">
+
+                <div class="hack-heading">
+                    <span class="hack-kicker">IMPORTANT CONDITIONS</span>
+                    <h2>Originality, IP & Responsibility</h2>
+                </div>
+
+                <div class="hack-intro">
+                    <h3>Originality Declaration</h3>
+                    <p>
+                        Teams must confirm that their submission is
+                        original, that all third-party components and
+                        prior work are disclosed, that applicable
+                        intellectual property rights and licences
+                        are respected, and that the information
+                        supplied is accurate.
+                    </p>
+
+                    <hr>
+
+                    <h3>Intellectual Property</h3>
+                    <p>
+                        The intellectual property created by the team
+                        remains with the team, subject to applicable
+                        institutional policies and third-party
+                        intellectual property rights.
+                    </p>
+
+                    <hr>
+
+                    <h3>Showcase Permission</h3>
+                    <p>
+                        Teams will be asked to grant the organisers
+                        a non-exclusive, royalty-free right to showcase
+                        the submission title, summary, images and demo
+                        video for RCAI 2027 and its promotion.
+                    </p>
+
+                    <hr>
+
+                    <h3>Responsibility & Indemnity</h3>
+                    <p>
+                        All members must review and accept the
+                        responsibility, indemnity, participation and
+                        other terms presented in the registration form.
+                        These clauses are subject to the final
+                        approval of the organisers and NIT Calicut.
+                    </p>
+                </div>
+            </section>
+
+            <!-- REGISTRATION CTA -->
+            <section class="hack-final-cta" id="hack-register">
+
+                <span class="hack-kicker">RCAI 2027 · 24-HOUR HACKATHON</span>
+
+                <h2>Have an Idea Worth Building?</h2>
+
+                <p>
+                    Assemble your team, identify a real-world problem
+                    and demonstrate how grounded AI can create
+                    measurable engineering and business value.
+                </p>
+
+                <a href="hackathon/registrations/hackathon-signup.php" class="hack-btn">
+                    Register Your Team Now <span>→</span>
+                </a>
+
+                <div class="hack-note">
+                    Registration closes on 10 December 2026 at 23:59 IST.
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    	<!-- START FOOTER -->
+	<div class="footer" style="background-image: url(assets/img/bg/footer.png);  background-size:cover;">
+		<div class="container">
+			<div class="row footer_bg">
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="footer_logo">
+						<img src="assets/img/ai3elogo.png" alt="" />
+						<p>COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+
+						</p>
+					</div>
+					<div class="social_profile">
+						<ul>
+							<li><a href="https://www.facebook.com/profile.php?id=61595529317393" target="_blank" class="f_facebook"><i class="fa fa-facebook" title="Facebook"></i></a></li>
+							<!-- <li><a href="#" class="f_twitter"><i class="fa fa-youtube" target="_blank" title="Twitter"></i></a></li>
+							<li><a href="#" class="f_instagram"><i class="fa fa-instagram"  target="_blank" title="Instagram"></i></a></li> -->
+							<li><a href="https://www.linkedin.com/in/coeir-rcai-b96687448/" class="f_linkedin" target="_blank"><i class="fa fa-linkedin" title="LinkedIn"></i></a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="single_footer">
+						<h4>Main Links</h4>
+						<ul>
+							<li><a href="cpaper.php">Call for papers</a></li>
+							<li><a href="panel.php">Panel Discussions</a></li>
+							<li><a href="https://nitc.ac.in/" target="_blank">NITC</a></li>
+							<li><a href="https://coeai.nitc.ac.in/" target=" _blank">CoE-AI</a></li>
+							<li><a href="https://coeir.org/" target="_blank">COEIR</a></li>
+							<li><a href="https://www.worldnitcaa.com/" target="_blank">NITCAA</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-1">
+					<div class="single_footer">
+						<h4>RCAI2027</h4>
+						<ul>
+							<li><a href="author.php">Author Guidelines</a></li>
+							<li><a href="policies.php">Policies & Guidelines</a></li>
+							<li><a href="techpgm.php">Program</a></li>
+							<li><a href="venue.php">Venue</a></li>
+							<li><a href="creg.php">Registration</a></li>
+							<li><a href="admin/hackathon-admin-login.php">Admin</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<!-- <div class="col-lg-3 col-sm-6 col-xs-12">
+	                <div class="newsletter-form">
+	                    <h4>Subscribe for get updates</h4>
+	                    <form id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate">
+	                        <div class="input-group input-group-lg newsletter">
+	                            <input type="email" name="EMAIL" class="subscribe__input" placeholder="Email Address">
+	                            <button type="submit" class="subs_btn">Subscribe</button>
+	                        </div>
+
+	                        <div id="mce-responses">
+	                            <div class="response" id="mce-error-response" style="display:none"></div>
+	                            <div class="response" id="mce-success-response" style="display:none"></div>
+	                        </div>
+	                    </form>
+	                </div>
+	            </div> -->
+
+				<!--- END COL -->
+			</div><!--- END ROW -->
+			<div class="row">
+				<div class="col-lg-12 text-center">
+					<div class="footer_copyright">
+						<p>&copy; 2026 RCAI2027. All Rights Reserved by <a href="https://coeai.nitc.ac.in/" target="_blank">COEAI</a></p>
+						<!-- <p>Distributed by <a href="https://coeir.org/" target="_blank">COEIR-NITC</a></p> -->
+					</div>
+				</div>
+			</div>
+		</div><!--- END CONTAINER -->
+	</div>
+	<!-- END FOOTER -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/js/modernizr-2.8.3.min.js"></script>
+    <script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/jquery.mixitup.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.inview.min.js"></script>
+    <script src="assets/js/jquery.touchSwipe.min.js"></script>
+    <script src="assets/js/jquery.stellar.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/form-contact.js"></script>
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/scrolltopcontrol.js"></script>
+    <script src="assets/js/scripts.js"></script>
+
+</body>
+
+</html>

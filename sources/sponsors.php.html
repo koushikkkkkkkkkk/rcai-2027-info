@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="Monoline - Design Agency HTML Template">
+    <meta name="keywords" content="agency, business, corporate, creative, html5, modern, multipurpose, One Page, parallax, startup ">
+    <!-- SITE TITLE -->
+    <title>Research Colloquium 2027 </title>
+
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Latest Bootstrap min CSS -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/fonts/themify-icons.css">
+    <!--- owl carousel Css-->
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.carousel.css">
+    <link rel="stylesheet" href="assets/owlcarousel/css/owl.theme.css">
+    <!--materialdesignicons Css-->
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <!-- animate CSS -->
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <!-- Venobox CSS -->
+    <!-- <link rel="stylesheet" href="assets/css/venobox.css"> -->
+    <!-- MAGNIFIC CSS -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/slider.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+    <style>
+        :root {
+            --rcai-navy: #102746;
+            --rcai-blue: #174a78;
+            --rcai-teal: #11a6a0;
+            --rcai-orange: #f3a642;
+            --rcai-ink: #203047;
+            --rcai-muted: #68778b;
+            --rcai-soft: #f3f7fb;
+            --rcai-line: #e3eaf1;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            margin: 0;
+            color: var(--rcai-ink);
+            background: #fff;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .sponsor-page {
+            overflow: hidden;
+        }
+
+        .sponsor-topbar {
+            background: var(--rcai-navy);
+            color: #dce8f4;
+            font-size: 12px;
+            padding: 9px 0;
+        }
+
+        .sponsor-topbar i {
+            color: var(--rcai-orange);
+            margin-right: 7px;
+        }
+
+        .sponsor-nav {
+            background: #fff;
+            border-bottom: 1px solid var(--rcai-line);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 5px 22px rgba(16, 39, 70, .05);
+        }
+
+        .sponsor-nav .navbar {
+            margin: 0;
+            border: 0;
+            background: transparent;
+            min-height: 66px;
+        }
+
+        .brand-mark {
+            color: var(--rcai-navy);
+            font-family: 'Oswald', sans-serif;
+            font-size: 22px;
+            font-weight: 600;
+            letter-spacing: .4px;
+        }
+
+        .brand-mark span {
+            color: var(--rcai-teal);
+        }
+
+        .sponsor-nav .navbar-nav>li>a {
+            color: #34465d;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .2px;
+            padding: 23px 12px;
+        }
+
+        .sponsor-nav .navbar-nav>li>a:hover {
+            color: var(--rcai-teal);
+            background: transparent;
+        }
+
+        .sponsor-nav .navbar-toggle {
+            border-color: #dce5ed;
+            margin-top: 15px;
+        }
+
+        .sponsor-nav .icon-bar {
+            background: var(--rcai-navy);
+        }
+
+        .hero-sponsor {
+            position: relative;
+            color: #fff;
+            padding: 95px 0 88px;
+            background: radial-gradient(circle at 82% 20%, rgba(17, 166, 160, .32), transparent 27%), linear-gradient(120deg, #0b1e37 0%, #123b63 60%, #126d78 100%);
+        }
+
+        .hero-sponsor:after {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            border: 1px solid rgba(255, 255, 255, .12);
+            border-radius: 50%;
+            right: -130px;
+            bottom: -270px;
+            box-shadow: 0 0 0 45px rgba(255, 255, 255, .025), 0 0 0 90px rgba(255, 255, 255, .02);
+        }
+
+        .hero-sponsor .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: #9ce5df;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 19px;
+        }
+
+        .eyebrow:before {
+            content: "";
+            display: inline-block;
+            width: 27px;
+            height: 2px;
+            background: var(--rcai-orange);
+        }
+
+        .hero-sponsor h1 {
+            color: #fff;
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.08;
+            letter-spacing: .4px;
+            margin: 0 0 18px;
+            max-width: 850px;
+        }
+
+        .hero-sponsor h1 span {
+            color: #78ddd4;
+        }
+
+        .hero-sponsor .lead {
+            color: #e0ebf4;
+            font-size: 16px;
+            max-width: 800px;
+            line-height: 1.9;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 25px;
+            margin: 25px 0 29px;
+            color: #f1f6fa;
+            font-size: 13px;
+        }
+
+        .hero-meta i {
+            color: var(--rcai-orange);
+            margin-right: 8px;
+        }
+
+        .btn-rcai {
+            display: inline-block;
+            background: var(--rcai-orange);
+            color: #142b45;
+            border-radius: 4px;
+            padding: 13px 23px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: .6px;
+            text-transform: uppercase;
+            transition: .2s;
+        }
+
+        .btn-rcai:hover {
+            color: #142b45;
+            background: #ffc56e;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light {
+            display: inline-block;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, .5);
+            border-radius: 4px;
+            padding: 12px 20px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-left: 8px;
+        }
+
+        .btn-outline-light:hover {
+            color: #fff;
+            background: rgba(255, 255, 255, .1);
+        }
+
+        .hero-note {
+            margin-top: 24px;
+            color: #c7d9e7;
+            font-size: 12px;
+        }
+
+        .hero-note strong {
+            color: #fff;
+        }
+
+        .section {
+            padding: 76px 0;
+        }
+
+        .section-soft {
+            background: var(--rcai-soft);
+        }
+
+        .section-kicker {
+            color: var(--rcai-teal);
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            color: var(--rcai-navy);
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(30px, 4vw, 42px);
+            line-height: 1.2;
+            margin: 0 0 15px;
+        }
+
+        .section-intro {
+            color: var(--rcai-muted);
+            max-width: 790px;
+            margin-bottom: 35px;
+            font-size: 14px;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+            margin-top: 38px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, .08);
+            border: 1px solid rgba(255, 255, 255, .15);
+            padding: 19px;
+            border-radius: 7px;
+            min-height: 105px;
+        }
+
+        .stat-card strong {
+            display: block;
+            color: #fff;
+            font-family: 'Oswald', sans-serif;
+            font-size: 27px;
+            line-height: 1.2;
+        }
+
+        .stat-card span {
+            display: block;
+            color: #c8d8e5;
+            font-size: 11px;
+            margin-top: 7px;
+        }
+
+        .glance-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 17px;
+        }
+
+        .info-card,
+        .work-card,
+        .fund-card {
+            background: #fff;
+            border: 1px solid var(--rcai-line);
+            border-radius: 8px;
+            padding: 23px;
+            height: 100%;
+            box-shadow: 0 8px 24px rgba(16, 39, 70, .035);
+        }
+
+        .info-card .icon,
+        .work-card .icon,
+        .fund-card .icon {
+            width: 43px;
+            height: 43px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            color: var(--rcai-teal);
+            background: #e8f8f6;
+            font-size: 17px;
+            margin-bottom: 14px;
+        }
+
+        .info-card h3,
+        .work-card h3,
+        .fund-card h3 {
+            color: var(--rcai-navy);
+            font-size: 14px;
+            font-weight: 700;
+            margin: 0 0 8px;
+        }
+
+        .info-card p,
+        .work-card p,
+        .fund-card p {
+            color: var(--rcai-muted);
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .about-panel {
+            background: var(--rcai-navy);
+            color: #fff;
+            padding: 30px;
+            border-radius: 9px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-panel:after {
+            content: "";
+            position: absolute;
+            width: 170px;
+            height: 170px;
+            border: 1px solid rgba(255, 255, 255, .14);
+            border-radius: 50%;
+            right: -65px;
+            bottom: -90px;
+        }
+
+        .about-panel h3 {
+            color: #fff;
+            font-family: 'Oswald', sans-serif;
+            font-size: 26px;
+            margin: 0 0 12px;
+        }
+
+        .about-panel p {
+            color: #d5e1eb;
+            font-size: 13px;
+        }
+
+        .about-panel .mini-label {
+            color: #8de0d8;
+            font-size: 10px;
+            letter-spacing: 1.7px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .track-record {
+            border-left: 4px solid var(--rcai-orange);
+            background: #fff8ec;
+            padding: 23px 25px;
+            border-radius: 0 7px 7px 0;
+            margin-top: 24px;
+        }
+
+        .track-record h3 {
+            margin: 0 0 8px;
+            color: var(--rcai-navy);
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .track-record p {
+            margin: 0;
+            color: #6d604d;
+            font-size: 12px;
+        }
+
+        .goal-banner {
+            background: linear-gradient(110deg, var(--rcai-navy), #176b78);
+            color: #fff;
+            padding: 27px 30px;
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .goal-banner small {
+            display: block;
+            color: #a9e5df;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .goal-banner strong {
+            font-family: 'Oswald', sans-serif;
+            font-size: 38px;
+            line-height: 1.2;
+        }
+
+        .goal-banner p {
+            color: #d5e4ec;
+            font-size: 12px;
+            margin: 5px 0 0;
+        }
+
+        .fund-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .fund-card {
+            border-top: 3px solid var(--rcai-teal);
+        }
+
+        .tier-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            align-items: stretch;
+        }
+
+        .tier-card {
+            background: #fff;
+            border: 1px solid var(--rcai-line);
+            border-radius: 9px;
+            padding: 23px 19px;
+            position: relative;
+            box-shadow: 0 9px 26px rgba(16, 39, 70, .05);
+        }
+
+        .tier-card.featured {
+            border: 2px solid var(--rcai-orange);
+            transform: translateY(-7px);
+        }
+
+        .tier-card .tier-label {
+            color: var(--rcai-teal);
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .tier-card h3 {
+            color: var(--rcai-navy);
+            font-family: 'Oswald', sans-serif;
+            font-size: 24px;
+            margin: 8px 0 0;
+        }
+
+        .tier-price {
+            color: var(--rcai-blue);
+            font-family: 'Oswald', sans-serif;
+            font-size: 29px;
+            font-weight: 600;
+            margin: 2px 0 14px;
+        }
+
+        .tier-card ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .tier-card li {
+            border-top: 1px solid #edf1f5;
+            padding: 8px 0;
+            color: #5f6e80;
+            font-size: 11px;
+            line-height: 1.55;
+        }
+
+        .tier-card li i {
+            color: var(--rcai-teal);
+            margin-right: 7px;
+        }
+
+        .tier-card .tier-cta {
+            display: block;
+            text-align: center;
+            margin-top: 17px;
+            background: #edf7f7;
+            color: #167d79;
+            border-radius: 4px;
+            padding: 9px;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .tier-card.featured .tier-cta {
+            background: var(--rcai-orange);
+            color: var(--rcai-navy);
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            border: 1px solid var(--rcai-line);
+            border-radius: 8px;
+            background: #fff;
+        }
+
+        .benefit-table {
+            width: 100%;
+            min-width: 760px;
+            border-collapse: collapse;
+            font-size: 11px;
+        }
+
+        .benefit-table th {
+            background: var(--rcai-navy);
+            color: #fff;
+            padding: 14px 12px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .benefit-table th:first-child {
+            text-align: left;
+            min-width: 245px;
+        }
+
+        .benefit-table td {
+            border-bottom: 1px solid #edf1f5;
+            padding: 11px 12px;
+            text-align: center;
+            color: #5e6d7f;
+        }
+
+        .benefit-table td:first-child {
+            text-align: left;
+            color: var(--rcai-ink);
+            font-weight: 600;
+        }
+
+        .benefit-table tr:nth-child(even) td {
+            background: #f8fafc;
+        }
+
+        .yes {
+            color: #15968d;
+            font-weight: 800;
+        }
+
+        .no {
+            color: #aab4bf;
+        }
+
+        .table-note {
+            color: var(--rcai-muted);
+            font-size: 11px;
+            margin: 13px 0 0;
+        }
+
+        .addon-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 13px;
+        }
+
+        .addon {
+            background: #fff;
+            border: 1px solid var(--rcai-line);
+            border-radius: 7px;
+            padding: 17px 19px;
+            display: grid;
+            grid-template-columns: 115px 1fr;
+            gap: 15px;
+            align-items: start;
+        }
+
+        .addon-price {
+            color: var(--rcai-teal);
+            font-family: 'Oswald', sans-serif;
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .addon h3 {
+            color: var(--rcai-navy);
+            font-size: 13px;
+            font-weight: 700;
+            margin: 0 0 5px;
+        }
+
+        .addon p {
+            color: var(--rcai-muted);
+            font-size: 11px;
+            margin: 0;
+        }
+
+        .in-kind {
+            margin-top: 20px;
+            background: #eaf6f5;
+            border-radius: 7px;
+            padding: 18px 20px;
+            color: #476a6b;
+            font-size: 12px;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+            counter-reset: steps;
+        }
+
+        .step {
+            background: #fff;
+            border: 1px solid var(--rcai-line);
+            border-radius: 7px;
+            padding: 19px 16px;
+            min-height: 145px;
+        }
+
+        .step:before {
+            counter-increment: steps;
+            content: "0" counter(steps);
+            display: block;
+            color: var(--rcai-orange);
+            font-family: 'Oswald', sans-serif;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #53657a;
+            font-size: 11px;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .commit-grid {
+            display: grid;
+            grid-template-columns: 1fr .85fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .commit-list {
+            background: #fff;
+            border: 1px solid var(--rcai-line);
+            border-radius: 8px;
+            padding: 24px;
+        }
+
+        .commit-list h3 {
+            color: var(--rcai-navy);
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0 0 15px;
+        }
+
+        .commit-list ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .commit-list li {
+            border-bottom: 1px solid #edf1f5;
+            padding: 9px 0;
+            color: #5d6c7e;
+            font-size: 12px;
+        }
+
+        .commit-list li:last-child {
+            border: 0;
+        }
+
+        .commit-list li i {
+            color: var(--rcai-teal);
+            width: 22px;
+        }
+
+        .contact-panel {
+            background: var(--rcai-navy);
+            color: #fff;
+            border-radius: 8px;
+            padding: 27px;
+        }
+
+        .contact-panel h3 {
+            color: #fff;
+            font-family: 'Oswald', sans-serif;
+            font-size: 25px;
+            margin: 0 0 9px;
+        }
+
+        .contact-panel p {
+            color: #d0deea;
+            font-size: 12px;
+        }
+
+        .contact-panel a:not(.btn-rcai) {
+            color: #8de0d8;
+        }
+
+        .contact-panel .btn-rcai {
+            margin-top: 12px;
+        }
+
+        .deadline {
+            display: inline-block;
+            background: rgba(243, 166, 66, .15);
+            color: #ffd18e;
+            padding: 7px 10px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: 700;
+            margin: 8px 0 15px;
+        }
+
+        .sponsor-footer {
+            background: #091a2e;
+            color: #aebdcb;
+            padding: 24px 0;
+            font-size: 11px;
+        }
+
+        .sponsor-footer strong {
+            color: #fff;
+        }
+
+        .sponsor-footer a {
+            color: #8de0d8;
+        }
+
+        @media (max-width: 991px) {
+            .stat-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .tier-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .steps {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .glance-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 767px) {
+            .sponsor-nav .navbar-nav>li>a {
+                padding: 10px 15px;
+            }
+
+            .hero-sponsor {
+                padding: 65px 0 60px;
+            }
+
+            .hero-sponsor .lead {
+                font-size: 14px;
+            }
+
+            .btn-outline-light {
+                margin: 10px 0 0;
+            }
+
+            .section {
+                padding: 55px 0;
+            }
+
+            .glance-grid,
+            .about-layout,
+            .work-grid,
+            .fund-grid,
+            .tier-grid,
+            .addon-grid,
+            .commit-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tier-card.featured {
+                transform: none;
+            }
+
+            .steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .goal-banner {
+                display: block;
+            }
+
+            .goal-banner strong {
+                font-size: 32px;
+            }
+
+            .addon {
+                grid-template-columns: 100px 1fr;
+            }
+        }
+
+        @media (max-width: 420px) {
+
+            .stat-grid,
+            .steps {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .stat-card {
+                padding: 14px;
+            }
+
+            .stat-card strong {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-offset="80">
+
+    	<!-- START PRELOADER -->
+	<div class="preloader">
+		<div class="spinner">
+			<div class="double-bounce1"></div>
+			<div class="double-bounce2"></div>
+		</div>
+	</div>
+	<!-- END PRELOADER -->
+
+	<!-- START NAVBAR -->
+	<div class="site-mobile-menu site-navbar-target">
+		<div class="site-mobile-menu-header">
+			<div class="site-mobile-menu-close mt-3">
+				<span class="icon-close2 js-menu-toggle"></span>
+			</div>
+		</div>
+		<div class="site-mobile-menu-body"></div>
+	</div>
+
+	<header class="site-navbar js-sticky-header site-navbar-target" role="banner">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-6 d-inline-block d-xl-none ml-md-0 py-3" style="position: relative; top: 3px;">
+					<a href="#" class="site-menu-toggle js-menu-toggle float-right"><span class="icon-menu h3"></span></a>
+				</div>
+				<div class="col-1 col-xl-2">
+					<h1 class="mb-0 site-logo"><a href="index.php"><img src="assets/img/ai3elogo.png" alt=""></a></h1>
+				</div>
+				<div class="col-11 col-md-10 d-none d-xl-block">
+					<nav class="site-navigation position-relative text-right" role="navigation">
+						<ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+
+							<!-- <li><a class="nav-link" href="index.php">Home</a></li> -->
+
+							<li class="has-children">
+								<a href="index.php" class="nav-link">Home</a>
+								<ul class="dropdown">
+									<li><a href="about.php" class="nav-link">About</a></li>
+
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="assets/file/brochure2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Brochure</a></li>
+									<li><a href="assets/file/hackflyer2027.pdf" class="nav-link" target="_blank">RCAI2027 Hackacthon Flyer</a></li>
+
+
+									<li><a class="nav-link" href="contact.php">Contact</a></li>
+								</ul>
+							</li>
+							<!-- <li class="has-children">
+								<a href="" class="nav-link">Keynotes & Discussions</a>
+								<ul class="dropdown">
+									<li><a href="soon.php" class="nav-link">Keynotes</a></li>
+									<li><a href="panel.php" class="nav-link">Panel Discussions</a></li>
+									
+								</ul>
+							</li> -->
+							<!-- <li><a class="nav-link" href="casestudy.html">Case Study</a></li> -->
+
+							<li class="has-children">
+								<a href="" class="nav-link">Committee</a>
+								<ul class="dropdown">
+									<li><a href="team.php" class="nav-link">Organizing Committee</a></li>
+									<li><a href="scommitte.php" class="nav-link">Steering Committee</a></li>
+
+								</ul>
+							</li>
+							<li><a href="panel.php" class="nav-link">Panel & Keynote Speakers</a></li>
+							<li class="has-children">
+								<a href="" class="nav-link">Submissions</a>
+								<ul class="dropdown">
+									<li><a href="assets/file/flyer2027.pdf" class="nav-link" target="_blank">Colloquium 2027 Flyer</a></li>
+									<li><a href="hackathon.php" class="nav-link">Call for Hackathon Participation</a></li>
+									<li><a href="cproject.php" class="nav-link">Call for NITC Projects for funding</a></li>
+									<li><a href="cpaper.php" class="nav-link">Call for Papers</a></li>
+
+									<li><a href="author.php" class="nav-link">Author Guidelines</a></li>
+
+									<!-- <li><a href="soon.php" class="nav-link">Call for Reviews</a></li> -->
+
+									<li><a href="soon.php" class="nav-link">Camera-Ready Submissions</a></li>
+
+
+								</ul>
+							</li>
+
+							<li><a class="nav-link" href="dates.php">Dates</a></li>
+							<li><a class="nav-link" href="hackathon.php">Hackathon</a></li>
+							<li><a class="nav-link" href="techpgm.php">Program</a></li>
+
+							<li><a class="nav-link" href="venue.php">Venue</a></li>
+							<li><a class="nav-link" href="creg.php">Registration</a></li>
+							<li><a class="nav-link" href="organizers.php">Organisers</a></li>
+							<li><a class="nav-link" href="sponsors.php">Sponsors</a></li>
+
+							<!-- <li class="has-children">
+	                            <a href="blog.html" class="nav-link">Blog</a>
+	                            <ul class="dropdown">
+	                                <li><a href="blog.html" class="nav-link">Blog No Sidebar</a></li>
+	                                <li><a href="blog_sidebar.html" class="nav-link">Blog With Sidebar</a></li>
+	                                <li><a href="blog_single.html" class="nav-link">Single Blog</a></li>
+	                            </ul>
+	                        </li>-->
+
+						</ul>
+					</nav>
+				</div>
+
+			</div>
+		</div>
+	</header>
+	<!-- END NAVBAR-->
+    <!-- START SECTION TOP -->
+    <section class="section-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-sm-12 col-xs-12 text-center">
+                    <div class="section-top-title">
+                        <h1>Sponsorship</h1>
+                    </div>
+                </div><!--- END COL -->
+            </div><!--- END ROW -->
+        </div><!--- END CONTAINER -->
+    </section>
+    <!-- END SECTION TOP -->
+
+
+    <div class="sponsor-page">
+
+
+
+
+
+
+        <main>
+            <section class="hero-sponsor">
+                <div class="container">
+                    <div class="eyebrow">Research Colloquium 2027 · NIT Calicut</div>
+                    <h1>Sponsor <span>Grounded Intelligence.</span></h1>
+                    <p class="lead">Support a two-day faculty, student and alumni colloquium at NIT Calicut — and help fund the research grants and student mentoring that continue long after the event.</p>
+                    <div class="hero-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 9–10 January 2027</span>
+                        <span><i class="fa-solid fa-location-dot"></i> NIT Calicut Campus</span>
+                        <span><i class="fa-solid fa-users"></i> About 350 participants</span>
+                    </div>
+                    <a class="btn-rcai" href="#tiers">Explore Sponsorship <i class="fa-solid fa-arrow-right"></i></a>
+                    <a class="btn-outline-light" href="mailto:info@coeir.org?subject=COEIR%20Colloquium%202027%20sponsorship">Contact COEIR</a>
+                    <p class="hero-note">Organized by <strong>COEIR (FAIR) &amp; CoE-AI (NITC)</strong></p>
+                    <div class="stat-grid">
+                        <div class="stat-card"><strong>350</strong><span>Expected on-campus participants</span></div>
+                        <div class="stat-card"><strong>24 hrs</strong><span>Student hackathon</span></div>
+                        <div class="stat-card"><strong>8–12</strong><span>Projects targeted for funding</span></div>
+                        <div class="stat-card"><strong>₹1 Cr</strong><span>COEIR fundraising goal for 2026/27</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="overview">
+                <div class="container">
+                    <div class="section-kicker">The event at a glance</div>
+                    <h2 class="section-title">Two Days. One Practical Vision for AI.</h2>
+                    <p class="section-intro">“Grounded Intelligence: Pragmatic AI for Engineering, Employability &amp; Enterprise” sets one test for every outcome: it has to touch something real — a reactor, a road, a resume or a revenue line.</p>
+                    <div class="glance-grid">
+                        <div class="info-card">
+                            <div class="icon"><i class="fa-regular fa-calendar-days"></i></div>
+                            <h3>Dates</h3>
+                            <p>January 9–10, 2027</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <h3>Venue</h3>
+                            <p>National Institute of Technology Calicut (NITC) campus, Kozhikode, Kerala</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon"><i class="fa-solid fa-people-group"></i></div>
+                            <h3>Attendance</h3>
+                            <p>About 350 on campus, including 40–50 alumni, with a focus on those who build or fund AI systems</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon"><i class="fa-solid fa-microphone-lines"></i></div>
+                            <h3>Programme</h3>
+                            <p>Keynotes, panels, parallel tracks, a 24-hour student hackathon and live pitch sessions</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon"><i class="fa-solid fa-flask"></i></div>
+                            <h3>Funding outcomes</h3>
+                            <p>8–12 projects targeted for funding by March 2027, with grants of ₹75,000 to ₹6 lakhs each</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                            <h3>Mentorship</h3>
+                            <p>Every funded project receives an alumni mentor through a standing monthly call</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-soft" id="coeir">
+                <div class="container">
+                    <div class="about-layout">
+                        <div>
+                            <div class="section-kicker">About COEIR</div>
+                            <h2 class="section-title">An Alumni-Driven Center at NIT Calicut</h2>
+                            <p class="section-intro">The Center of Excellence in Industrial Research (COEIR) operates under the Academic Excellence in Industrial Research Foundation, an NITC alumni-managed nonprofit. The Director of NITC approved the formation of COEIR in 2023. It currently functions under FAIR, a Section 8 company registered as the Academic Excellence in Industrial Research Foundation.</p>
+                            <div class="track-record">
+                                <h3>Research Colloquium 2024 · 28–30 July 2024</h3>
+                                <p>In collaboration with C-CECE and with financial support from the 1994–1998 alumni batch, the three-day programme brought alumni, faculty, students and industry experts together for talks, workshops and poster sessions on geothermal energy, zero energy buildings, electric vehicles, hydrogen, grid modernization and more.</p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="section-kicker">Four areas of work</div>
+                            <h2 class="section-title">Connecting Research to Impact</h2>
+                            <div class="work-grid">
+                                <div class="work-card">
+                                    <div class="icon"><i class="fa-solid fa-industry"></i></div>
+                                    <h3>Industry outreach</h3>
+                                    <p>Connecting NITC to industry for research funds, consultancy projects and commercialization of institute-generated IP.</p>
+                                </div>
+                                <div class="work-card">
+                                    <div class="icon"><i class="fa-solid fa-lightbulb"></i></div>
+                                    <h3>Faculty research support</h3>
+                                    <p>Seed money for futuristic projects and support for Make in India initiatives.</p>
+                                </div>
+                                <div class="work-card">
+                                    <div class="icon"><i class="fa-solid fa-user-graduate"></i></div>
+                                    <h3>Student mentorship</h3>
+                                    <p>Alumni mentoring, industrial project exposure, competition support and seed funding for student startups.</p>
+                                </div>
+                                <div class="work-card">
+                                    <div class="icon"><i class="fa-solid fa-people-arrows-left-right"></i></div>
+                                    <h3>Student–faculty–alumni conference</h3>
+                                    <p>A bi-annual meetup with a student startup competition, faculty project showcases and networking sessions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="funding">
+                <div class="container">
+                    <div class="section-kicker">Use of funds</div>
+                    <h2 class="section-title">Where Your Money Goes</h2>
+                    <p class="section-intro">COEIR’s goal for 2026/27 is to raise INR 1 Crore to fund activities through 2027. Colloquium sponsorships contribute to this effort. Funds are held by the nonprofit foundation and directed towards three priorities.</p>
+                    <div class="goal-banner">
+                        <div><small>Fundraising goal · 2026/27</small><strong>INR 1 Crore</strong>
+                            <p>Building a stronger research, innovation and industry ecosystem at NIT Calicut.</p>
+                        </div>
+                        <div class="hidden-xs"><i class="fa-solid fa-seedling" style="font-size:54px;color:#8de0d8;"></i></div>
+                    </div>
+                    <div class="fund-grid">
+                        <div class="fund-card">
+                            <div class="icon"><i class="fa-solid fa-microscope"></i></div>
+                            <h3>Faculty research with a path to industry</h3>
+                            <p>Support faculty projects emphasizing technology transfer, and train faculty in application-based research and commercialization.</p>
+                        </div>
+                        <div class="fund-card">
+                            <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+                            <h3>Student startups and skills</h3>
+                            <p>Mentor and support students as they build startups and address India’s technological challenges, including travel to competitions.</p>
+                        </div>
+                        <div class="fund-card">
+                            <div class="icon"><i class="fa-solid fa-network-wired"></i></div>
+                            <h3>A lasting industry pipeline</h3>
+                            <p>Create a sustainable mechanism to bring more industry-funded projects to NIT Calicut.</p>
+                        </div>
+                    </div>
+                    <p class="table-note" style="margin-top:20px;">For the colloquium, 8–12 projects are targeted for funding by March 2027, with grants ranging from ₹75,000 to ₹6 lakhs each. Anyone donating to COEIR receives an annual update on its activities and the use of funds.</p>
+                </div>
+            </section>
+
+            <section class="section section-soft" id="tiers">
+                <div class="container">
+                    <div class="section-kicker">Sponsorship tiers</div>
+                    <h2 class="section-title">Four Tiers. A Lasting Contribution.</h2>
+                    <p class="section-intro">Choose the level of visibility that suits your organization. Every tier includes recognition in the printed technical programme, on the colloquium website with a link to your company’s site, and through on-site signage.</p>
+
+                    <div class="tier-grid">
+                        <div class="tier-card featured">
+                            <div class="tier-label">Premier partner</div>
+                            <h3>Platinum</h3>
+                            <div class="tier-price">₹4 Lakhs</div>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Premium programme placement with profile</li>
+                                <li><i class="fa-solid fa-check"></i> Dedicated on-site signage</li>
+                                <li><i class="fa-solid fa-check"></i> Logo on session slides between talks</li>
+                                <li><i class="fa-solid fa-check"></i> Opening and closing acknowledgment</li>
+                                <li><i class="fa-solid fa-check"></i> 5 complimentary delegate passes</li>
+                                <li><i class="fa-solid fa-check"></i> Branded lanyards</li>
+                                <li><i class="fa-solid fa-check"></i> Full-page flyer and two logo items</li>
+                                <li><i class="fa-solid fa-check"></i> Tabletop display and dedicated LinkedIn post</li>
+                            </ul>
+                            <a class="tier-cta" href="mailto:info@coeir.org?subject=Platinum%20Sponsorship%20-%20RCAI%202027">Enquire about Platinum</a>
+                        </div>
+                        <div class="tier-card">
+                            <div class="tier-label">Gold partner</div>
+                            <h3>Gold</h3>
+                            <div class="tier-price">₹2.5 Lakhs</div>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Programme logo and profile</li>
+                                <li><i class="fa-solid fa-check"></i> Dedicated on-site signage</li>
+                                <li><i class="fa-solid fa-check"></i> Logo on session slides</li>
+                                <li><i class="fa-solid fa-check"></i> Opening and closing acknowledgment</li>
+                                <li><i class="fa-solid fa-check"></i> 3 complimentary delegate passes</li>
+                                <li><i class="fa-solid fa-check"></i> Full-page flyer and one logo item</li>
+                                <li><i class="fa-solid fa-check"></i> Tabletop display and dedicated LinkedIn post</li>
+                            </ul>
+                            <a class="tier-cta" href="mailto:info@coeir.org?subject=Gold%20Sponsorship%20-%20RCAI%202027">Enquire about Gold</a>
+                        </div>
+                        <div class="tier-card">
+                            <div class="tier-label">Silver partner</div>
+                            <h3>Silver</h3>
+                            <div class="tier-price">₹1.5 Lakhs</div>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Programme logo</li>
+                                <li><i class="fa-solid fa-check"></i> Shared on-site signage</li>
+                                <li><i class="fa-solid fa-check"></i> 2 complimentary delegate passes</li>
+                                <li><i class="fa-solid fa-check"></i> One company logo item</li>
+                                <li><i class="fa-solid fa-check"></i> Group thank-you post on LinkedIn</li>
+                            </ul>
+                            <a class="tier-cta" href="mailto:info@coeir.org?subject=Silver%20Sponsorship%20-%20RCAI%202027">Enquire about Silver</a>
+                        </div>
+                        <div class="tier-card">
+                            <div class="tier-label">Supporting partner</div>
+                            <h3>Bronze</h3>
+                            <div class="tier-price">₹75,000</div>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Programme name listing</li>
+                                <li><i class="fa-solid fa-check"></i> Shared on-site signage</li>
+                                <li><i class="fa-solid fa-check"></i> 1 complimentary delegate pass</li>
+                                <li><i class="fa-solid fa-check"></i> Group thank-you post on LinkedIn</li>
+                            </ul>
+                            <a class="tier-cta" href="mailto:info@coeir.org?subject=Bronze%20Sponsorship%20-%20RCAI%202027">Enquire about Bronze</a>
+                        </div>
+                    </div>
+
+                    <h3 style="color:var(--rcai-navy);font-size:17px;font-weight:700;margin:42px 0 15px;">Sponsorship benefits at a glance</h3>
+                    <div class="table-wrap">
+                        <table class="benefit-table">
+                            <thead>
+                                <tr>
+                                    <th>Benefit</th>
+                                    <th>Platinum<br>₹4 Lakhs</th>
+                                    <th>Gold<br>₹2.5 Lakhs</th>
+                                    <th>Silver<br>₹1.5 Lakhs</th>
+                                    <th>Bronze<br>₹75,000</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Printed technical programme</td>
+                                    <td>Premium placement + profile</td>
+                                    <td>Logo + profile</td>
+                                    <td>Logo</td>
+                                    <td>Name listing</td>
+                                </tr>
+                                <tr>
+                                    <td>Logo and link on colloquium website</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                </tr>
+                                <tr>
+                                    <td>On-site signage</td>
+                                    <td>Dedicated</td>
+                                    <td>Dedicated</td>
+                                    <td>Shared</td>
+                                    <td>Shared</td>
+                                </tr>
+                                <tr>
+                                    <td>Logo on session slides between talks</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                    <td class="no">–</td>
+                                    <td class="no">–</td>
+                                </tr>
+                                <tr>
+                                    <td>Verbal acknowledgment at opening and closing</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                    <td class="no">–</td>
+                                    <td class="no">–</td>
+                                </tr>
+                                <tr>
+                                    <td>Complimentary delegate passes</td>
+                                    <td>5</td>
+                                    <td>3</td>
+                                    <td>2</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <td>Branded lanyards</td>
+                                    <td class="yes">✓</td>
+                                    <td class="no">–</td>
+                                    <td class="no">–</td>
+                                    <td class="no">–</td>
+                                </tr>
+                                <tr>
+                                    <td>Full-page flyer for attendees</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                    <td class="no">–</td>
+                                    <td class="no">–</td>
+                                </tr>
+                                <tr>
+                                    <td>Company logo items for attendees</td>
+                                    <td>Two</td>
+                                    <td>One</td>
+                                    <td>One</td>
+                                    <td class="no">–</td>
+                                </tr>
+                                <tr>
+                                    <td>Tabletop display space</td>
+                                    <td class="yes">✓</td>
+                                    <td class="yes">✓</td>
+                                    <td class="no">–</td>
+                                    <td class="no">–</td>
+                                </tr>
+                                <tr>
+                                    <td>Thank-you post on COEIR LinkedIn</td>
+                                    <td>Dedicated</td>
+                                    <td>Dedicated</td>
+                                    <td>Group</td>
+                                    <td>Group</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="table-note">Recognition runs through on-site signage, the printed technical programme, session slides, the colloquium website and COEIR’s LinkedIn page. Flyers and logo items are to be supplied by the sponsor for attendee distribution.</p>
+                </div>
+            </section>
+
+            <section class="section" id="addons">
+                <div class="container">
+                    <div class="section-kicker">Add-on sponsorship options</div>
+                    <h2 class="section-title">Add to a Tier, or Choose One on Its Own</h2>
+                    <p class="section-intro">Each add-on also includes recognition in the printed technical programme and on the colloquium website.</p>
+                    <div class="addon-grid">
+                        <div class="addon">
+                            <div class="addon-price">₹3,00,000</div>
+                            <div>
+                                <h3>Alumni dinner host</h3>
+                                <p>Branded signage and displays at the dinner, host recognition and a verbal acknowledgment.</p>
+                            </div>
+                        </div>
+                        <div class="addon">
+                            <div class="addon-price">₹2,50,000</div>
+                            <div>
+                                <h3>Hackathon sponsor</h3>
+                                <p>Your name on the 24-hour student hackathon, logo on hackathon materials and an opportunity to set a challenge problem.</p>
+                            </div>
+                        </div>
+                        <div class="addon">
+                            <div class="addon-price">₹2,00,000</div>
+                            <div>
+                                <h3>Tea and coffee breaks</h3>
+                                <p>Branded signage and items at the breaks on both days.</p>
+                            </div>
+                        </div>
+                        <div class="addon">
+                            <div class="addon-price">₹1,50,000</div>
+                            <div>
+                                <h3>Lunch sponsor · per day</h3>
+                                <p>Signage in the dining area and a verbal acknowledgment at lunch.</p>
+                            </div>
+                        </div>
+                        <div class="addon">
+                            <div class="addon-price">₹1,00,000</div>
+                            <div>
+                                <h3>Pitch session sponsor</h3>
+                                <p>Your logo on live pitch-session slides and recognition when the pitches open.</p>
+                            </div>
+                        </div>
+                        <div class="addon">
+                            <div class="addon-price">₹60,000</div>
+                            <div>
+                                <h3>Tabletop display</h3>
+                                <p>A display table at the venue to showcase products or hiring opportunities.</p>
+                            </div>
+                        </div>
+                        <div class="addon">
+                            <div class="addon-price">₹40,000</div>
+                            <div>
+                                <h3>Digital and highlights</h3>
+                                <p>Logo banner on the colloquium website and credit in the post-event highlights video.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="in-kind"><strong><i class="fa-solid fa-gift"></i> Prefer to contribute in kind?</strong> Alumni and companies can also support the colloquium with compute credits, relevant services or opportunities for the NITC placement cell.</div>
+                </div>
+            </section>
+
+            <section class="section section-soft" id="commit">
+                <div class="container">
+                    <div class="section-kicker">How to commit</div>
+                    <h2 class="section-title">Commit by 10 December 2026</h2>
+                    <p class="section-intro">Email the completed commitment details to <a href="mailto:info@coeir.org">info@coeir.org</a> on or before 10 December 2026.</p>
+                    <div class="steps">
+                        <div class="step">
+                            <p>Choose a sponsorship tier, add-on options, or both.</p>
+                        </div>
+                        <div class="step">
+                            <p>Email the completed form to info@coeir.org by 10 December 2026.</p>
+                        </div>
+                        <div class="step">
+                            <p>COEIR confirms your sponsorship and shares payment details.</p>
+                        </div>
+                        <div class="step">
+                            <p>Send your logo and any flyer or items for distribution ahead of the event.</p>
+                        </div>
+                        <div class="step">
+                            <p>Your recognition appears on site, in the technical programme and on the colloquium website.</p>
+                        </div>
+                    </div>
+
+                    <div class="commit-grid" style="margin-top:30px;">
+                        <div class="commit-list">
+                            <h3><i class="fa-regular fa-rectangle-list" style="color:var(--rcai-teal);margin-right:8px;"></i>Include in your email</h3>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Company name</li>
+                                <li><i class="fa-solid fa-check"></i> Contact person and designation</li>
+                                <li><i class="fa-solid fa-check"></i> Email address and phone number</li>
+                                <li><i class="fa-solid fa-check"></i> Sponsorship tier and add-on options</li>
+                                <li><i class="fa-solid fa-check"></i> Total contribution amount (₹)</li>
+                                <li><i class="fa-solid fa-check"></i> Items you plan to provide — flyer, logo items, lanyards</li>
+                                <li><i class="fa-solid fa-check"></i> Website link for sponsor recognition</li>
+                            </ul>
+                        </div>
+                        <div class="contact-panel">
+                            <h3>Partner with COEIR</h3>
+                            <p>Help turn research into practical solutions, strengthen student innovation and build a lasting industry–institute pipeline.</p>
+                            <div class="deadline"><i class="fa-regular fa-clock"></i> Sponsorship commitment deadline: 10 December 2026</div>
+                            <p><strong>Questions and sponsorship enquiries</strong><br><a href="mailto:info@coeir.org">info@coeir.org</a></p>
+                            <p>Fundraising leads: Pradeepkumar Ashok and Bobby Rajagopal.</p>
+                            <a class="btn-rcai" href="mailto:info@coeir.org?subject=COEIR%20Colloquium%202027%20sponsorship&body=Company%20name%3A%0D%0AContact%20person%20and%20title%3A%0D%0AEmail%20and%20phone%3A%0D%0ASponsorship%20tier%20and%20add-ons%3A%0D%0AContribution%20amount%3A%0D%0AItems%20to%20provide%3A%0D%0AWebsite%20link%3A">Email info@coeir.org <i class="fa-solid fa-arrow-right"></i></a>
+                            <p style="margin-top:18px;margin-bottom:0;">Follow <a href="https://www.linkedin.com/company/coeir/" target="_blank" rel="noopener noreferrer">COEIR on LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script>
+        // Close the mobile menu after selecting a section link.
+        $(function() {
+            $('#sponsor-menu a[href^="#"]').on('click', function() {
+                $('#sponsor-menu').collapse('hide');
+            });
+        });
+    </script>
+
+
+    	<!-- START FOOTER -->
+	<div class="footer" style="background-image: url(assets/img/bg/footer.png);  background-size:cover;">
+		<div class="container">
+			<div class="row footer_bg">
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="footer_logo">
+						<img src="assets/img/ai3elogo.png" alt="" />
+						<p>COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+
+						</p>
+					</div>
+					<div class="social_profile">
+						<ul>
+							<li><a href="https://www.facebook.com/profile.php?id=61595529317393" target="_blank" class="f_facebook"><i class="fa fa-facebook" title="Facebook"></i></a></li>
+							<!-- <li><a href="#" class="f_twitter"><i class="fa fa-youtube" target="_blank" title="Twitter"></i></a></li>
+							<li><a href="#" class="f_instagram"><i class="fa fa-instagram"  target="_blank" title="Instagram"></i></a></li> -->
+							<li><a href="https://www.linkedin.com/in/coeir-rcai-b96687448/" class="f_linkedin" target="_blank"><i class="fa fa-linkedin" title="LinkedIn"></i></a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-12">
+					<div class="single_footer">
+						<h4>Main Links</h4>
+						<ul>
+							<li><a href="cpaper.php">Call for papers</a></li>
+							<li><a href="panel.php">Panel Discussions</a></li>
+							<li><a href="https://nitc.ac.in/" target="_blank">NITC</a></li>
+							<li><a href="https://coeai.nitc.ac.in/" target=" _blank">CoE-AI</a></li>
+							<li><a href="https://coeir.org/" target="_blank">COEIR</a></li>
+							<li><a href="https://www.worldnitcaa.com/" target="_blank">NITCAA</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<div class="col-lg-4 col-sm-6 col-xs-1">
+					<div class="single_footer">
+						<h4>RCAI2027</h4>
+						<ul>
+							<li><a href="author.php">Author Guidelines</a></li>
+							<li><a href="policies.php">Policies & Guidelines</a></li>
+							<li><a href="techpgm.php">Program</a></li>
+							<li><a href="venue.php">Venue</a></li>
+							<li><a href="creg.php">Registration</a></li>
+							<li><a href="admin/hackathon-admin-login.php">Admin</a></li>
+						</ul>
+					</div>
+				</div><!--- END COL -->
+				<!-- <div class="col-lg-3 col-sm-6 col-xs-12">
+	                <div class="newsletter-form">
+	                    <h4>Subscribe for get updates</h4>
+	                    <form id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate">
+	                        <div class="input-group input-group-lg newsletter">
+	                            <input type="email" name="EMAIL" class="subscribe__input" placeholder="Email Address">
+	                            <button type="submit" class="subs_btn">Subscribe</button>
+	                        </div>
+
+	                        <div id="mce-responses">
+	                            <div class="response" id="mce-error-response" style="display:none"></div>
+	                            <div class="response" id="mce-success-response" style="display:none"></div>
+	                        </div>
+	                    </form>
+	                </div>
+	            </div> -->
+
+				<!--- END COL -->
+			</div><!--- END ROW -->
+			<div class="row">
+				<div class="col-lg-12 text-center">
+					<div class="footer_copyright">
+						<p>&copy; 2026 RCAI2027. All Rights Reserved by <a href="https://coeai.nitc.ac.in/" target="_blank">COEAI</a></p>
+						<!-- <p>Distributed by <a href="https://coeir.org/" target="_blank">COEIR-NITC</a></p> -->
+					</div>
+				</div>
+			</div>
+		</div><!--- END CONTAINER -->
+	</div>
+	<!-- END FOOTER -->    <!-- Latest jQuery -->
+    <script src="assets/js/jquery-1.12.4.min.js"></script>
+    <!-- Latest compiled and minified Bootstrap -->
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <!-- modernizer JS -->
+    <script src="assets/js/modernizr-2.8.3.min.js"></script>
+    <!-- owl-carousel min js  -->
+    <script src="assets/owlcarousel/js/owl.carousel.min.js"></script>
+    <!-- magnific-popup js -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- jquery mixitup js -->
+    <script src="assets/js/jquery.mixitup.js"></script>
+    <!-- jquery appear js -->
+    <script src="assets/js/jquery.appear.js"></script>
+    <!-- countTo js -->
+    <script src="assets/js/jquery.inview.min.js"></script>
+    <!-- jquery touchSwipe min JS -->
+    <script src="assets/js/jquery.touchSwipe.min.js"></script>
+    <!-- stellar js -->
+    <script src="assets/js/jquery.stellar.min.js"></script>
+    <!-- WOW - Reveal Animations When You Scroll -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- form contact js -->
+    <script src="assets/js/form-contact.js"></script>
+    <!-- scrolltopcontrol js -->
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/jquery.sticky.js"></script>
+    <script src="assets/js/scrolltopcontrol.js"></script>
+    <!-- scripts js -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+
+</html>

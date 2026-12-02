@@ -1,0 +1,192 @@
+24-Hour AI Hackathon | RCAI 2027
+24-Hour AI Hackathon
+RCAI 2027 · NIT CALICUT · 24-HOUR HACKATHON
+Build. Innovate.
+Demonstrate.
+Grounded Intelligence
+Pragmatic AI for Engineering, Employability & Enterprise.
+                    Bring together your skills, solve real-world problems and
+                    build enterprise-ready AI solutions in an intensive
+                    24-hour hackathon at NIT Calicut.
+Register Your Team
+→
+Explore Hackathon Rules
+THE CHALLENGE
+Move Beyond AI Prototypes. Build Solutions That Matter.
+RCAI 2027 invites student teams to develop practical,
+                        responsible and deployable AI solutions addressing
+                        real challenges in engineering and enterprise under the following two general themes.
+1. Solving India's Energy Challenges through AI Solutions.
+2. Enterprise and Architecture: Digital privacy aware AI Solutions.
+IMPORTANT DATES
+Hackathon Timeline
+Plan your participation around these important milestones.
+Registration opens
+30 Nov 2026
+23:59 IST · Registration opens for team registration & Idea Submission
+Idea Submission closes
+10 Dec 2026
+23:59 IST · Final deadline for team registration
+Shortlisting & Feedback
+17 Dec 2026
+Shortlist announcement and reviewer feedback
+Registration Closes
+25 Dec 2026
+23:59 IST · Registration closes for final registration
+Hackathon
+7–8 Jan 2027
+Workshop and intensive 24-hour build
+Demo floor & finals
+9-10 Jan 2027
+Final presentations and showcase
+Final Result Announcement
+10 Jan 2027
+Prize distributions for top 3 teams and a popular prize for a team, based on attendees feedback
+PARTICIPATION GUIDELINES
+Hackathon Rules
+Please read all rules carefully before registering.
+01
+Team Composition
+Each team must consist of 3 to 4 students.
+                                The first member must be designated as the
+                                Captain and serve as the single point of contact.
+                                One optional advisor may also be included.
+02
+Individual Participation
+A participant may register with one team only.
+                                Multiple-team membership is not permitted.
+03
+Interdisciplinary Teams
+Teams are encouraged to combine software,
+                                AI, domain engineering, data, hardware,
+                                business and design skills.
+04
+Idea Submission
+The idea description, business value and
+                                deployment/demo plan are each limited to
+                                250 words. Reviewers will stop reading
+                                beyond the prescribed limit.
+05
+Grounded AI Solutions
+Ideas must be grounded in real data,
+                                physics, verified enterprise systems or
+                                human-in-the-loop processes. A general
+                                chatbot wrapper is unlikely to score well.
+06
+Prior Work Disclosure
+All pre-existing code, data, models,
+                                papers and AI coding assistants must be
+                                declared in the registration form.
+                                Undeclared prior work may lead to
+                                disqualification.
+07
+Intellectual Property
+Intellectual property created by the team
+                                remains with the team, subject to applicable
+                                third-party licences and institutional policies.
+08
+Team Agreement
+The Captain submits the registration on behalf
+                                of the team. All members must agree to the
+                                originality declaration and responsibility
+                                terms.
+REVIEW & SELECTION
+Evaluation Process
+Idea Review & Shortlisting
+Each idea will be evaluated by atleast three reviewers.
+Approximately
+30 teams
+will
+                            be shortlisted. Feedback will be provided
+                            to all participating teams.
+Shortlisted teams have to register and attend the 24 hour build in NITC Campus on the respective ideas proposed on 7-8 Jan 2027.
+Top
+10 teams
+will be shortlisted for the final evaluation. These teams will be given a demo floor/Stall on 9-10 Jan 2027.
+Four Prizes distribution :
+- 1st prize -
+Rs.75000
+, 2nd prize -
+Rs.50000
+, 3rd prize -
+Rs.25000
+and Popular prize -
+Rs.25000
+.
+TECHNOLOGY & RESPONSIBLE AI
+AI Models and Governance
+The hackathon encourages enterprise-ready AI/ML
+                        solutions that can be owned, deployed and
+                        governed by organisations.
+Build on open-weight models that can run locally,
+                            on-premises or at the edge. Examples include
+                            Sarvam, gpt-oss, Gemma and Mistral Small.
+Hosted APIs may be used for prototyping.
+                            However, the final demonstration should run
+                            on an open-weight model or demonstrate a
+                            credible migration path to one.
+Verify the licence and usage restrictions
+                            applicable to every model and component.
+Demonstrate how your solution is sovereign,
+                            explainable, secure, observable and responsible.
+Include a fallback mechanism and human
+                            escalation when the AI model is uncertain.
+WHO CAN PARTICIPATE?
+Team Eligibility & Categories
+RCAI2027 invites Student teams from IITs/NITs/Other Engineering Colleges in India.
+                        Every student member must be at least
+                        18 years old and currently enrolled in an Engineering College/ Institute . Members
+                        must be available for the scheduled
+                        in-person sessions.
+IMPORTANT CONDITIONS
+Originality, IP & Responsibility
+Originality Declaration
+Teams must confirm that their submission is
+                        original, that all third-party components and
+                        prior work are disclosed, that applicable
+                        intellectual property rights and licences
+                        are respected, and that the information
+                        supplied is accurate.
+Intellectual Property
+The intellectual property created by the team
+                        remains with the team, subject to applicable
+                        institutional policies and third-party
+                        intellectual property rights.
+Showcase Permission
+Teams will be asked to grant the organisers
+                        a non-exclusive, royalty-free right to showcase
+                        the submission title, summary, images and demo
+                        video for RCAI 2027 and its promotion.
+Responsibility & Indemnity
+All members must review and accept the
+                        responsibility, indemnity, participation and
+                        other terms presented in the registration form.
+                        These clauses are subject to the final
+                        approval of the organisers and NIT Calicut.
+RCAI 2027 · 24-HOUR HACKATHON
+Have an Idea Worth Building?
+Assemble your team, identify a real-world problem
+                    and demonstrate how grounded AI can create
+                    measurable engineering and business value.
+Register Your Team Now
+→
+Registration closes on 10 December 2026 at 23:59 IST.
+COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+Main Links
+Call for papers
+Panel Discussions
+NITC
+CoE-AI
+COEIR
+NITCAA
+RCAI2027
+Author Guidelines
+Policies & Guidelines
+Program
+Venue
+Registration
+Admin
+© 2026 RCAI2027. All Rights Reserved by
+COEAI

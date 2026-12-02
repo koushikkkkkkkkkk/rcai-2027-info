@@ -1,0 +1,980 @@
+[
+  {
+    "title": "rcai2027.nitc.ac.in/index.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/index.php",
+    "local_path": "sources/index.php.txt",
+    "local_html": "sources/index.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/about.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/about.php",
+    "local_path": "sources/about.php.txt",
+    "local_html": "sources/about.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/contact.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/contact.php",
+    "local_path": "sources/contact.php.txt",
+    "local_html": "sources/contact.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/team.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/team.php",
+    "local_path": "sources/team.php.txt",
+    "local_html": "sources/team.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/scommitte.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/scommitte.php",
+    "local_path": "sources/scommitte.php.txt",
+    "local_html": "sources/scommitte.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/panel.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/panel.php",
+    "local_path": "sources/panel.php.txt",
+    "local_html": "sources/panel.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/cproject.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/cproject.php",
+    "local_path": "sources/cproject.php.txt",
+    "local_html": "sources/cproject.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/cpaper.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/cpaper.php",
+    "local_path": "sources/cpaper.php.txt",
+    "local_html": "sources/cpaper.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/author.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/author.php",
+    "local_path": "sources/author.php.txt",
+    "local_html": "sources/author.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/soon.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/soon.php",
+    "local_path": "sources/soon.php.txt",
+    "local_html": "sources/soon.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/dates.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/dates.php",
+    "local_path": "sources/dates.php.txt",
+    "local_html": "sources/dates.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/techpgm.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/techpgm.php",
+    "local_path": "sources/techpgm.php.txt",
+    "local_html": "sources/techpgm.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/venue.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/venue.php",
+    "local_path": "sources/venue.php.txt",
+    "local_html": "sources/venue.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/creg.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/creg.php",
+    "local_path": "sources/creg.php.txt",
+    "local_html": "sources/creg.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/organizers.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/organizers.php",
+    "local_path": "sources/organizers.php.txt",
+    "local_html": "sources/organizers.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/sponsors.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/sponsors.php",
+    "local_path": "sources/sponsors.php.txt",
+    "local_html": "sources/sponsors.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/policies.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/policies.php",
+    "local_path": "sources/policies.php.txt",
+    "local_html": "sources/policies.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/hackathon.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon.php",
+    "local_path": "sources/hackathon.php.txt",
+    "local_html": "sources/hackathon.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php",
+    "local_path": "sources/hackathon_registrations_hackathon-signup.php.txt",
+    "local_html": "sources/hackathon_registrations_hackathon-signup.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rcai2027.nitc.ac.in/hackathon/registrations/hackathon-login.php",
+    "category": "Official RCAI 2027 Site",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-login.php",
+    "local_path": "sources/hackathon_registrations_hackathon-login.php.txt",
+    "local_html": "sources/hackathon_registrations_hackathon-login.php.html",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/about.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/about.php",
+    "local_path": "sources/coeai.nitc.ac.in_about.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/ailab.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/ailab.php",
+    "local_path": "sources/coeai.nitc.ac.in_ailab.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/consortium.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/consortium.php",
+    "local_path": "sources/coeai.nitc.ac.in_consortium.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/contact.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/contact.php",
+    "local_path": "sources/coeai.nitc.ac.in_contact.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/crc.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/crc.php",
+    "local_path": "sources/coeai.nitc.ac.in_crc.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/faculty.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/faculty.php",
+    "local_path": "sources/coeai.nitc.ac.in_faculty.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/intern.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/intern.php",
+    "local_path": "sources/coeai.nitc.ac.in_intern.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/manage.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/manage.php",
+    "local_path": "sources/coeai.nitc.ac.in_manage.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/news.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/news.php",
+    "local_path": "sources/coeai.nitc.ac.in_news.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/people.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/people.php",
+    "local_path": "sources/coeai.nitc.ac.in_people.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/phdstudent.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/phdstudent.php",
+    "local_path": "sources/coeai.nitc.ac.in_phdstudent.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/pop.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/pop.php",
+    "local_path": "sources/coeai.nitc.ac.in_pop.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/program.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/program.php",
+    "local_path": "sources/coeai.nitc.ac.in_program.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/research.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/research.php",
+    "local_path": "sources/coeai.nitc.ac.in_research.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeai.nitc.ac.in/upevents.php",
+    "category": "CoE-AI (NIT Calicut)",
+    "live_url": "https://coeai.nitc.ac.in/upevents.php",
+    "local_path": "sources/coeai.nitc.ac.in_upevents.php.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/about",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/about/",
+    "local_path": "sources/coeir.org_about.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/activities",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/activities/",
+    "local_path": "sources/coeir.org_activities.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/contact",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/contact/",
+    "local_path": "sources/coeir.org_contact.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/donate",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/donate/",
+    "local_path": "sources/coeir.org_donate.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/faq",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/faq/",
+    "local_path": "sources/coeir.org_faq.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/rc2024",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/rc2024/",
+    "local_path": "sources/coeir.org_rc2024.txt",
+    "local_html": "",
+    "status": "404",
+    "notes": "Legacy URL returned 404; use /research-colloquium-2024/"
+  },
+  {
+    "title": "coeir.org/rc2027",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/rc2027/",
+    "local_path": "sources/coeir.org_rc2027.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/research-colloquium-2024",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/research-colloquium-2024/",
+    "local_path": "sources/coeir.org_research-colloquium-2024.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "coeir.org/research-projects-2024",
+    "category": "COEIR (FAIR)",
+    "live_url": "https://coeir.org/research-projects-2024/",
+    "local_path": "sources/coeir.org_research-projects-2024.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "dpdpflow.com",
+    "category": "Sponsors & Privacy Tools",
+    "live_url": "https://dpdpflow.com/",
+    "local_path": "sources/dpdpflow.com_.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "kattangalsec.in",
+    "category": "NITCAA & Student Clubs",
+    "live_url": "https://kattangalsec.in/",
+    "local_path": "sources/kattangalsec.in_.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "regulationflow.com",
+    "category": "Sponsors & Privacy Tools",
+    "live_url": "https://regulationflow.com/",
+    "local_path": "sources/regulationflow.com_.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "rignitc.com",
+    "category": "NITCAA & Student Clubs",
+    "live_url": "https://rignitc.com/",
+    "local_path": "sources/rignitc.com_.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "teamunwired.in/about",
+    "category": "NITCAA & Student Clubs",
+    "live_url": "https://teamunwired.in/about",
+    "local_path": "sources/teamunwired.in_about.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "www.aerounwired.org",
+    "category": "NITCAA & Student Clubs",
+    "live_url": "https://www.aerounwired.org/",
+    "local_path": "sources/www.aerounwired.org_.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "www.linkedin.com/in/abbad-maliyekkal316",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/abbad-maliyekkal316/",
+    "local_path": "sources/www.linkedin.com_in_abbad-maliyekkal316.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/abhilash-edacherian-092a595",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/abhilash-edacherian-092a595/",
+    "local_path": "sources/www.linkedin.com_in_abhilash-edacherian-092a595.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/anjana-karumathil-phd",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/anjana-karumathil-phd/",
+    "local_path": "sources/www.linkedin.com_in_anjana-karumathil-phd.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/anureddy",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/anureddy/",
+    "local_path": "sources/www.linkedin.com_in_anureddy.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/bhaswargoswami",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/bhaswargoswami/",
+    "local_path": "sources/www.linkedin.com_in_bhaswargoswami.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/bobbyrajagopal",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/bobbyrajagopal/",
+    "local_path": "sources/www.linkedin.com_in_bobbyrajagopal.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/coeir-rcai-b96687448",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/coeir-rcai-b96687448/",
+    "local_path": "sources/www.linkedin.com_in_coeir-rcai-b96687448.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/dipanjandutta",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/dipanjandutta/",
+    "local_path": "sources/www.linkedin.com_in_dipanjandutta.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/dr-madhu-kumar-s-d",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/dr-madhu-kumar-s-d/",
+    "local_path": "sources/www.linkedin.com_in_dr-madhu-kumar-s-d.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/dr-nabeel-p-m",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/dr-nabeel-p-m/",
+    "local_path": "sources/www.linkedin.com_in_dr-nabeel-p-m.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/harisankarr",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/harisankarr/",
+    "local_path": "sources/www.linkedin.com_in_harisankarr.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/nikkitha-shanker",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/nikkitha-shanker/",
+    "local_path": "sources/www.linkedin.com_in_nikkitha-shanker.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/pradeepashok",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/pradeepashok/",
+    "local_path": "sources/www.linkedin.com_in_pradeepashok.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/shabanakm",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/shabanakm/",
+    "local_path": "sources/www.linkedin.com_in_shabanakm.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/shantanu-chandra-bb52741",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/shantanu-chandra-bb52741/",
+    "local_path": "sources/www.linkedin.com_in_shantanu-chandra-bb52741.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/srijith-p-k-51b57a20",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/srijith-p-k-51b57a20/",
+    "local_path": "sources/www.linkedin.com_in_srijith-p-k-51b57a20.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/sukumaranmathoor",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/sukumaranmathoor/",
+    "local_path": "sources/www.linkedin.com_in_sukumaranmathoor.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/vinods",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/vinods/",
+    "local_path": "sources/www.linkedin.com_in_vinods.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.linkedin.com/in/warrierdeepak",
+    "category": "LinkedIn Profiles (Blocked HTTP 999)",
+    "live_url": "https://www.linkedin.com/in/warrierdeepak/",
+    "local_path": "sources/www.linkedin.com_in_warrierdeepak.txt",
+    "local_html": "",
+    "status": "999",
+    "notes": "Automated direct access blocked by LinkedIn (HTTP 999)"
+  },
+  {
+    "title": "www.worldnitcaa.com",
+    "category": "NITCAA & Student Clubs",
+    "live_url": "https://www.worldnitcaa.com/",
+    "local_path": "sources/www.worldnitcaa.com_.txt",
+    "local_html": "",
+    "status": "200",
+    "notes": "Retrieved public page snapshot (2 Dec 2026 IST)"
+  },
+  {
+    "title": "RCAI 2027 Dedicated Hackathon Flyer (PDF)",
+    "category": "Official PDFs & Flyers",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/file/hackflyer2027.pdf",
+    "local_path": "sources/hackflyer2027.pdf",
+    "local_extracted": "sources/extracted/hackflyer2027.pdf.txt",
+    "status": "200",
+    "notes": "Dedicated 24h hackathon flyer + OCR text"
+  },
+  {
+    "title": "RCAI 2027 General Colloquium Flyer (PDF)",
+    "category": "Official PDFs & Flyers",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/file/flyer2027.pdf",
+    "local_path": "sources/flyer2027.pdf",
+    "local_extracted": "sources/extracted/flyer2027.pdf.txt",
+    "status": "200",
+    "notes": "General flyer (shows older ₹1.5L / 10 Jan wording) + OCR text"
+  },
+  {
+    "title": "RCAI 2027 Full Colloquium Brochure (PDF, 14 pp.)",
+    "category": "Official PDFs & Flyers",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/file/brochure2027.pdf",
+    "local_path": "sources/brochure2027.pdf",
+    "local_extracted": "sources/extracted/brochure2027.pdf.txt",
+    "status": "200",
+    "notes": "14-page official brochure + extracted text"
+  },
+  {
+    "title": "Project Proposal Flyers 1–4 (PNG + OCR)",
+    "category": "Official PDFs & Flyers",
+    "live_url": "https://rcai2027.nitc.ac.in/cproject.php",
+    "local_path": "sources/1.png",
+    "local_extracted": "sources/extracted/cproject-flyers-1-to-4.txt",
+    "status": "200",
+    "notes": "NITC faculty/student ₹1Cr project call images (1.png..4.png)"
+  },
+  {
+    "title": "Project Proposal Submission Template (DOCX)",
+    "category": "Official Templates",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/templates/Template-for-project-proposal-submission.docx",
+    "local_path": "sources/Template-for-project-proposal-submission.docx",
+    "local_extracted": "sources/Template-for-project-proposal-submission.docx.txt",
+    "status": "200",
+    "notes": "NITC-only project proposal call template"
+  },
+  {
+    "title": "Conference Paper Word Template (DOCX)",
+    "category": "Official Templates",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/templates/conference-template.docx",
+    "local_path": "sources/conference-template.docx",
+    "local_extracted": "sources/conference-template.docx.txt",
+    "status": "200",
+    "notes": "Paper track Word template"
+  },
+  {
+    "title": "Conference Paper LaTeX Template (ZIP)",
+    "category": "Official Templates",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/templates/conference-latex-template.zip",
+    "local_path": "sources/conference-latex-template.zip",
+    "local_extracted": "",
+    "status": "200",
+    "notes": "IEEEtran LaTeX template archive"
+  },
+  {
+    "title": "Conference Bibliography Package (ZIP)",
+    "category": "Official Templates",
+    "live_url": "https://rcai2027.nitc.ac.in/assets/templates/latexb.zip",
+    "local_path": "sources/latexb.zip",
+    "local_extracted": "",
+    "status": "200",
+    "notes": "IEEEtran bibliography ZIP"
+  },
+  {
+    "title": "Registration & Portal HTML Form Audit",
+    "category": "Extracted Audits",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php",
+    "local_path": "sources/extracted/registration-forms-audit.md",
+    "local_extracted": "",
+    "status": "200",
+    "notes": "Parsed <form> fields, maxlength=30 team_name, NITC vs Other JS rules"
+  },
+  {
+    "title": "Original Deep-Research Dossier (Markdown)",
+    "category": "Research Dossier",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon.php",
+    "local_path": "RCAI-2027-Deep-Research.md",
+    "local_extracted": "",
+    "status": "local",
+    "notes": "Complete 27-section baseline research dossier (2 Dec 2026)"
+  },
+  {
+    "title": "Original Deep-Research Dossier (HTML)",
+    "category": "Research Dossier",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon.php",
+    "local_path": "RCAI-2027-Deep-Research.html",
+    "local_extracted": "",
+    "status": "local",
+    "notes": "Standalone HTML rendering of baseline dossier"
+  },
+  {
+    "title": "Original Deep-Research Dossier (PDF)",
+    "category": "Research Dossier",
+    "live_url": "https://rcai2027.nitc.ac.in/hackathon.php",
+    "local_path": "RCAI-2027-Deep-Research.pdf",
+    "local_extracted": "",
+    "status": "local",
+    "notes": "Printable PDF version of baseline dossier"
+  },
+  {
+    "title": "Microsoft CMT Submission Portal (Paper/Project Tracks)",
+    "category": "Official Portals & Maps",
+    "live_url": "https://cmt3.research.microsoft.com/RCAI2027",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Peer-review portal for papers/projects (separate from hackathon portal)"
+  },
+  {
+    "title": "NIT Calicut Official Event Map",
+    "category": "Official Portals & Maps",
+    "live_url": "https://maps.app.goo.gl/cUtbP9fAWkPEQrnSA",
+    "local_path": "sources/venue.php.html",
+    "status": "verified",
+    "notes": "Linked from venue.php"
+  },
+  {
+    "title": "RCAI 2027 Event Facebook Page",
+    "category": "Official Portals & Maps",
+    "live_url": "https://www.facebook.com/profile.php?id=61595529317393",
+    "local_path": "",
+    "status": "recorded",
+    "notes": "Linked on event navigation/footer"
+  },
+  {
+    "title": "NITC Recap: Research Colloquium 2024",
+    "category": "COEIR & Past Edition",
+    "live_url": "https://nitc.ac.in/news-and-events/research-colloquium-2024-on-clean-energy",
+    "local_path": "",
+    "status": "verified",
+    "notes": "2024 Clean Energy colloquium & ₹15L C-CECE announcement"
+  },
+  {
+    "title": "Dr. Vinod Pathari — NITC Faculty Profile",
+    "category": "People & Chairs",
+    "live_url": "https://nitc.ac.in/department/computer-science-amp-engineering/faculty-and-staff/faculty/f6ebabe0-ef35-4efd-964a-59325844b7c5",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Published NITC Hackathon Chair; Information Security Management"
+  },
+  {
+    "title": "Dr. Hiran V Nath — Personal Academic Site",
+    "category": "People & Chairs",
+    "live_url": "https://sites.google.com/site/hiranvnath/",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Published NITC Hackathon Chair; Cyber security & US patents"
+  },
+  {
+    "title": "Dr. Hiran V Nath — NITC BioCV",
+    "category": "People & Chairs",
+    "live_url": "https://people.cse.nitc.ac.in/hiranvnath/biocv",
+    "local_path": "",
+    "status": "verified",
+    "notes": "NITC CSE faculty biography"
+  },
+  {
+    "title": "Dr. Srijith P K — IIT Hyderabad Profile",
+    "category": "People & Chairs",
+    "live_url": "https://iith.ac.in/cse/srijith/",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Speaker; PhD IISc, BTech NITC"
+  },
+  {
+    "title": "Dr. Shabana K M — Academic Profile",
+    "category": "People & Chairs",
+    "live_url": "https://shabanakm.github.io/",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Speaker; PhD IIT Palakkad, MTech NITC"
+  },
+  {
+    "title": "Dr. Anjana Karumathil — IIMB Alumni / Forbes Bio",
+    "category": "People & Chairs",
+    "live_url": "https://www.iimb.ac.in/programmes/doctoral-programme/alumni",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Speaker; PhD IIMB, BTech NITC"
+  },
+  {
+    "title": "Nikkitha Shanker — SuperBryn / Kalaari Profile",
+    "category": "People & Chairs",
+    "live_url": "https://kalaari.com/insights-from-the-fronlines/why-we-invested-in-superbryn-2",
+    "local_path": "",
+    "status": "verified",
+    "notes": "Speaker; NITC alumna, voice-AI observability"
+  },
+  {
+    "title": "Sarvam AI Official Hugging Face Hub",
+    "category": "Open-Weight Models",
+    "live_url": "https://huggingface.co/sarvamai",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "Includes sarvamai/sarvam-m (24B Apache 2.0) & legacy research checkpoints"
+  },
+  {
+    "title": "Sarvam-M Model Card (24B, Apache 2.0)",
+    "category": "Open-Weight Models",
+    "live_url": "https://huggingface.co/sarvamai/sarvam-m",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "Built on Mistral Small; English + 10 Indic languages"
+  },
+  {
+    "title": "OpenAI gpt-oss-20b Model Card (Apache 2.0)",
+    "category": "Open-Weight Models",
+    "live_url": "https://huggingface.co/openai/gpt-oss-20b",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "21B total / 3.6B active MoE; MXFP4 ~16 GB memory class"
+  },
+  {
+    "title": "OpenAI gpt-oss-120b Model Card (Apache 2.0)",
+    "category": "Open-Weight Models",
+    "live_url": "https://huggingface.co/openai/gpt-oss-120b",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "117B total / 5.1B active MoE; ~80 GB GPU class"
+  },
+  {
+    "title": "Ollama gpt-oss Library",
+    "category": "Open-Weight Models",
+    "live_url": "https://ollama.com/library/gpt-oss",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "Local serving via ollama run gpt-oss:20b"
+  },
+  {
+    "title": "Google Gemma Official Documentation",
+    "category": "Open-Weight Models",
+    "live_url": "https://ai.google.dev/gemma/docs/core",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "Gemma 3 open-weight docs & Gemma Terms of Use"
+  },
+  {
+    "title": "Google Gemma 3 Release Collection (HF)",
+    "category": "Open-Weight Models",
+    "live_url": "https://huggingface.co/collections/google/gemma-3-release-67c6c6f89c4f76621268bb6d",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "1B / 4B / 12B / 27B checkpoints"
+  },
+  {
+    "title": "Mistral Small 3.1 24B Instruct Card (Apache 2.0)",
+    "category": "Open-Weight Models",
+    "live_url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+    "local_path": "docs/03-models-and-architecture.md",
+    "status": "verified",
+    "notes": "24B multimodal/function-calling open-weight checkpoint"
+  },
+  {
+    "title": "I-BLEND Dataset Paper (Nature Scientific Data)",
+    "category": "Datasets & Tools",
+    "live_url": "https://www.nature.com/articles/sdata201915",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "52-month 1-min Indian campus energy dataset (IIIT-Delhi)"
+  },
+  {
+    "title": "I-BLEND Dataset Figshare Collection",
+    "category": "Datasets & Tools",
+    "live_url": "https://doi.org/10.6084/m9.figshare.c.3893581",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Direct DOI for I-BLEND files"
+  },
+  {
+    "title": "NASA POWER Portal & API",
+    "category": "Datasets & Tools",
+    "live_url": "https://power.larc.nasa.gov/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Solar irradiance & meteorology API"
+  },
+  {
+    "title": "Open Power System Data (OPSD)",
+    "category": "Datasets & Tools",
+    "live_url": "https://open-power-system-data.org/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Open electricity time-series & plant data"
+  },
+  {
+    "title": "GRID-INDIA Ancillary / Dispatch Portal",
+    "category": "Datasets & Tools",
+    "live_url": "https://drancillary.grid-india.in/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Official Indian grid dispatch / ancillary portal"
+  },
+  {
+    "title": "National Power Portal (NPP India)",
+    "category": "Datasets & Tools",
+    "live_url": "https://npp.gov.in/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Centralized Indian power-sector data portal"
+  },
+  {
+    "title": "Central Electricity Authority (CEA India)",
+    "category": "Datasets & Tools",
+    "live_url": "https://cea.nic.in/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Official Indian electricity generation & planning authority"
+  },
+  {
+    "title": "Microsoft Presidio Documentation",
+    "category": "Datasets & Tools",
+    "live_url": "https://presidio.dataprivacystack.org/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "PII detection & anonymization docs"
+  },
+  {
+    "title": "Microsoft Presidio GitHub Repository",
+    "category": "Datasets & Tools",
+    "live_url": "https://github.com/microsoft/presidio",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Open-source analyzer & anonymizer code"
+  },
+  {
+    "title": "MeitY Data Protection Framework (DPDP Act 2023)",
+    "category": "Datasets & Tools",
+    "live_url": "https://www.meity.gov.in/data-protection-framework",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Official Ministry of Electronics & IT DPDP portal"
+  },
+  {
+    "title": "Official Gazette of India",
+    "category": "Datasets & Tools",
+    "live_url": "https://egazette.gov.in/",
+    "local_path": "docs/04-datasets-and-compliance.md",
+    "status": "verified",
+    "notes": "Official publication portal for DPDP Act 2023"
+  }
+]

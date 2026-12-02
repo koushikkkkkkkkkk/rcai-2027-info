@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Team Login | RCAI 2027 Hackathon</title>
+
+    <link rel="stylesheet" href="../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/mystyle.css">
+    <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f7fb;
+        }
+
+        .login-wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 15px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 520px;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 15px 45px rgba(15, 35, 65, .10);
+            overflow: hidden;
+        }
+
+        .login-header {
+            padding: 35px 40px;
+            background: linear-gradient(135deg, #102b46, #176b78);
+            color: #fff;
+        }
+
+        .login-header .event-label {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: .85;
+        }
+
+        .login-header h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 32px;
+            margin: 12px 0;
+            color: #fff;
+        }
+
+        .login-header p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, .85);
+        }
+
+        .login-body {
+            padding: 35px 40px 40px;
+        }
+
+        .hk-field {
+            margin-bottom: 22px;
+        }
+
+        .hk-field label {
+            display: block;
+            margin-bottom: 8px;
+            color: #26374a;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .hk-field .form-control {
+            height: 48px;
+            border-radius: 9px;
+            border: 1px solid #dce3ec;
+            box-shadow: none;
+            font-size: 14px;
+        }
+
+        .hk-field .form-control:focus {
+            border-color: #197887;
+            box-shadow: 0 0 0 3px rgba(25, 120, 135, .10);
+        }
+
+        .hk-login-btn {
+            width: 100%;
+            border: none;
+            border-radius: 9px;
+            padding: 15px;
+            background: #167887;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            transition: .2s ease;
+        }
+
+        .hk-login-btn:hover {
+            background: #105e6b;
+            color: #fff;
+        }
+
+        .hk-register-link {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .hk-register-link a {
+            color: #167887;
+            font-weight: 600;
+        }
+
+        .hk-footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        @media(max-width:576px) {
+            .login-header {
+                padding: 28px 25px;
+            }
+
+            .login-body {
+                padding: 28px 25px;
+            }
+
+            .login-header h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+
+            <div class="login-header">
+                <div class="event-label">RCAI 2027 · NIT Calicut</div>
+                <h1>Team Login</h1>
+                <p>
+                    Sign in using the captain's registered email address
+                    to manage your hackathon team and application.
+                </p>
+            </div>
+
+            <div class="login-body">
+
+                <form method="POST" action="hackathon-login-process.php">
+
+                    <input type="hidden" name="csrf_token"
+                        value="ebe551f5bd96c62248b9e20c7999ea007a5e650f1468f227a9db857ab454acb4">
+
+                    <div class="hk-field">
+                        <label for="captain_email">Registered Email</label>
+                        <input type="email" class="form-control"
+                            id="captain_email" name="captain_email"
+                            maxlength="190" required
+                            autocomplete="email"
+                            placeholder="Enter registered email">
+                    </div>
+
+                    <div class="hk-field">
+                        <label for="password">Password</label>
+                        <input type="password" class="form-control"
+                            id="password" name="password"
+                            required autocomplete="current-password"
+                            placeholder="Enter your password">
+                    </div>
+
+                    <button type="submit" class="hk-login-btn">
+                        Login to Team Account
+                    </button>
+
+                    <div class="hk-register-link">
+                        New team?
+                        <a href="hackathon-signup.php">Register here</a>
+                    </div>
+
+                </form>
+
+                <div class="hk-footer">
+                    RCAI 2027 · Research Colloquium · NIT Calicut
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

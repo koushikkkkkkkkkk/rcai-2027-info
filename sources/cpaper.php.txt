@@ -1,0 +1,180 @@
+Research Colloquium 2027
+Call for Papers
+RCAI 2027 · CALL FOR PAPERS
+Call for Papers
+Submit your original research, showcase AI/ML innovations,
+                    and contribute to advancing intelligent engineering applications
+                    at RCAI 2027.
+Submit Your Paper
+↗
+Paper submission deadline
+15 November 2026
+Share Your Research. Shape the Future.
+RCAI 2027 invites high-quality original contributions under
+                    two dedicated submission tracks, bringing together academic
+                    researchers and industry professionals to advance AI/ML
+                    research, innovation, and real-world applications.
+SUBMISSION CATEGORIES
+Two Dedicated Submission Tracks
+Choose the track that best matches your contribution.
+01
+ACADEMIA & RESEARCH
+Research Track – Academia (Review, original research, case studies, insights)
+Exclusively for authors from academic and research
+                            institutions.
+This track is exclusively for authors from academic and research institutions working in Artificial Intelligence, Machine Learning, and related areas. Submissions may include new methodologies, models, algorithms, experimental studies, emerging applications, and research with potential for future translation, productization, or societal impact.
+02
+INDUSTRIAL INNOVATION
+Industry Track (white papers, business summary, roadmaps, use cases)
+Exclusively for authors from industry.
+This track is exclusively for authors from industry to present industrial research, development, innovation, deployment experiences, and real-world AI/ML solutions. Contributions demonstrating the translation of AI/ML from research concepts and prototypes into practical engineering systems, products, services, manufacturing solutions, and enterprise applications are particularly encouraged.
+RESEARCH AREAS
+ACADEMIA & RESEARCH
+RCAI 2027 welcomes original contributions in the following
+                        technical tracks and related research areas.
+A
+AI for Engineering Analysis
+Data-driven modelling, system identification, and digital twins
+Predictive and prescriptive maintenance
+Surrogate modelling, design-space exploration, and multi-objective optimization
+Physics-informed and scientific machine learning
+Geospatial AI, remote sensing, and spatial analytics
+IoT-enabled sensing, edge AI, and sensor fusion
+Structural health monitoring and fault diagnosis
+Uncertainty quantification, sensitivity analysis, and robust engineering design
+AI for energy systems, smart grids, and renewable energy
+Computer vision for infrastructure inspection and quality control
+B
+Generative AI for Research and Academics
+AI-assisted literature search, mapping, and evidence synthesis
+Generative AI for teaching, learning, and personalized feedback
+AI-assisted programming, data analysis, and research workflows
+Ethical and fair use of AI in assessment and academic practice
+Research integrity, authorship, attribution, and disclosure of AI use
+AI literacy and competency development for STEM/STEAM education
+Generative AI for scientific writing and research communication
+Evaluating AI-generated educational materials and feedback
+Human–AI collaboration in research and teaching
+Privacy, bias, accessibility, and academic policy for AI tools
+C
+Building Reliable AI Applications
+Retrieval-augmented generation (RAG) and knowledge-grounded AI
+Domain-specific knowledge bases, knowledge graphs, and semantic search
+Evaluation, benchmarking, and quality assurance for AI applications
+Hallucination detection, fact verification, and calibrated responses
+Human-in-the-loop, human-centered, and trustworthy AI systems
+Efficient AI hardware, accelerators, and deployment optimization
+Natural language processing, deep learning, and multimodal AI
+Large-scale data and language-model analysis
+Ultrasound image and signal analysis
+AI for drug delivery, formulation design, and therapeutic optimization
+Medical electronics, biomedical signal processing, and intelligent devices
+Explainable, safe, secure, and privacy-preserving AI
+Model monitoring, robustness, and reliability in real-world deployment
+Edge AI and embedded intelligent systems
+RESEARCH AREAS
+INDUSTRIAL INNOVATION
+RCAI 2027 welcomes contributions in the following areas, including but not limited to:
+A
+From Research to Startup
+Customer discovery, problem validation, and market research
+Translating research outcomes into products and services
+Proof of concept, prototyping, and minimum viable product (MVP) development
+Technology readiness levels and product-market fit
+Intellectual property strategy, patenting, and technology transfer
+Startup incubation, accelerators, grants, and venture funding
+Business models and go-to-market strategies for AI-enabled products
+Responsible AI entrepreneurship, governance, and risk management
+AI-driven business innovation and sustainable enterprise
+Commercialization pathways for university research and deep tech
+B
+AI Employability Studio
+Building an AI-enabled engineering portfolio and project showcase
+GitHub workflows, version control, and technical documentation
+AI-supported résumé, cover-letter, and interview preparation
+AI-assisted engineering problem-solving and coding
+Technical communication, collaboration, and workplace readiness
+Freelancing, consulting, and independent professional practice
+AI agent design, orchestration, and workflow automation
+Human oversight, reliability, and safety in AI-assisted engineering
+Industry-aligned AI skills and competency development
+Career pathways in AI, data science, and intelligent systems
+C
+AI for Development and Applications
+AI for governance, public services, and evidence-based policymaking
+AI for sustainable cities, smart infrastructure, and urban planning
+AI for agriculture, precision farming, and food-system resilience
+AI for healthcare, medical devices, and digital health
+Industrial AI, predictive maintenance, and intelligent manufacturing
+AI for renewable energy, energy optimization, and circular economy
+AI for climate modelling, adaptation, and disaster risk management
+AI platforms, digital ecosystems, and interoperable services
+Responsible, inclusive, and privacy-preserving AI for development
+Deployment, evaluation, and impact assessment of AI applications in real-world settings
+AUTHOR GUIDELINES
+Paper Submission
+01
+Original Full-Length Papers
+Submit original full-length papers of
+4–6 pages
+using the prescribed
+                                conference format available on the colloquium
+                                website.
+02
+Peer Review
+All submitted manuscripts will undergo a
+                                peer-review process.
+03
+Publication
+Accepted papers will be published in the
+                                RCAI 2027 Colloquium Proceedings. Selected
+                                contributions may also be recommended to
+                                suitable journals in related domains.
+04
+Potential Research Support
+Research demonstrating strong potential and
+                                relevance may additionally be considered for
+                                possible research-support opportunities.
+MARK YOUR CALENDAR
+Important Dates
+Keep track of the key RCAI 2027 milestones.
+Paper Submission
+Submissions are now open
+NOW OPEN
+Last Date for Paper Submission
+Final deadline for submitting manuscripts
+15 Nov 2026
+Notification of Acceptance/Rejection
+Communication of review decisions
+30 Nov 2026
+Camera-Ready Paper Submission
+Deadline for final paper submission
+10 Dec 2026
+RCAI 2027
+Research Colloquium
+9–10 Jan 2027
+YOUR RESEARCH MATTERS
+Ready to Submit Your Paper?
+Submit your original contribution through the Microsoft
+                    CMT submission portal and be part of RCAI 2027.
+Microsoft CMT Submission Portal ↗
+Visit Conference Website →
+COEIR Colloquium 2027 · NIT Calicut,
+
+							"Grounded Intelligence Pragmatic AI for Engineering, Employability & Enterprise" Organized by COEIR (FAIR) & CoE-AI (NITC) and supported by NITCAA.
+Main Links
+Call for papers
+Panel Discussions
+NITC
+CoE-AI
+COEIR
+NITCAA
+RCAI2027
+Author Guidelines
+Policies & Guidelines
+Program
+Venue
+Registration
+Admin
+© 2026 RCAI2027. All Rights Reserved by
+COEAI

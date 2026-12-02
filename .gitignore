@@ -1,0 +1,10 @@
+# Redundant 36.5 MB zip duplicating sources/ (all raw files are committed in sources/)
+RCAI-2027-Source-Archive.zip
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

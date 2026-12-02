@@ -1,0 +1,36 @@
+To: rcai2027@nitc.ac.in
+Subject: RCAI 2027 Hackathon — Deadline, External Eligibility, Fees & Campus Logistics Clarification
+
+Dear RCAI 2027 Hackathon Organising Team,
+
+We are an external student team of [3 / 4] members from [Institution Name(s)] preparing an application for the RCAI 2027 24-Hour AI Hackathon under [Theme 1: India's Energy Challenges / Theme 2: Enterprise & Digital Privacy-Aware AI].
+
+Before we submit our application and book travel to Kozhikode, could you please clarify the following points?
+
+1. Deadlines & Shortlist Payment:
+   - hackathon.php states ideas close on 10 December 2026 (23:59 IST), shortlist is on 17 December 2026, and final registration closes on 25 December 2026.
+   - However, creg.php lists a Hackathon Registration deadline of 15 December 2026.
+   - Please confirm that initial ideas are due 10 December 2026 and shortlisted external teams pay the ₹3,000 fee by 25 December 2026 (after the 17 December shortlist).
+
+2. External Team Eligibility & Composition:
+   - Our team members are enrolled in [degree programme(s), year(s), institution(s), ages all >= 18]. Please confirm we meet the eligibility rules.
+   - [If applicable:] Are mixed-college teams permitted under the external category?
+
+3. Team Fee Inclusions & Campus Schedule:
+   - Does the ₹3,000 external team fee (inclusive of 18% GST) cover all 3–4 team members for the 7 Jan introduction workshop (13:00–17:00), the 7–8 Jan 24-hour build (17:00–17:00), meals/refreshments during the build, and access to the 9–10 Jan colloquium/demo days?
+   - Confirm whether build dates are strictly 7–8 January 2027 (note: coeai.nitc.ac.in/upevents.php displays 8–9 January).
+   - If shortlisted among the ~30 teams but not the Top 10, are all members expected to stay through Sunday 10 January?
+
+4. Build Rules, Compute & Logistics:
+   - What pre-built scaffolding, open-weight model downloads, or data preprocessing are allowed before 7 January 17:00 (beyond full prior-work & AI-tool disclosure)?
+   - Are hostel accommodation, internet/Wi-Fi, power strips, or lab compute/GPU credits provided for external teams, or should we arrange external lodging and offline model weights?
+   - Will a detailed judging rubric and final submission upload specification be shared with shortlisted teams?
+
+Thank you very much for your time and guidance.
+
+Warm regards,
+[Captain Full Name]
+Team Name: [Max 30 chars]
+Institution: [College / Institute Name]
+Captain Email: [Email]
+Phone: [Phone Number]

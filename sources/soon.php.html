@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website Will Be Updated Soon | RCAI 2027</title>
+
+    <meta name="description" content="RCAI 2027 - Grounded Intelligence. Our website will be updated soon.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            background: #071629;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .coming-page {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 45px 20px;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(0,174,239,.18), transparent 35%),
+                radial-gradient(circle at 85% 80%, rgba(16,91,180,.22), transparent 35%),
+                linear-gradient(135deg, #071629 0%, #0b2342 55%, #071629 100%);
+        }
+
+        .coming-page::before,
+        .coming-page::after {
+            content: "";
+            position: absolute;
+            border: 1px solid rgba(255,255,255,.07);
+            border-radius: 50%;
+            width: 450px;
+            height: 450px;
+            animation: rotate 30s linear infinite;
+        }
+
+        .coming-page::before {
+            top: -220px;
+            right: -120px;
+        }
+
+        .coming-page::after {
+            bottom: -300px;
+            left: -130px;
+            width: 600px;
+            height: 600px;
+            animation-direction: reverse;
+        }
+
+        @keyframes rotate {
+            to { transform: rotate(360deg); }
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 850px;
+            text-align: center;
+        }
+
+        .brand {
+            font-family: 'Oswald', sans-serif;
+            font-size: 30px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .brand span {
+            color: #00b9ef;
+        }
+
+        .event-label {
+            color: #b8c9da;
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 45px;
+        }
+
+        .icon-circle {
+            width: 105px;
+            height: 105px;
+            margin: 0 auto 30px;
+            border: 1px solid rgba(0,190,255,.5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0,174,239,.10);
+            box-shadow: 0 0 45px rgba(0,174,239,.18);
+        }
+
+        .icon-circle svg {
+            width: 48px;
+            height: 48px;
+            stroke: #00c2ff;
+        }
+
+        .small-heading {
+            color: #00c2ff;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(38px, 7vw, 72px);
+            font-weight: 600;
+            line-height: 1.15;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        h1 span {
+            color: #00b9ef;
+        }
+
+        .description {
+            max-width: 650px;
+            margin: 0 auto 35px;
+            color: #c3d0de;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .event-theme {
+            font-family: 'Oswald', sans-serif;
+            font-size: 22px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .event-subtitle {
+            color: #91a9bf;
+            font-size: 12px;
+            letter-spacing: 1px;
+            margin-bottom: 35px;
+        }
+
+        .event-details {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .event-details span {
+            border: 1px solid rgba(255,255,255,.16);
+            padding: 10px 20px;
+            border-radius: 30px;
+            color: #d7e5f1;
+            font-size: 12px;
+            letter-spacing: 1px;
+            background: rgba(255,255,255,.04);
+        }
+
+        .home-btn {
+            display: inline-block;
+            background: #00b9ef;
+            color: #06182b;
+            padding: 14px 32px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: all .3s ease;
+        }
+
+        .home-btn:hover {
+            background: #fff;
+            color: #071629;
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            margin-top: 65px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,.10);
+            color: #7890a7;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .footer strong {
+            color: #00b9ef;
+        }
+
+        @media(max-width: 576px) {
+            .brand { font-size: 25px; }
+            .event-label { font-size: 10px; margin-bottom: 35px; }
+            .description { font-size: 13px; }
+            .event-theme { font-size: 18px; }
+            .footer { margin-top: 45px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="coming-page">
+
+    <div class="content">
+
+        <div class="brand">
+            RCAI <span>2027</span>
+        </div>
+
+        <div class="event-label">
+            COEIR Colloquium 2027 on AI · NIT Calicut
+        </div>
+
+        <div class="icon-circle">
+            <svg fill="none" viewBox="0 0 24 24"
+                 stroke-width="1.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M12 3v3"/>
+                <path d="M12 18v3"/>
+                <path d="M3 12h3"/>
+                <path d="M18 12h3"/>
+                <path d="M5.64 5.64l2.12 2.12"/>
+                <path d="M16.24 16.24l2.12 2.12"/>
+                <path d="M18.36 5.64l-2.12 2.12"/>
+                <path d="M7.76 16.24l-2.12 2.12"/>
+                <circle cx="12" cy="12" r="5"/>
+            </svg>
+        </div>
+
+        <div class="small-heading">
+            SOMETHING NEW IS COMING
+        </div>
+
+        <h1>
+            WEBSITE PAGE WILL BE<br>
+            <span>UPDATED SOON</span>
+        </h1>
+
+        <p class="description">
+            We are currently updating our website to bring you
+            the latest information, announcements and updates
+            about RCAI 2027. Please visit us again soon.
+        </p>
+
+        <div class="event-theme">
+            GROUNDED INTELLIGENCE
+        </div>
+
+        <div class="event-subtitle">
+            Pragmatic AI for Engineering, Employability & Enterprise
+        </div>
+
+        <div class="event-details">
+            <span>09 – 10 JANUARY 2027</span>
+            <span>NIT CALICUT, KERALA</span>
+        </div>
+
+        <a href="https://rcai2027.nitc.ac.in/"
+           class="home-btn">
+            BACK TO HOMEPAGE &nbsp; →
+        </a>
+
+        <div class="footer">
+            ORGANIZED BY <strong>COEIR & CoE-AI</strong>
+            · NIT CALICUT
+            <br><br>
+            © 2026 RCAI 2027. ALL RIGHTS RESERVED.
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

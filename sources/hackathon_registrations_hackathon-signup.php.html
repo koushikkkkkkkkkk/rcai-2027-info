@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hackathon Team Registration | RCAI 2027</title>
+
+    <link rel="stylesheet" href="../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/mystyle.css">
+    <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f4f7fb;
+        }
+
+        .signup-wrapper {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 15px;
+        }
+
+        .signup-card {
+            width: 100%;
+            max-width: 600px;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 15px 45px rgba(15, 35, 65, .10);
+            overflow: hidden;
+        }
+
+        .signup-header {
+            padding: 35px 40px;
+            background: linear-gradient(135deg, #102b46, #176b78);
+            color: #fff;
+        }
+
+        .signup-header .event-label {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: .85;
+        }
+
+        .signup-header h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 32px;
+            margin: 12px 0;
+            color: #fff;
+        }
+
+        .signup-header p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, .85);
+        }
+
+        .signup-body {
+            padding: 35px 40px 40px;
+        }
+
+        .hk-field {
+            margin-bottom: 22px;
+        }
+
+        .hk-field label {
+            display: block;
+            margin-bottom: 8px;
+            color: #26374a;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .hk-field label span {
+            color: #dc3545;
+        }
+
+        .hk-field .form-control {
+            height: 48px;
+            border-radius: 9px;
+            border: 1px solid #dce3ec;
+            box-shadow: none;
+            font-size: 14px;
+        }
+
+        .hk-field .form-control:focus {
+            border-color: #197887;
+            box-shadow: 0 0 0 3px rgba(25, 120, 135, .10);
+        }
+
+        .hk-category {
+            display: flex;
+            gap: 12px;
+        }
+
+        .hk-category-option {
+            flex: 1;
+            border: 1px solid #dce3ec;
+            border-radius: 10px;
+            padding: 14px 16px;
+            cursor: pointer;
+            transition: .2s ease;
+        }
+
+        .hk-category-option:has(input:checked) {
+            border-color: #197887;
+            background: #eef8fa;
+        }
+
+        .hk-category-option input {
+            margin-right: 8px;
+        }
+
+        .hk-category-option strong {
+            font-size: 14px;
+            color: #26374a;
+        }
+
+        .hk-note {
+            font-size: 12px;
+            color: #718096;
+            margin-top: 7px;
+        }
+
+        .hk-register-btn {
+            width: 100%;
+            border: none;
+            border-radius: 9px;
+            padding: 15px;
+            background: #167887;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            transition: .2s ease;
+        }
+
+        .hk-register-btn:hover {
+            background: #105e6b;
+            color: #fff;
+        }
+
+        .hk-login-link {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .hk-login-link a {
+            color: #167887;
+            font-weight: 600;
+        }
+
+        .hk-footer {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+
+        @media(max-width:576px) {
+            .signup-header {
+                padding: 28px 25px;
+            }
+
+            .signup-body {
+                padding: 28px 25px;
+            }
+
+            .signup-header h1 {
+                font-size: 27px;
+            }
+
+            .hk-category {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="signup-wrapper">
+        <div class="signup-card">
+
+            <div class="signup-header">
+                <div class="event-label">RCAI 2027 · NIT Calicut</div>
+                <h1>Hackathon Team Registration</h1>
+                <p>Create your team account to participate in the 24-Hour AI Hackathon. The captain will manage the team and complete the application.</p>
+            </div>
+
+            <div class="signup-body">
+
+                <form method="POST" action="hackathon-register-process.php" id="signupForm">
+
+                    <input type="hidden" name="csrf_token"
+                        value="4e7a78b474ad93f4e1140e87145f86b6bc32015b773775140dca794e465f71fc">
+
+                    <div class="hk-field">
+                        <label>Entry Category <span>*</span></label>
+
+                        <div class="hk-category">
+
+                            <label class="hk-category-option">
+                                <input type="radio" name="entry_category"
+                                    value="NITC" required
+                                    >
+                                <strong>NITC</strong>
+                            </label>
+
+                            <label class="hk-category-option">
+                                <input type="radio" name="entry_category"
+                                    value="Other" required
+                                    >
+                                <strong>Other</strong>
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <div class="hk-field" id="instituteField">
+                        <label for="institute">Institute Name <span>*</span></label>
+
+                        <input type="text" class="form-control"
+                            id="institute" name="institute"
+                            maxlength="255"
+                            placeholder="Enter college / institution name"
+                            value="">
+                    </div>
+
+                    <div class="hk-field">
+                        <label for="team_name">Team Name <span>*</span></label>
+
+                        <input type="text" class="form-control"
+                            id="team_name" name="team_name"
+                            maxlength="30" required
+                            placeholder="Enter your team name"
+                            value="">
+
+                        <div class="hk-note">Maximum 30 characters.</div>
+                    </div>
+
+                    <div class="hk-field">
+                        <label for="captain_email">Captain's Email <span>*</span></label>
+
+                        <input type="email" class="form-control"
+                            id="captain_email" name="captain_email"
+                            maxlength="190" required
+                            placeholder="Email address"
+                            value="">
+
+                        <div class="hk-note" id="emailNote">
+                            This email will be your team login ID and primary contact.
+                        </div>
+                    </div>
+
+                    <div class="hk-field">
+                        <label for="password">Password <span>*</span></label>
+
+                        <input type="password" class="form-control"
+                            id="password" name="password"
+                            minlength="8" required
+                            autocomplete="new-password"
+                            placeholder="Create a password (minimum 8 characters)">
+
+                        <div class="hk-note">Minimum 8 characters.</div>
+                    </div>
+
+                    <div class="hk-field">
+                        <label for="confirm_password">Confirm Password <span>*</span></label>
+
+                        <input type="password" class="form-control"
+                            id="confirm_password" name="confirm_password"
+                            minlength="8" required
+                            autocomplete="new-password"
+                            placeholder="Re-enter your password">
+                    </div>
+
+                    <div class="hk-field">
+                        <div class="g-recaptcha"
+                            data-sitekey="6LcqYjYuAAAAAMYxz6CQawmVBzM3XUYztxK14yeX">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="hk-register-btn">
+                        Create Team Account
+                    </button>
+
+                    <div class="hk-login-link">
+                        Already registered?
+                        <a href="hackathon-login.php">Login here</a>
+                    </div>
+
+                </form>
+
+                <div class="hk-footer">
+                    RCAI 2027 · Research Colloquium · NIT Calicut
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const defaultInstitute = 'National Institute of Technology Calicut';
+
+        const instituteField = document.getElementById('instituteField');
+        const instituteInput = document.getElementById('institute');
+        const captainEmailField = document.getElementById('captain_email');
+        const emailNote = document.getElementById('emailNote');
+
+        function toggleInstitute() {
+
+            const selected = document.querySelector(
+                'input[name="entry_category"]:checked'
+            );
+
+            const category = selected ? selected.value : '';
+
+            if (category === 'NITC') {
+
+                instituteInput.value = defaultInstitute;
+                instituteInput.required = false;
+                instituteInput.readOnly = true;
+
+                instituteField.style.display = 'none';
+
+                captainEmailField.setAttribute(
+                    'pattern',
+                    '^[A-Za-z0-9._%+-]+@nitc\\.ac\\.in$'
+                );
+
+                captainEmailField.setAttribute(
+                    'title',
+                    'For NITC teams, use your official @nitc.ac.in email address.'
+                );
+
+                emailNote.textContent =
+                    'NITC teams must use an official @nitc.ac.in email address.';
+
+                validateCaptainEmail();
+
+            } else {
+
+                // Other category: clear automatic NITC institute name.
+                if (instituteInput.value.trim() === defaultInstitute) {
+                    instituteInput.value = '';
+                }
+
+                instituteInput.readOnly = false;
+                instituteInput.required = true;
+
+                instituteField.style.display = '';
+
+                captainEmailField.removeAttribute('pattern');
+                captainEmailField.removeAttribute('title');
+
+                // Clear any previous NITC-specific browser validation.
+                captainEmailField.setCustomValidity('');
+
+                emailNote.textContent =
+                    'This email will be your team login ID and primary contact.';
+            }
+        }
+
+        function validateCaptainEmail() {
+
+            const category = document.querySelector(
+                'input[name="entry_category"]:checked'
+            )?.value || '';
+
+            const email = captainEmailField.value.trim();
+
+            if (category === 'NITC') {
+
+                const valid = /^[A-Za-z0-9._%+-]+@nitc\.ac\.in$/i.test(email);
+
+                captainEmailField.setCustomValidity(
+                    valid || email === ''
+                        ? ''
+                        : 'Please use your official @nitc.ac.in email address.'
+                );
+
+            } else {
+
+                captainEmailField.setCustomValidity('');
+            }
+        }
+
+        document.querySelectorAll(
+            'input[name="entry_category"]'
+        ).forEach(function(radio) {
+            radio.addEventListener('change', toggleInstitute);
+        });
+
+        captainEmailField.addEventListener('input', validateCaptainEmail);
+
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+
+            const category = document.querySelector(
+                'input[name="entry_category"]:checked'
+            )?.value || '';
+
+            validateCaptainEmail();
+
+            if (category === 'NITC' && !/^[A-Za-z0-9._%+-]+@nitc\.ac\.in$/i.test(captainEmailField.value.trim())) {
+                e.preventDefault();
+                captainEmailField.reportValidity();
+                return;
+            }
+
+            if (category === 'Other' && !instituteInput.value.trim()) {
+                e.preventDefault();
+                instituteInput.setCustomValidity('Please enter your institute name.');
+                instituteInput.reportValidity();
+                return;
+            }
+
+            instituteInput.setCustomValidity('');
+        });
+
+        toggleInstitute();
+    </script>
+
+</body>
+</html>
