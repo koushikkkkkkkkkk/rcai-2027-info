@@ -11,14 +11,14 @@
     <div class="topbar-left">
       <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
       <div class="brand-lockup">
-        <span class="brand-title">RCAI 2027 Hackathon Hub</span>
+        <a href="#view=brief" class="brand-title">RCAI 2027 Hackathon Hub</a>
         <span class="brand-sub">NIT Calicut · External Team Command Center · Snapshot 2 Dec 2026</span>
       </div>
     </div>
     <div class="topbar-actions">
-      <a class="btn-outline" href="RCAI-2027-Deep-Research.html">Full Dossier HTML</a>
-      <a class="btn-outline" href="RCAI-2027-Deep-Research.pdf">Dossier PDF</a>
-      <a class="btn-primary" href="https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php" target="_blank" rel="noopener noreferrer">Official Signup Portal</a>
+      <a class="btn-outline" href="#doc=RCAI-2027-Deep-Research.md">Dossier Reader</a>
+      <a class="btn-outline" href="RCAI-2027-Deep-Research.pdf" target="_blank" rel="noopener noreferrer">Dossier PDF ↗</a>
+      <a class="btn-primary" href="https://rcai2027.nitc.ac.in/hackathon/registrations/hackathon-signup.php" target="_blank" rel="noopener noreferrer">Official Signup Portal ↗</a>
     </div>
   </header>
 
@@ -26,6 +26,7 @@
     <aside class="sidebar" id="sidebar" aria-label="Primary sections">
       <nav class="nav-list" id="navList">
         <button type="button" class="nav-btn active" data-view="brief">Command Brief</button>
+        <button type="button" class="nav-btn" data-view="docs">Knowledge Docs Hub</button>
         <button type="button" class="nav-btn" data-view="rules">Rules, Fees &amp; Travel</button>
         <button type="button" class="nav-btn" data-view="ideas">Idea Lab &amp; Drafter</button>
         <button type="button" class="nav-btn" data-view="tech">Models &amp; Datasets</button>
@@ -35,36 +36,41 @@
       </nav>
 
       <div class="sidebar-block">
-        <div class="sidebar-heading">Knowledge Docs</div>
-        <ul class="doc-links">
-          <li><a href="docs/01-rules-discrepancies-and-checklist.md">01 · Rules &amp; Discrepancies</a></li>
-          <li><a href="docs/02-idea-submission-workbook.md">02 · Idea Workbook</a></li>
-          <li><a href="docs/03-models-and-architecture.md">03 · Open-Weight Models</a></li>
-          <li><a href="docs/04-datasets-and-compliance.md">04 · Datasets &amp; DPDP</a></li>
-          <li><a href="docs/05-24hr-runbook-and-demo-playbook.md">05 · 24h Runbook &amp; Pitch</a></li>
-          <li><a href="docs/06-people-sponsors-and-ecosystem.md">06 · People &amp; Sponsors</a></li>
-          <li><a href="docs/07-logistics-travel-and-budget.md">07 · Logistics &amp; Travel</a></li>
-          <li><a href="docs/08-source-index.md">08 · Master Source Index</a></li>
+        <div class="sidebar-heading">Knowledge Docs (Reader)</div>
+        <ul class="doc-links" id="sidebarDocs">
+          <li><a href="#doc=docs/01-rules-discrepancies-and-checklist.md" data-doc="docs/01-rules-discrepancies-and-checklist.md">01 · Rules &amp; Discrepancies</a></li>
+          <li><a href="#doc=docs/02-idea-submission-workbook.md" data-doc="docs/02-idea-submission-workbook.md">02 · Idea Workbook</a></li>
+          <li><a href="#doc=docs/03-models-and-architecture.md" data-doc="docs/03-models-and-architecture.md">03 · Open-Weight Models</a></li>
+          <li><a href="#doc=docs/04-datasets-and-compliance.md" data-doc="docs/04-datasets-and-compliance.md">04 · Datasets &amp; DPDP</a></li>
+          <li><a href="#doc=docs/05-24hr-runbook-and-demo-playbook.md" data-doc="docs/05-24hr-runbook-and-demo-playbook.md">05 · 24h Runbook &amp; Pitch</a></li>
+          <li><a href="#doc=docs/06-people-sponsors-and-ecosystem.md" data-doc="docs/06-people-sponsors-and-ecosystem.md">06 · People &amp; Sponsors</a></li>
+          <li><a href="#doc=docs/07-logistics-travel-and-budget.md" data-doc="docs/07-logistics-travel-and-budget.md">07 · Logistics &amp; Travel</a></li>
+          <li><a href="#doc=docs/08-source-index.md" data-doc="docs/08-source-index.md">08 · Master Source Index</a></li>
+          <li><a href="#doc=RCAI-2027-Deep-Research.md" data-doc="RCAI-2027-Deep-Research.md">Full Deep-Research Dossier</a></li>
         </ul>
       </div>
 
       <div class="sidebar-block">
-        <div class="sidebar-heading">Official Downloads</div>
+        <div class="sidebar-heading">Templates &amp; PDFs</div>
         <ul class="doc-links">
-          <li><a href="sources/hackflyer2027.pdf">Hackathon Flyer PDF</a></li>
-          <li><a href="sources/flyer2027.pdf">Colloquium Flyer PDF</a></li>
-          <li><a href="sources/brochure2027.pdf">Full Brochure (14 pp.)</a></li>
-          <li><a href="templates/clarification-email.txt">Clarification Email Draft</a></li>
+          <li><a href="#doc=templates/clarification-email.txt" data-doc="templates/clarification-email.txt">Clarification Email Draft</a></li>
+          <li><a href="#doc=templates/idea-submission-template.md" data-doc="templates/idea-submission-template.md">Idea Submission Template</a></li>
+          <li><a href="#doc=templates/prior-work-disclosure.md" data-doc="templates/prior-work-disclosure.md">Prior-Work Disclosure</a></li>
+          <li><a href="#doc=sources/extracted/registration-forms-audit.md" data-doc="sources/extracted/registration-forms-audit.md">Portal Form HTML Audit</a></li>
+          <li><a href="sources/hackflyer2027.pdf" target="_blank" rel="noopener noreferrer">Hackathon Flyer PDF ↗</a></li>
+          <li><a href="sources/flyer2027.pdf" target="_blank" rel="noopener noreferrer">Colloquium Flyer PDF ↗</a></li>
+          <li><a href="sources/brochure2027.pdf" target="_blank" rel="noopener noreferrer">Full Brochure (14 pp.) ↗</a></li>
         </ul>
       </div>
     </aside>
 
     <main class="main" id="mainContent">
-      <!-- Views rendered cleanly by assets/app.js -->
+      <!-- Views and formatted docs rendered cleanly by assets/app.js -->
     </main>
   </div>
 
   <script src="data/bundle.js"></script>
+  <script src="data/docs-bundle.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Generate structured JSON datasets (data/sources.json, data/hackathon-data.json)
-and the master source index (docs/08-source-index.md) for the RCAI 2027 Hackathon Hub."""
+"""Generate structured JSON datasets (data/sources.json, data/hackathon-data.json),
+rendered document bundle (data/docs-bundle.js), and the master source index
+(docs/08-source-index.md) for the RCAI 2027 Hackathon Hub."""
 
 import csv
+import html
 import json
+import posixpath
+import re
 from pathlib import Path
+from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_DIR = ROOT / "sources"
 EXTRACTED_DIR = SOURCES_DIR / "extracted"
 DATA_DIR = ROOT / "data"
 DOCS_DIR = ROOT / "docs"
+
+MD = MarkdownIt("gfm-like", {"html": False, "linkify": True, "typographer": False})
 
 
 def categorize_url(url: str) -> str:
@@ -31,9 +38,7 @@ def categorize_url(url: str) -> str:
 
 def build_sources():
     records = []
-    seen_files = set()
 
-    # 1. Rows from source-audit.csv
     audit_path = ROOT / "source-audit.csv"
     with audit_path.open(newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
@@ -41,16 +46,17 @@ def build_sources():
             status = row["status"].strip()
             txt_file = row["archive_text_file"].strip()
             local_txt = f"sources/{txt_file}" if txt_file and (SOURCES_DIR / txt_file).exists() else ""
-            # Check matching .html if exists
             html_candidate = txt_file[:-4] + ".html" if txt_file.endswith(".txt") else ""
             local_html = f"sources/{html_candidate}" if html_candidate and (SOURCES_DIR / html_candidate).exists() else ""
-            if local_txt:
-                seen_files.add(local_txt)
-            if local_html:
-                seen_files.add(local_html)
 
-            note = "Automated direct access blocked by LinkedIn (HTTP 999)" if status == "999" else (
-                "Legacy URL returned 404; use /research-colloquium-2024/" if status == "404" else "Retrieved public page snapshot (2 Dec 2026 IST)"
+            note = (
+                "Automated direct access blocked by LinkedIn (HTTP 999)"
+                if status == "999"
+                else (
+                    "Legacy URL returned 404; use /research-colloquium-2024/"
+                    if status == "404"
+                    else "Retrieved public page snapshot (2 Dec 2026 IST)"
+                )
             )
             records.append({
                 "title": url.replace("https://", "").rstrip("/"),
@@ -62,7 +68,6 @@ def build_sources():
                 "notes": note,
             })
 
-    # 2. Official downloadable PDFs, templates, flyers & extracted texts
     extra_official = [
         ("RCAI 2027 Dedicated Hackathon Flyer (PDF)", "Official PDFs & Flyers",
          "https://rcai2027.nitc.ac.in/assets/file/hackflyer2027.pdf", "sources/hackflyer2027.pdf",
@@ -105,10 +110,6 @@ def build_sources():
          "Printable PDF version of baseline dossier"),
     ]
     for title, cat, url, loc, ext, status, note in extra_official:
-        if loc:
-            seen_files.add(loc)
-        if ext:
-            seen_files.add(ext)
         records.append({
             "title": title,
             "category": cat,
@@ -119,7 +120,6 @@ def build_sources():
             "notes": note,
         })
 
-    # 3. External technical, model, dataset, compliance, venue & profile sources
     external_refs = [
         ("Microsoft CMT Submission Portal (Paper/Project Tracks)", "Official Portals & Maps",
          "https://cmt3.research.microsoft.com/RCAI2027", "", "verified", "Peer-review portal for papers/projects (separate from hackathon portal)"),
@@ -193,11 +193,9 @@ def build_sources():
             "notes": note,
         })
 
-    # Write data/sources.json
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     (DATA_DIR / "sources.json").write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    # Write docs/08-source-index.md
     md_lines = [
         "# 08 · Master Source Library (Live URLs + Local Archived Snapshots)",
         "",
@@ -232,7 +230,6 @@ def build_sources():
             md_lines.append(f"| {item['title']} | {live} | {loc_str} | `{item['status']}` | {item['notes']} |")
         md_lines.append("")
 
-    # Also list any unreferenced files in sources/ so nothing is hidden
     all_src_files = sorted(
         str(p.relative_to(ROOT))
         for p in SOURCES_DIR.rglob("*")
@@ -245,6 +242,117 @@ def build_sources():
 
     (DOCS_DIR / "08-source-index.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
     return len(records), len(all_src_files)
+
+
+def slugify(text: str, seen: dict) -> str:
+    clean = re.sub(r"<[^>]+>", "", text)
+    base = re.sub(r"[^a-z0-9]+", "-", clean.lower()).strip("-") or "section"
+    count = seen.get(base, 0)
+    seen[base] = count + 1
+    return base if count == 0 else f"{base}-{count}"
+
+
+def render_markdown_doc(rel_path: str, raw_text: str, doc_paths: set) -> dict:
+    # Convert GitHub task list markers before rendering
+    pre = re.sub(r"^- \[ \]\s+", "- ☐ ", raw_text, flags=re.MULTILINE)
+    pre = re.sub(r"^- \[x\]\s+", "- ☑ ", pre, flags=re.MULTILINE | re.IGNORECASE)
+
+    rendered = MD.render(pre)
+
+    # Add heading IDs + build TOC
+    toc = []
+    seen_slugs = {}
+
+    def heading_sub(m):
+        tag = m.group(1)
+        inner = m.group(2)
+        level = int(tag[1])
+        slug = slugify(html.unescape(inner), seen_slugs)
+        plain = re.sub(r"<[^>]+>", "", html.unescape(inner)).strip()
+        if level in (2, 3):
+            toc.append({"level": level, "id": slug, "text": plain})
+        return f'<{tag} id="{slug}">{inner}</{tag}>'
+
+    rendered = re.sub(r"<(h[1-4])>(.*?)</\1>", heading_sub, rendered, flags=re.DOTALL)
+
+    # Wrap tables in .table-wrap for responsive horizontal scrolling
+    rendered = rendered.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+
+    # Rewrite links: external -> target="_blank"; internal reader docs -> #doc=<repo_rel>
+    base_dir = posixpath.dirname(rel_path)
+
+    def link_sub(m):
+        href = m.group(1)
+        label = m.group(2)
+        if href.startswith(("http://", "https://")):
+            return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{label} ↗</a>'
+        if href.startswith(("mailto:", "#")):
+            return m.group(0)
+        path_only = href.split("#", 1)[0].rstrip("/")
+        if not path_only:
+            return m.group(0)
+        resolved = posixpath.normpath(posixpath.join(base_dir, path_only)) if base_dir else posixpath.normpath(path_only)
+        if resolved in doc_paths:
+            return f'<a href="#doc={html.escape(resolved)}" data-doc-link="{html.escape(resolved)}">{label}</a>'
+        return f'<a href="{html.escape(resolved)}" target="_blank" rel="noopener noreferrer">{label}</a>'
+
+    rendered = re.sub(r'<a href="([^"]+)">(.*?)</a>', link_sub, rendered, flags=re.DOTALL)
+
+    # Extract title from first H1 or filename
+    h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", rendered, flags=re.DOTALL)
+    title = re.sub(r"<[^>]+>", "", html.unescape(h1_m.group(1))).strip() if h1_m else Path(rel_path).name
+
+    return {
+        "path": rel_path,
+        "title": title,
+        "kind": "markdown",
+        "toc": toc,
+        "html": rendered,
+        "raw": raw_text,
+    }
+
+
+def build_docs_bundle():
+    # Collect all Markdown and Text files worth reading inside the styled hub
+    md_files = (
+        [ROOT / "README.md", ROOT / "RCAI-2027-Deep-Research.md"]
+        + sorted((ROOT / "docs").glob("*.md"))
+        + sorted((ROOT / "templates").glob("*.md"))
+        + sorted((ROOT / "sources" / "extracted").glob("*.md"))
+    )
+    txt_files = (
+        [ROOT / "ARCHIVE-README.txt"]
+        + sorted((ROOT / "templates").glob("*.txt"))
+        + sorted((ROOT / "sources" / "extracted").glob("*.txt"))
+        + sorted((ROOT / "sources").glob("*.txt"))
+    )
+
+    doc_paths = {str(p.relative_to(ROOT)).replace("\\", "/") for p in (md_files + txt_files)}
+    bundle = {}
+
+    for p in md_files:
+        rel = str(p.relative_to(ROOT)).replace("\\", "/")
+        raw = p.read_text(encoding="utf-8", errors="replace")
+        bundle[rel] = render_markdown_doc(rel, raw, doc_paths)
+
+    for p in txt_files:
+        rel = str(p.relative_to(ROOT)).replace("\\", "/")
+        raw = p.read_text(encoding="utf-8", errors="replace")
+        escaped = html.escape(raw)
+        bundle[rel] = {
+            "path": rel,
+            "title": p.name,
+            "kind": "text",
+            "toc": [],
+            "html": f'<h1>{html.escape(p.name)}</h1><p class="muted">Archived plain-text snapshot (<code>{html.escape(rel)}</code>).</p><pre class="code-block doc-pre">{escaped}</pre>',
+            "raw": raw,
+        }
+
+    (DATA_DIR / "docs-bundle.js").write_text(
+        "window.__RCAI_DOCS__ = " + json.dumps(bundle, ensure_ascii=False) + ";\n",
+        encoding="utf-8",
+    )
+    return len(bundle)
 
 
 def build_hackathon_data():
@@ -262,6 +370,25 @@ def build_hackathon_data():
             "contact_email": "rcai2027@nitc.ac.in",
             "contact_phone": "+91 80788 40854",
         },
+        "docs_catalog": [
+            {"path": "docs/01-rules-discrepancies-and-checklist.md", "label": "01 · Rules, Discrepancies & Checklist", "category": "Core Playbooks", "summary": "Master timeline, 13 official conflicts, external eligibility, signup form constraints, IP/privacy clauses."},
+            {"path": "docs/02-idea-submission-workbook.md", "label": "02 · Idea Submission Workbook", "category": "Core Playbooks", "summary": "3x250-word field templates, Theme 1 & Theme 2 deep breakdowns, 10 vetted 24h project blueprints."},
+            {"path": "docs/03-models-and-architecture.md", "label": "03 · Open-Weight Models & Architecture", "category": "Core Playbooks", "summary": "Sarvam, gpt-oss, Gemma 3 & Mistral Small specs, licenses, VRAM footprints, Ollama commands, 5-layer design."},
+            {"path": "docs/04-datasets-and-compliance.md", "label": "04 · Datasets & DPDP Compliance", "category": "Core Playbooks", "summary": "I-BLEND, NASA POWER, OPSD, GRID-INDIA/CEA, Presidio Indian PII recognizers, DPDP Act 2023 map."},
+            {"path": "docs/05-24hr-runbook-and-demo-playbook.md", "label": "05 · 24h Runbook & Demo Playbook", "category": "Core Playbooks", "summary": "Workshop checklist, hour-by-hour build schedule, 3/4-person split, offline kit, Top-10 stall & pitch spine."},
+            {"path": "docs/06-people-sponsors-and-ecosystem.md", "label": "06 · People, Sponsors & Ecosystem", "category": "Core Playbooks", "summary": "Chairs, all 18 speakers, committees, COEIR/FAIR, CoE-AI, NITCAA, 6 clubs, AHTREL, RegulationFlow, 2024 archive."},
+            {"path": "docs/07-logistics-travel-and-budget.md", "label": "07 · Logistics, Travel & Budget", "category": "Core Playbooks", "summary": "External fees (₹3,000 incl. 18% GST), Jan 9–10 dual programme comparison, CLT/CCJ travel, packing list."},
+            {"path": "docs/08-source-index.md", "label": "08 · Master Source Index", "category": "Core Playbooks", "summary": "Complete table of all 112 live URLs and 109 local archived files."},
+            {"path": "RCAI-2027-Deep-Research.md", "label": "Original 27-Section Deep-Research Dossier", "category": "Dossier & Audits", "summary": "Complete verbatim 27-section baseline investigation report (2 Dec 2026)."},
+            {"path": "sources/extracted/registration-forms-audit.md", "label": "Registration & Portal Form HTML Audit", "category": "Dossier & Audits", "summary": "Parsed form fields, maxlength=30 team name, NITC vs Other JS validation rules."},
+            {"path": "sources/extracted/brochure2027.pdf.txt", "label": "Full Brochure Text (14 pp.)", "category": "Dossier & Audits", "summary": "Extracted text from brochure2027.pdf."},
+            {"path": "sources/extracted/hackflyer2027.pdf.txt", "label": "Hackathon Flyer OCR Text", "category": "Dossier & Audits", "summary": "OCR text from hackflyer2027.pdf."},
+            {"path": "sources/extracted/flyer2027.pdf.txt", "label": "General Colloquium Flyer OCR Text", "category": "Dossier & Audits", "summary": "OCR text from flyer2027.pdf."},
+            {"path": "templates/idea-submission-template.md", "label": "Idea Submission Template (3x250w)", "category": "Templates", "summary": "Copy-ready Markdown template for the three portal fields."},
+            {"path": "templates/prior-work-disclosure.md", "label": "Prior-Work & AI Disclosure Template", "category": "Templates", "summary": "Checklist for declaring reused code, datasets, weights, and AI assistants."},
+            {"path": "templates/clarification-email.txt", "label": "Organizer Clarification Email Draft", "category": "Templates", "summary": "Ready-to-send email to rcai2027@nitc.ac.in covering deadlines, fees, and external eligibility."},
+            {"path": "README.md", "label": "Repository README", "category": "Dossier & Audits", "summary": "Top-level repository overview and file map."},
+        ],
         "dates": [
             {"id": "open", "stage": "Team Signup & Idea Portal Opens", "date_label": "30 Nov 2026, 23:59 IST", "iso": "2026-11-30T23:59:00+05:30", "status": "Published", "action": "Create external captain account and draft 3x250-word fields."},
             {"id": "idea_close", "stage": "Initial Registration & Idea Submission Closes", "date_label": "10 Dec 2026, 23:59 IST", "iso": "2026-12-10T23:59:00+05:30", "status": "Published (Hard Deadline)", "action": "Submit team details, 3x<=250-word fields, and prior-work disclosure."},
@@ -427,10 +554,11 @@ def build_hackathon_data():
 if __name__ == "__main__":
     n_sources, n_local = build_sources()
     build_hackathon_data()
+    n_docs = build_docs_bundle()
     hdata = (DATA_DIR / "hackathon-data.json").read_text(encoding="utf-8")
     sdata = (DATA_DIR / "sources.json").read_text(encoding="utf-8")
     (DATA_DIR / "bundle.js").write_text(
         f"window.__RCAI_DATA__ = {hdata};\nwindow.__RCAI_SOURCES__ = {sdata};\n",
         encoding="utf-8",
     )
-    print(f"Generated data/sources.json ({n_sources} records, {n_local} local files), data/hackathon-data.json, and data/bundle.js")
+    print(f"Generated data/sources.json ({n_sources} records, {n_local} local files), data/hackathon-data.json, data/bundle.js, and data/docs-bundle.js ({n_docs} rendered docs/texts)")

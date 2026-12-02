@@ -68,9 +68,18 @@ def verify_html_and_js():
             broken.append(target)
     assert not broken, f"Broken local refs in index.html: {broken}"
 
-    for js_file in ("assets/app.js", "data/bundle.js"):
+    for js_file in ("assets/app.js", "data/bundle.js", "data/docs-bundle.js"):
         subprocess.run(["node", "--check", str(ROOT / js_file)], check=True)
-    print("[OK] index.html local links and Node JS syntax checks passed")
+
+    # Verify every #doc= link in index.html and every docs_catalog entry exists in docs-bundle.js
+    bundle_json = (ROOT / "data/docs-bundle.js").read_text(encoding="utf-8")
+    docs_map = json.loads(bundle_json.split("window.__RCAI_DOCS__ = ", 1)[1].rstrip(";\n "))
+    hdata = json.loads((ROOT / "data/hackathon-data.json").read_text(encoding="utf-8"))
+    for entry in hdata.get("docs_catalog", []):
+        assert entry["path"] in docs_map, f"Missing from docs-bundle: {entry['path']}"
+    for m in re.finditer(r'href="#doc=([^"]+)"', html_text):
+        assert m.group(1) in docs_map, f"Missing #doc target in index.html: {m.group(1)}"
+    print(f"[OK] index.html, Node JS syntax, and docs-bundle ({len(docs_map)} docs) verified")
 
 
 def verify_http_server():

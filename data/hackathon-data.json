@@ -12,6 +12,110 @@
     "contact_email": "rcai2027@nitc.ac.in",
     "contact_phone": "+91 80788 40854"
   },
+  "docs_catalog": [
+    {
+      "path": "docs/01-rules-discrepancies-and-checklist.md",
+      "label": "01 · Rules, Discrepancies & Checklist",
+      "category": "Core Playbooks",
+      "summary": "Master timeline, 13 official conflicts, external eligibility, signup form constraints, IP/privacy clauses."
+    },
+    {
+      "path": "docs/02-idea-submission-workbook.md",
+      "label": "02 · Idea Submission Workbook",
+      "category": "Core Playbooks",
+      "summary": "3x250-word field templates, Theme 1 & Theme 2 deep breakdowns, 10 vetted 24h project blueprints."
+    },
+    {
+      "path": "docs/03-models-and-architecture.md",
+      "label": "03 · Open-Weight Models & Architecture",
+      "category": "Core Playbooks",
+      "summary": "Sarvam, gpt-oss, Gemma 3 & Mistral Small specs, licenses, VRAM footprints, Ollama commands, 5-layer design."
+    },
+    {
+      "path": "docs/04-datasets-and-compliance.md",
+      "label": "04 · Datasets & DPDP Compliance",
+      "category": "Core Playbooks",
+      "summary": "I-BLEND, NASA POWER, OPSD, GRID-INDIA/CEA, Presidio Indian PII recognizers, DPDP Act 2023 map."
+    },
+    {
+      "path": "docs/05-24hr-runbook-and-demo-playbook.md",
+      "label": "05 · 24h Runbook & Demo Playbook",
+      "category": "Core Playbooks",
+      "summary": "Workshop checklist, hour-by-hour build schedule, 3/4-person split, offline kit, Top-10 stall & pitch spine."
+    },
+    {
+      "path": "docs/06-people-sponsors-and-ecosystem.md",
+      "label": "06 · People, Sponsors & Ecosystem",
+      "category": "Core Playbooks",
+      "summary": "Chairs, all 18 speakers, committees, COEIR/FAIR, CoE-AI, NITCAA, 6 clubs, AHTREL, RegulationFlow, 2024 archive."
+    },
+    {
+      "path": "docs/07-logistics-travel-and-budget.md",
+      "label": "07 · Logistics, Travel & Budget",
+      "category": "Core Playbooks",
+      "summary": "External fees (₹3,000 incl. 18% GST), Jan 9–10 dual programme comparison, CLT/CCJ travel, packing list."
+    },
+    {
+      "path": "docs/08-source-index.md",
+      "label": "08 · Master Source Index",
+      "category": "Core Playbooks",
+      "summary": "Complete table of all 112 live URLs and 109 local archived files."
+    },
+    {
+      "path": "RCAI-2027-Deep-Research.md",
+      "label": "Original 27-Section Deep-Research Dossier",
+      "category": "Dossier & Audits",
+      "summary": "Complete verbatim 27-section baseline investigation report (2 Dec 2026)."
+    },
+    {
+      "path": "sources/extracted/registration-forms-audit.md",
+      "label": "Registration & Portal Form HTML Audit",
+      "category": "Dossier & Audits",
+      "summary": "Parsed form fields, maxlength=30 team name, NITC vs Other JS validation rules."
+    },
+    {
+      "path": "sources/extracted/brochure2027.pdf.txt",
+      "label": "Full Brochure Text (14 pp.)",
+      "category": "Dossier & Audits",
+      "summary": "Extracted text from brochure2027.pdf."
+    },
+    {
+      "path": "sources/extracted/hackflyer2027.pdf.txt",
+      "label": "Hackathon Flyer OCR Text",
+      "category": "Dossier & Audits",
+      "summary": "OCR text from hackflyer2027.pdf."
+    },
+    {
+      "path": "sources/extracted/flyer2027.pdf.txt",
+      "label": "General Colloquium Flyer OCR Text",
+      "category": "Dossier & Audits",
+      "summary": "OCR text from flyer2027.pdf."
+    },
+    {
+      "path": "templates/idea-submission-template.md",
+      "label": "Idea Submission Template (3x250w)",
+      "category": "Templates",
+      "summary": "Copy-ready Markdown template for the three portal fields."
+    },
+    {
+      "path": "templates/prior-work-disclosure.md",
+      "label": "Prior-Work & AI Disclosure Template",
+      "category": "Templates",
+      "summary": "Checklist for declaring reused code, datasets, weights, and AI assistants."
+    },
+    {
+      "path": "templates/clarification-email.txt",
+      "label": "Organizer Clarification Email Draft",
+      "category": "Templates",
+      "summary": "Ready-to-send email to rcai2027@nitc.ac.in covering deadlines, fees, and external eligibility."
+    },
+    {
+      "path": "README.md",
+      "label": "Repository README",
+      "category": "Dossier & Audits",
+      "summary": "Top-level repository overview and file map."
+    }
+  ],
   "dates": [
     {
       "id": "open",

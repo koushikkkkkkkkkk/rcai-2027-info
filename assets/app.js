@@ -3,6 +3,7 @@
 
   const DATA = window.__RCAI_DATA__ || {};
   const SOURCES = window.__RCAI_SOURCES__ || [];
+  const DOCS = window.__RCAI_DOCS__ || {};
   const main = document.getElementById("mainContent");
   const sidebar = document.getElementById("sidebar");
   const navToggle = document.getElementById("navToggle");
@@ -14,6 +15,7 @@
   };
 
   let currentView = "brief";
+  let currentDocPath = null;
 
   function esc(str) {
     return String(str == null ? "" : str)
@@ -63,25 +65,191 @@
     return `<span class="badge badge-neutral">${esc(s)}</span>`;
   }
 
-  // Navigation handling
+  function setRouteHash(hash) {
+    if (window.location.hash !== hash) {
+      window.location.hash = hash;
+    } else {
+      syncFromHash();
+    }
+  }
+
+  function syncNavHighlight() {
+    document.querySelectorAll(".nav-btn").forEach((b) => {
+      const match = !currentDocPath && b.dataset.view === currentView;
+      b.classList.toggle("active", match);
+    });
+    document.querySelectorAll("#sidebar a[data-doc]").forEach((a) => {
+      a.classList.toggle("active", currentDocPath === a.dataset.doc);
+    });
+  }
+
+  function syncFromHash() {
+    const raw = window.location.hash || "#view=brief";
+    if (raw.startsWith("#doc=")) {
+      const path = decodeURIComponent(raw.slice(5));
+      if (DOCS[path]) {
+        currentDocPath = path;
+        currentView = "doc";
+      } else {
+        currentDocPath = null;
+        currentView = "docs";
+      }
+    } else if (raw.startsWith("#view=")) {
+      currentDocPath = null;
+      currentView = decodeURIComponent(raw.slice(6)) || "brief";
+    } else {
+      currentDocPath = null;
+      currentView = "brief";
+    }
+    syncNavHighlight();
+    render();
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
   document.querySelectorAll(".nav-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".nav-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      currentView = btn.dataset.view;
       if (sidebar.classList.contains("open")) {
         sidebar.classList.remove("open");
         navToggle.setAttribute("aria-expanded", "false");
       }
-      render();
-      window.scrollTo({ top: 0, behavior: "auto" });
+      setRouteHash(`#view=${btn.dataset.view}`);
     });
+  });
+
+  sidebar.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-doc]");
+    if (a && sidebar.classList.contains("open")) {
+      sidebar.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
   });
 
   navToggle.addEventListener("click", () => {
     const open = sidebar.classList.toggle("open");
     navToggle.setAttribute("aria-expanded", String(open));
   });
+
+  window.addEventListener("hashchange", syncFromHash);
+
+  function docHref(path) {
+    if (DOCS[path]) return `#doc=${encodeURIComponent(path)}`;
+    return esc(path);
+  }
+
+  function renderDocsHub() {
+    const catalog = DATA.docs_catalog || [];
+    const cats = Array.from(new Set(catalog.map((d) => d.category)));
+
+    main.innerHTML = `
+      <div class="section-head">
+        <h1>Knowledge Docs Hub (${catalog.length} Formatted Playbooks, Audits &amp; Templates)</h1>
+        <p>Every guide, template, OCR flyer extraction, form audit, and the original 27-section dossier renders cleanly inside this hub—no raw text walls.</p>
+      </div>
+
+      <div class="toolbar">
+        <input id="docsHubFilter" type="search" class="input" placeholder="Search playbooks, models, DPDP, templates...">
+        <a class="btn-subtle" href="#doc=docs/08-source-index.md">Open 112-Source Master Index</a>
+      </div>
+
+      <div id="docsHubGrid"></div>
+    `;
+
+    const grid = document.getElementById("docsHubGrid");
+    const filter = document.getElementById("docsHubFilter");
+
+    function draw(q) {
+      const needle = (q || "").toLowerCase();
+      let html = "";
+      cats.forEach((cat) => {
+        const items = catalog.filter(
+          (d) => d.category === cat && [d.label, d.summary, d.path].join(" ").toLowerCase().includes(needle)
+        );
+        if (!items.length) return;
+        html += `<h2 style="margin:18px 0 10px;font-size:18px;">${esc(cat)}</h2>`;
+        html += `<div class="grid-3">`;
+        html += items.map((d) => `
+          <div class="doc-card">
+            <div>
+              <h3>${esc(d.label)}</h3>
+              <p style="margin-top:6px;">${esc(d.summary)}</p>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <a class="btn-primary" href="${docHref(d.path)}">Read Formatted Doc</a>
+              <a class="btn-subtle" href="${esc(d.path)}" target="_blank" rel="noopener noreferrer">Raw ↗</a>
+            </div>
+          </div>`).join("");
+        html += `</div>`;
+      });
+      grid.innerHTML = html || `<p class="muted">No matching documents.</p>`;
+    }
+
+    filter.addEventListener("input", (e) => draw(e.target.value));
+    draw("");
+  }
+
+  function renderDocViewer() {
+    const doc = DOCS[currentDocPath];
+    if (!doc) {
+      renderDocsHub();
+      return;
+    }
+
+    const catalog = DATA.docs_catalog || [];
+    const idx = catalog.findIndex((c) => c.path === doc.path);
+    const prev = idx > 0 ? catalog[idx - 1] : null;
+    const next = idx >= 0 && idx < catalog.length - 1 ? catalog[idx + 1] : null;
+    const toc = doc.toc || [];
+
+    main.innerHTML = `
+      <div class="doc-reader-bar">
+        <div class="doc-breadcrumb">
+          <a href="#view=docs">Knowledge Docs</a> / <span>${esc(doc.path)}</span>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn-subtle" id="copyRawDocBtn">Copy Content</button>
+          <a class="btn-subtle" href="${esc(doc.path)}" target="_blank" rel="noopener noreferrer">Open Raw File ↗</a>
+        </div>
+      </div>
+
+      <div class="doc-layout">
+        <article class="doc-paper">
+          <div class="doc-prose" id="docProse">${doc.html}</div>
+          <div class="doc-pager">
+            <div>${prev ? `<a class="btn-subtle" href="${docHref(prev.path)}">← ${esc(prev.label)}</a>` : ""}</div>
+            <div>${next ? `<a class="btn-primary" href="${docHref(next.path)}">${esc(next.label)} →</a>` : `<a class="btn-subtle" href="#view=docs">All Knowledge Docs</a>`}</div>
+          </div>
+        </article>
+
+        ${toc.length ? `
+          <aside class="doc-toc" aria-label="Document outline">
+            <div class="doc-toc-title">On This Page</div>
+            ${toc.map((h) => `<a href="#${esc(h.id)}" data-toc-id="${esc(h.id)}" class="${h.level === 3 ? "toc-l3" : ""}">${esc(h.text)}</a>`).join("")}
+          </aside>
+        ` : ""}
+      </div>
+    `;
+
+    // Smoothly scroll to heading anchors without overwriting the #doc= route hash
+    main.querySelectorAll(".doc-toc a[data-toc-id]").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const target = document.getElementById(a.dataset.tocId);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    document.getElementById("copyRawDocBtn").addEventListener("click", async (e) => {
+      try {
+        await navigator.clipboard.writeText(doc.raw || "");
+        e.target.textContent = "Copied!";
+        setTimeout(() => {
+          e.target.textContent = "Copy Content";
+        }, 1600);
+      } catch (_) {
+        e.target.textContent = "Use Open Raw File";
+      }
+    });
+  }
 
   function renderBrief() {
     const rows = DATA.dates || [];
@@ -118,7 +286,7 @@
       </div>
 
       <div class="banner-warn">
-        <strong>Do Not Pay Yet:</strong> <code>creg.php</code> states registration fees are <strong>non-refundable</strong> once paid and lists a conflicting <strong>15 Dec</strong> deadline, even though the shortlist is published on <strong>17 Dec</strong>. Submit your team signup + 3x250-word idea by <strong>10 Dec 23:59 IST</strong> and email <a href="mailto:rcai2027@nitc.ac.in">rcai2027@nitc.ac.in</a> using our <a href="templates/clarification-email.txt">clarification email draft</a>.
+        <strong>Do Not Pay Yet:</strong> <code>creg.php</code> states registration fees are <strong>non-refundable</strong> once paid and lists a conflicting <strong>15 Dec</strong> deadline, even though the shortlist is published on <strong>17 Dec</strong>. Submit your team signup + 3x250-word idea by <strong>10 Dec 23:59 IST</strong> and email <a href="mailto:rcai2027@nitc.ac.in">rcai2027@nitc.ac.in</a> using our <a href="#doc=templates%2Fclarification-email.txt">clarification email draft</a>.
       </div>
 
       <div class="panel">
@@ -170,7 +338,7 @@
           <div>
             <h3>Jury &amp; Selection Reality Check</h3>
             <p class="muted">Each idea is reviewed by at least 3 reviewers (~30 teams shortlisted; feedback promised to all). Top 10 teams get demo stalls on 9–10 Jan. <strong>No named hackathon jury or weighted rubric is published publicly</strong>—prepare evidence across data grounding, baseline metrics, local open-weight models, security/privacy, and human escalation.</p>
-            <p><a href="docs/01-rules-discrepancies-and-checklist.md">Read full rules &amp; discrepancies doc</a> · <a href="https://rcai2027.nitc.ac.in/hackathon.php" target="_blank" rel="noopener noreferrer">Official hackathon.php ↗</a></p>
+            <p><a href="#doc=docs%2F01-rules-discrepancies-and-checklist.md">Read formatted rules &amp; discrepancies doc</a> · <a href="https://rcai2027.nitc.ac.in/hackathon.php" target="_blank" rel="noopener noreferrer">Official hackathon.php ↗</a></p>
           </div>
         </div>
       </div>
@@ -224,7 +392,7 @@
             <li><strong>Idea Limits:</strong> 3 separate fields capped at <strong>250 words each</strong> + mandatory declaration of prior code, data, models, papers, and AI coding assistants.</li>
             <li><strong>Unresolved Edge Cases:</strong> Mixed-college teams, MCA/B.Sc/Diploma eligibility, and mixed NITC+External classification are not published—verify via email.</li>
           </ul>
-          <p><a href="sources/extracted/registration-forms-audit.md">Inspect parsed signup form HTML audit</a></p>
+          <p><a href="#doc=sources%2Fextracted%2Fregistration-forms-audit.md">Read formatted signup form HTML audit</a></p>
         </div>
 
         <div class="panel">
@@ -287,7 +455,7 @@
         <div class="panel">
           <h2>NIT Calicut Travel &amp; Campus Access</h2>
           <p><strong>Address:</strong> ${esc(travel.address)}</p>
-          <p><a class="btn-subtle" href="${esc(travel.map_url)}" target="_blank" rel="noopener noreferrer">Open Official Google Map ↗</a> <a class="btn-subtle" href="docs/07-logistics-travel-and-budget.md">Full Logistics Doc</a></p>
+          <p><a class="btn-subtle" href="${esc(travel.map_url)}" target="_blank" rel="noopener noreferrer">Open Official Google Map ↗</a> <a class="btn-subtle" href="#doc=docs%2F07-logistics-travel-and-budget.md">Full Logistics Doc</a></p>
           <ul>
             <li><strong>By Rail (CLT):</strong> ${esc(travel.rail)}</li>
             <li><strong>By Air (CCJ):</strong> ${esc(travel.air)}</li>
@@ -335,7 +503,10 @@
       </div>
 
       <div class="panel">
-        <h2>Interactive Idea Submission Drafter (Portal Limits Enforced)</h2>
+        <div class="toolbar" style="justify-content:space-between;">
+          <h2 style="margin:0;">Interactive Idea Submission Drafter (Portal Limits Enforced)</h2>
+          <a class="btn-subtle" href="#doc=docs%2F02-idea-submission-workbook.md">Read Idea Workbook</a>
+        </div>
         <div class="grid-2">
           <div class="field-group">
             <div class="field-header">
@@ -536,7 +707,8 @@
             <option value="apache">Apache 2.0 Only</option>
             <option value="laptop">Laptop-Feasible (&lt;=16 GB class)</option>
           </select>
-          <a class="btn-subtle" href="docs/03-models-and-architecture.md">Full Architecture &amp; Migration Guide</a>
+          <a class="btn-subtle" href="#doc=docs%2F03-models-and-architecture.md">Full Architecture &amp; Migration Guide</a>
+          <a class="btn-subtle" href="#doc=docs%2F04-datasets-and-compliance.md">Datasets &amp; DPDP Compliance Doc</a>
         </div>
         <div class="table-wrap">
           <table>
@@ -638,7 +810,7 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
 
       <div class="toolbar">
         <button type="button" class="btn-subtle" id="resetChecksBtn">Reset All Checkboxes</button>
-        <a class="btn-subtle" href="docs/05-24hr-runbook-and-demo-playbook.md">Open Full Runbook Markdown</a>
+        <a class="btn-subtle" href="#doc=docs%2F05-24hr-runbook-and-demo-playbook.md">Read Full Runbook</a>
       </div>
 
       ${renderListBlock("pre_sub", "Phase 1 · Pre-Submission (Before 10 Dec 2026)", lists.pre_submission || [])}
@@ -652,7 +824,7 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
             <li><strong>Role A (Captain / Integration / Pitch):</strong> Portal rules, prior-work log, live demo script, slides, timekeeping.</li>
             <li><strong>Role B (Data / ML / Evaluation):</strong> Chronological split, deterministic/persistence baseline, MAE / recall / leakage tests.</li>
             <li><strong>Role C (Local AI / Security / Backend):</strong> Ollama/vLLM serving, Presidio/RBAC/consent gates, fallback &amp; audit logs.</li>
-            <li><strong>Role D (Frontend / Domain / QA):</strong> Clean operator UI, live adversarial red-team triggers, offline test runner. *(If 3 members: fold UI into A/C—never drop testing!)*</li>
+            <li><strong>Role D (Frontend / Domain / QA):</strong> Clean operator UI, live adversarial red-team triggers, offline test runner. <em>(If 3 members: fold UI into A/C—never drop testing!)</em></li>
           </ul>
         </div>
         <div class="panel">
@@ -745,7 +917,7 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
           <ul>
             ${clubs.map((cl) => `<li><a href="${esc(cl.url)}" target="_blank" rel="noopener noreferrer"><strong>${esc(cl.name)} ↗</strong></a> — ${esc(cl.focus)}</li>`).join("")}
           </ul>
-          <p><a href="docs/06-people-sponsors-and-ecosystem.md">Full Committees &amp; 2024 Predecessor Doc</a></p>
+          <p><a href="#doc=docs%2F06-people-sponsors-and-ecosystem.md">Read Full Committees &amp; 2024 Predecessor Doc</a></p>
         </div>
       </div>
     `;
@@ -773,7 +945,7 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
     main.innerHTML = `
       <div class="section-head">
         <h1>Master Source Library (${SOURCES.length} Verified References)</h1>
-        <p>Every official page, PDF, flyer, template, dataset, model card, and profile is linked directly to <strong>both the live original URL</strong> and the <strong>local archived snapshot</strong>.</p>
+        <p>Every official page, PDF, flyer, template, dataset, model card, and profile is linked directly to <strong>both the live original URL</strong> and the <strong>formatted local archive</strong>.</p>
       </div>
 
       <div class="toolbar">
@@ -782,7 +954,7 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
           ${cats.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join("")}
         </select>
         <input id="srcSearch" type="search" class="input" placeholder="Search URL, title, file, or notes...">
-        <a class="btn-subtle" href="docs/08-source-index.md">Open Complete File Inventory</a>
+        <a class="btn-subtle" href="#doc=docs%2F08-source-index.md">Open Complete File Inventory</a>
       </div>
 
       <div class="panel">
@@ -801,6 +973,13 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
     const catSel = document.getElementById("srcCat");
     const qEl = document.getElementById("srcSearch");
 
+    function renderLocalLink(path, label) {
+      if (DOCS[path]) {
+        return `<a href="#doc=${encodeURIComponent(path)}">${esc(label)}</a>`;
+      }
+      return `<a href="${esc(path)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;
+    }
+
     function drawSources() {
       const cat = catSel.value;
       const q = qEl.value.toLowerCase();
@@ -811,9 +990,9 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
       });
       body.innerHTML = rows.map((s) => {
         const localLinks = [];
-        if (s.local_path) localLinks.push(`<a href="${esc(s.local_path)}">Archive</a>`);
-        if (s.local_html) localLinks.push(`<a href="${esc(s.local_html)}">HTML</a>`);
-        if (s.local_extracted) localLinks.push(`<a href="${esc(s.local_extracted)}">Extracted</a>`);
+        if (s.local_path) localLinks.push(renderLocalLink(s.local_path, "Archive"));
+        if (s.local_html) localLinks.push(renderLocalLink(s.local_html, "HTML"));
+        if (s.local_extracted) localLinks.push(renderLocalLink(s.local_extracted, "Extracted"));
         return `
           <tr>
             <td><strong>${esc(s.title)}</strong></td>
@@ -832,8 +1011,12 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
   }
 
   function render() {
+    if (currentDocPath) {
+      return renderDocViewer();
+    }
     switch (currentView) {
       case "brief": return renderBrief();
+      case "docs": return renderDocsHub();
       case "rules": return renderRules();
       case "ideas": return renderIdeas();
       case "tech": return renderTech();
@@ -844,5 +1027,5 @@ ollama pull mistral-small3.1   # 24B Apache 2.0 if 16-24GB+ memory available</pr
     }
   }
 
-  render();
+  syncFromHash();
 })();
